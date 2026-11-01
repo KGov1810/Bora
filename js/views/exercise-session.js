@@ -1,6 +1,7 @@
 import { h } from '../dom.js';
-import { loadLesson } from '../content/load.js';
+import { loadCourse, loadLesson } from '../content/load.js';
 import { createSession } from '../exercises/session.js';
+import { isPassed, nextLessonId } from '../exercises/progression.js';
 import { shuffle } from '../exercises/shuffle.js';
 import { renderContentError } from './lesson.js';
 import { buildAttempt, makeId } from '../progress/record.js';
@@ -264,23 +265,70 @@ export async function renderExerciseSession(container, t, context) {
 
   let session = createSession(lesson.exercises);
   let sessionId = makeId(); // one id per round, to score rounds on the server
+  let isFullRound = true; // false while redoing only the mistakes
+  let passed = false; // a full round reached the passing score
+
+  // The next lesson, if the course loads; never blocks the summary.
+  let nextLesson = null;
+  try {
+    const course = await loadCourse();
+    const nextId = nextLessonId(course.path, lesson.id);
+    nextLesson = nextId ? course.lessons[nextId] : null;
+  } catch {
+    nextLesson = null;
+  }
+  if (!context.isCurrent()) return;
+
+  const startFullRound = () => {
+    session = createSession(lesson.exercises);
+    sessionId = makeId();
+    isFullRound = true;
+    show();
+  };
+
+  /** The call to action after the exercises: next lesson, or the end of the path. */
+  const nextLessonAction = (primary) => (nextLesson
+    ? h(
+      'a',
+      { class: primary ? 'primary-button' : 'secondary-button', href: `#/lessons/${encodeURIComponent(nextLesson.id)}` },
+      format(t('exercises.summary.next'), { title: nextLesson.title }),
+    )
+    : h('p', { class: 'summary-end' }, t('exercises.summary.end')));
 
   const showSummary = () => {
     const { correct, total } = session.score();
     const mistakes = session.mistakes();
-    const retryButton = mistakes.length > 0 ? h('button', { type: 'button', class: 'primary-button' }, t('exercises.summary.retry')) : null;
+    if (isFullRound && isPassed(correct, total)) passed = true;
+    const celebrate = isFullRound && passed;
+
+    const retryButton = mistakes.length > 0 ? h('button', { type: 'button', class: passed ? 'secondary-button' : 'primary-button' }, t('exercises.summary.retry')) : null;
     retryButton?.addEventListener('click', () => {
       session = session.retryMistakes();
       sessionId = makeId();
+      isFullRound = false;
       show();
     });
+    // Without a passing full round, she can always start the whole lesson again.
+    const redoButton = passed ? null : h('button', { type: 'button', class: 'secondary-button' }, t('exercises.summary.redo'));
+    redoButton?.addEventListener('click', startFullRound);
+
+    const heading = celebrate
+      ? [
+        h('div', { class: 'success-badge' }, icon(CHECK_ICON)),
+        h('p', { class: 'success-label' }, t('exercises.summary.badge')),
+        h('h1', {}, t('exercises.summary.success')),
+      ]
+      : [h('h1', {}, t('exercises.summary.title'))];
+    const message = celebrate
+      ? (mistakes.length === 0 ? 'exercises.summary.perfect' : 'exercises.summary.passed')
+      : (mistakes.length === 0 ? 'exercises.summary.perfect' : 'exercises.summary.review');
 
     container.replaceChildren(h(
       'div',
-      { class: 'summary' },
-      h('h1', {}, t('exercises.summary.title')),
+      { class: `summary${celebrate ? ' is-success' : ''}` },
+      ...heading,
       h('p', { class: 'summary-score' }, format(t('exercises.summary.score'), { correct, total })),
-      h('p', { class: 'intro' }, t(mistakes.length === 0 ? 'exercises.summary.perfect' : 'exercises.summary.review')),
+      h('p', { class: 'intro' }, t(message)),
       mistakes.length === 0 ? null : h(
         'section',
         { class: 'summary-mistakes', 'aria-labelledby': 'mistakes-title' },
@@ -295,7 +343,9 @@ export async function renderExerciseSession(container, t, context) {
       h(
         'div',
         { class: 'summary-actions' },
+        passed ? nextLessonAction(true) : null,
         retryButton,
+        redoButton,
         h('a', { class: 'secondary-button', href: `#/lessons/${encodeURIComponent(lesson.id)}` }, t('exercises.summary.backToLesson')),
       ),
     ));

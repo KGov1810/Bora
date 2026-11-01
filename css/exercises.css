@@ -352,6 +352,64 @@ a.primary-button,
   color: var(--color-muted);
 }
 
+/* Success: shown when a full round reaches the passing score. */
+
+.success-badge {
+  width: 84px;
+  height: 84px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #FFFFFF;
+  background: var(--color-ok);
+  animation: success-pop 0.5s var(--ease-out) both;
+}
+
+.success-badge svg {
+  width: 48px;
+  height: 48px;
+}
+
+.success-label {
+  margin: 4px 0 -4px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ok);
+}
+
+.summary.is-success .summary-score {
+  color: var(--color-ok);
+}
+
+.summary-end {
+  margin: 0;
+  padding: 14px 16px;
+  font-weight: 700;
+  border-radius: 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.summary-actions .primary-button,
+.summary-actions .secondary-button {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
+
+@keyframes success-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 .summary-actions {
   margin-top: 12px;
   display: flex;
