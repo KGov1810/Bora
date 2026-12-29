@@ -63,7 +63,7 @@ In `dictation`, a single slipped key in a word is accepted, with the rules of `j
 
 ### Leaving items out
 
-**Não posso falar agora** removes the `repeat` items for the rest of the round. Items left out are not saved, and the score covers only the answered items.
+**Não posso falar agora**, shown until the first try of a sentence, removes the `repeat` items for the rest of the round. Items left out are not saved, and the score covers only the answered items.
 
 ## Content
 

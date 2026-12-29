@@ -155,5 +155,73 @@
       "explanation": "Sujeito + was + verbo com -ing + complemento: Someone was watching her from a black car.",
       "translation": "Alguém a observava de um carro preto."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "The guard was watching the cameras.",
+      "translation": "O guarda estava olhando as câmeras.",
+      "options": [
+        "O guarda estava olhando as câmeras.",
+        "O guarda está olhando as câmeras.",
+        "Os guardas estavam olhando as câmeras."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "It wasn't raining when I left.",
+      "translation": "Não estava chovendo quando eu saí.",
+      "options": [
+        "Não estava chovendo quando eu saí.",
+        "Estava chovendo quando eu saí.",
+        "Não estava chovendo quando eu cheguei."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "What were you doing when the lights went out?",
+      "translation": "O que você estava fazendo quando as luzes se apagaram?",
+      "options": [
+        "O que você estava fazendo quando as luzes se apagaram?",
+        "Onde você estava quando as luzes se apagaram?",
+        "O que você fez quando as luzes se apagaram?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "They were working on the second floor.",
+      "translation": "Eles estavam trabalhando no segundo andar."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "He was hiding the painting in his car.",
+      "translation": "Ele estava escondendo o quadro no carro dele."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "It was raining hard last night.",
+      "translation": "Estava chovendo forte ontem à noite."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I was taking a shower when the phone rang.",
+      "translation": "Eu estava tomando banho quando o telefone tocou."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "We were having dinner at nine o'clock.",
+      "translation": "Nós estávamos jantando às nove horas."
+    }
   ]
 }

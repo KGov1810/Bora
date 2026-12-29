@@ -1,0 +1,70 @@
+.speak,
+.speak-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.speak-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.speak-button svg {
+  width: 24px;
+  height: 24px;
+}
+
+.speak-button.is-listening {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.speak-button.is-listening svg {
+  animation: listening 1.2s ease-in-out infinite;
+}
+
+.speak-status {
+  margin: 0;
+  font-weight: 600;
+}
+
+.speak-status:empty,
+.feedback-slot:empty,
+.speak-area:empty {
+  display: none;
+}
+
+.speak-privacy {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.feedback .feedback-sentence,
+.feedback .word-list {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.word.is-missed {
+  color: var(--color-error);
+  text-decoration: underline wavy;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+.word-legend {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+@keyframes listening {
+  50% {
+    transform: scale(1.2);
+    opacity: 0.6;
+  }
+}

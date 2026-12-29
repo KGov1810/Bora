@@ -4,12 +4,14 @@ import { recorder } from './progress/recorder.js';
 import * as homeView from './views/home.js';
 import * as lessonsView from './views/lessons.js';
 import * as exercisesView from './views/exercises.js';
+import * as speakingView from './views/speaking.js';
 import * as progressView from './views/progress.js';
 
 const VIEWS = {
   home: homeView,
   lessons: lessonsView,
   exercises: exercisesView,
+  speaking: speakingView,
   progress: progressView,
 };
 

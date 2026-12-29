@@ -354,3 +354,48 @@ test('rejects a reorder alternative made of other words', () => {
   lesson.exercises.push({ id: 'q4', type: 'reorder', prompt: 'Ordene.', words: ['It', 'will', 'rain'], alternatives: [['It', 'can', 'rain']], explanation: '.' });
   assertError(validateLesson(lesson, FILE), 'exercises[3].alternatives[0] must use the same words');
 });
+
+const oralBlock = () => [
+  { id: 'o1', type: 'listen', sentence: 'They visited two museums.', translation: 'Elas visitaram dois museus.', options: ['Elas visitaram dois museus.', 'Elas visitam dois museus.', 'Ela visitou dois museus.'], answer: 0 },
+  { id: 'o2', type: 'dictation', sentence: 'They booked a hotel.', translation: 'Elas reservaram um hotel.' },
+  { id: 'o3', type: 'repeat', sentence: 'We visited a museum.', translation: 'Nós visitamos um museu.' },
+];
+
+function oralErrors(change) {
+  const lesson = validLesson();
+  lesson.oral = oralBlock();
+  change(lesson);
+  return validateLesson(lesson, FILE);
+}
+
+test('accepts a valid oral block', () => {
+  assert.deepEqual(oralErrors(() => {}), []);
+});
+
+test('rejects an oral block that is not a list', () => {
+  assertError(oralErrors((lesson) => { lesson.oral = {}; }), 'oral must be a non-empty list');
+});
+
+test('rejects an unknown oral type', () => {
+  assertError(oralErrors((lesson) => { lesson.oral[1].type = 'sing'; }), 'oral[1].type "sing" is not supported');
+});
+
+test('rejects an oral id already used in the lesson', () => {
+  assertError(oralErrors((lesson) => { lesson.oral[1].id = 'q1'; }), 'duplicate exercise id "q1"');
+});
+
+test('rejects an oral sentence that is too long', () => {
+  assertError(oralErrors((lesson) => { lesson.oral[2].sentence = 'one two three four five six seven eight nine ten eleven twelve thirteen'; }), 'oral[2].sentence must have 3 to 12 words');
+});
+
+test('rejects an oral item without translation', () => {
+  assertError(oralErrors((lesson) => { delete lesson.oral[2].translation; }), 'oral[2].translation must be a non-empty string');
+});
+
+test('rejects a listen item without exactly three options', () => {
+  assertError(oralErrors((lesson) => { lesson.oral[0].options.pop(); }), 'oral[0].options must have 3 non-empty strings');
+});
+
+test('rejects a listen item whose answer is not the translation', () => {
+  assertError(oralErrors((lesson) => { lesson.oral[0].answer = 1; }), 'oral[0].answer must point to the translation');
+});

@@ -8,18 +8,18 @@ import { renderContentError } from './lesson.js';
 import { buildAttempt, makeId } from '../progress/record.js';
 import { recorder } from '../progress/recorder.js';
 
-const CHECK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const CROSS_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
+export const CHECK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+export const CROSS_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
 
 /** Builds an icon element from a trusted, hard-coded SVG string. */
-function icon(svg) {
+export function icon(svg) {
   const template = document.createElement('template');
   template.innerHTML = svg;
   return template.content.firstElementChild;
 }
 
 /** Replaces {name} placeholders in a translated string. */
-function format(text, values) {
+export function format(text, values) {
   return Object.entries(values).reduce((result, [name, value]) => result.replaceAll(`{${name}}`, String(value)), text);
 }
 
@@ -36,13 +36,13 @@ function questionText(exercise) {
   return exercise.prompt;
 }
 
-/** Header: back link to the lesson, position and progress bar. */
-function sessionHeader(lessonId, current, t) {
+/** Header: back link, position and progress bar. */
+export function sessionHeader(back, current, t) {
   const done = current.position - 1;
   return h(
     'div',
     { class: 'session-header' },
-    h('a', { class: 'back-link', href: `#/lessons/${encodeURIComponent(lessonId)}` }, t('exercises.back')),
+    h('a', { class: 'back-link', href: back.href }, back.label),
     h('span', { class: 'session-count' }, format(t('exercises.position'), { n: current.position, total: current.total })),
     h(
       'div',
@@ -90,7 +90,7 @@ function feedbackPanel(exercise, result, isLast, t, onContinue) {
 }
 
 /** Multiple choice: shuffled options; tapping one answers. */
-function choiceBody(exercise, submit) {
+export function choiceBody(exercise, submit) {
   const order = shuffle(exercise.options.map((_, index) => index));
   const buttons = order.map((index) => {
     const button = h('button', { type: 'button', class: 'option-button', 'data-index': String(index) }, exercise.options[index]);
@@ -394,7 +394,7 @@ export async function renderExerciseSession(container, t, context) {
     const body = makeBody(exercise, submit, t);
     area.append(body.element);
 
-    container.replaceChildren(h('div', { class: 'session' }, sessionHeader(lesson.id, current, t), area));
+    container.replaceChildren(h('div', { class: 'session' }, sessionHeader({ href: `#/lessons/${encodeURIComponent(lesson.id)}`, label: t('exercises.back') }, current, t), area));
     container.scrollTop = 0;
   };
 

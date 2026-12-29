@@ -1,7 +1,7 @@
 // Service worker for Bora!: caches the app shell so it opens fast.
 // Bump CACHE_VERSION on every deployment, or the installed app keeps the old files.
 
-const CACHE_VERSION = 'v16';
+const CACHE_VERSION = 'v17';
 const CACHE_NAME = `bora-shell-${CACHE_VERSION}`;
 
 // Lesson files: network first, then this cache as a fallback. Not versioned,
@@ -18,6 +18,7 @@ const SHELL_FILES = [
   'css/lesson.css',
   'css/exercises.css',
   'css/progress.css',
+  'css/speaking.css',
   'js/api/client.js',
   'js/api/storage.js',
   'js/app.js',
@@ -38,7 +39,10 @@ const SHELL_FILES = [
   'js/progress/summary.js',
   'js/progress/sync.js',
   'js/router.js',
+  'js/speech/compare.js',
+  'js/speech/oral-session.js',
   'js/speech/read-aloud.js',
+  'js/speech/recognizer.js',
   'js/speech/voices.js',
   'js/views/exercise-session.js',
   'js/views/exercises.js',
@@ -46,6 +50,8 @@ const SHELL_FILES = [
   'js/views/lesson.js',
   'js/views/lessons.js',
   'js/views/progress.js',
+  'js/views/speaking-session.js',
+  'js/views/speaking.js',
   'locales/pt-BR.json',
   'icons/apple-touch-icon.png?v=3',
   'icons/icon-192.png?v=3',

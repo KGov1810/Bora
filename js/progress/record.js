@@ -9,6 +9,7 @@ export function responseText(exercise, response) {
   let text;
   switch (exercise.type) {
     case 'choice':
+    case 'listen':
       text = exercise.options[response] ?? '';
       break;
     case 'true-false':

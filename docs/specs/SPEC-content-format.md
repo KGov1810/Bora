@@ -139,6 +139,7 @@ docs/
 | `text.translations` | One list per paragraph, with one pt-BR translation per sentence (split by `splitSentences`). Optional for the validator, so that older cached lessons still open; a test requires it in every file of the repository. |
 | `grammar` | `title`, at least one `explanation` paragraph, at least one `{ en, pt }` example. |
 | `exercises` | At least 3. Each `id` is unique within the lesson. Every exercise has a non-empty pt-BR `explanation`, and a pt-BR `translation` of its English sentence (required by a test, except for `choice`). |
+| `oral` | Optional block for the Oral tab (see `SPEC-speech.md`): items of type `listen`, `dictation` or `repeat`, with ids `o1` to `o8`, a `sentence` of 3 to 12 words and its pt-BR `translation`. `listen` also has 3 `options` and an `answer` that points to the translation. |
 
 ### Exercise types
 

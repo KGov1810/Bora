@@ -200,6 +200,44 @@ function checkExercises(exercises, report) {
   });
 }
 
+const ORAL_TYPES = ['listen', 'dictation', 'repeat'];
+const ORAL_OPTIONS = 3;
+const MIN_ORAL_WORDS = 3;
+const MAX_ORAL_WORDS = 12;
+
+function checkOral(lesson, report) {
+  if (!('oral' in lesson)) return;
+  const { oral, exercises } = lesson;
+  if (!Array.isArray(oral) || oral.length === 0) {
+    report('oral must be a non-empty list');
+    return;
+  }
+  const seenIds = new Set(Array.isArray(exercises) ? exercises.map((exercise) => exercise?.id) : []);
+  oral.forEach((item, index) => {
+    const at = `oral[${index}]`;
+    if (!isObject(item)) {
+      report(`${at} must be an object`);
+      return;
+    }
+    if (!isFilledString(item.id)) report(`${at}.id must be a non-empty string`);
+    else if (seenIds.has(item.id)) report(`duplicate exercise id "${item.id}"`);
+    seenIds.add(item.id);
+
+    if (!ORAL_TYPES.includes(item.type)) report(`${at}.type "${item.type}" is not supported`);
+    const wordCount = isFilledString(item.sentence) ? item.sentence.trim().split(/\s+/).length : 0;
+    if (wordCount < MIN_ORAL_WORDS || wordCount > MAX_ORAL_WORDS) {
+      report(`${at}.sentence must have ${MIN_ORAL_WORDS} to ${MAX_ORAL_WORDS} words`);
+    }
+    if (!isFilledString(item.translation)) report(`${at}.translation must be a non-empty string`);
+    if (item.type !== 'listen') return;
+    if (!isStringListOfSize(item.options, ORAL_OPTIONS, ORAL_OPTIONS)) {
+      report(`${at}.options must have ${ORAL_OPTIONS} non-empty strings`);
+    } else if (item.options[item.answer] !== item.translation) {
+      report(`${at}.answer must point to the translation`);
+    }
+  });
+}
+
 /**
  * Normalizes a typed answer for comparison: trimmed, lower case,
  * single inner spaces, and straight apostrophes.
@@ -264,6 +302,7 @@ export function validateLesson(lesson, fileName) {
   checkTextAndGlossary(lesson, report);
   checkGrammar(lesson.grammar, report);
   checkExercises(lesson.exercises, report);
+  checkOral(lesson, report);
 
   return errors;
 }

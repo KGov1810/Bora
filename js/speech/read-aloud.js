@@ -23,14 +23,15 @@ function icon(svg) {
  *
  * @param {string} text - The English text to read.
  * @param {(key: string) => string} t - The translation function.
- * @returns {{ element: HTMLElement, cleanup: () => void }} The controls and a cleanup function.
+ * @param {() => void} [onPlay] - Called just before the text is read.
+ * @returns {{ element: HTMLElement, stop: () => void, cleanup: () => void }} The controls.
  */
-export function createReadAloud(text, t) {
+export function createReadAloud(text, t, onPlay = () => {}) {
   const playButton = h('button', { type: 'button', class: 'listen-button' });
   const slowButton = h('button', { type: 'button', class: 'slow-toggle', 'aria-pressed': 'false' }, t('lesson.listen.slow'));
   const element = h('div', { class: 'listen-controls', hidden: '' }, playButton, slowButton);
 
-  if (!('speechSynthesis' in window)) return { element, cleanup: () => {} };
+  if (!('speechSynthesis' in window)) return { element, stop: () => {}, cleanup: () => {} };
   const synth = window.speechSynthesis;
 
   let voice = null;
@@ -48,6 +49,7 @@ export function createReadAloud(text, t) {
   };
 
   const play = () => {
+    onPlay();
     synth.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.voice = voice;
@@ -86,6 +88,9 @@ export function createReadAloud(text, t) {
 
   return {
     element,
+    stop: () => {
+      if (speaking) stop();
+    },
     cleanup: () => {
       synth.removeEventListener('voiceschanged', findVoice);
       if (speaking) synth.cancel();

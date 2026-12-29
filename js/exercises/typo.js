@@ -33,7 +33,7 @@ function isSwappedPair(typed, expected, index) {
     && typed.slice(index + 2) === expected.slice(index + 2);
 }
 
-function isOneSlipAway(typed, expected) {
+export function isKeySlip(typed, expected) {
   if (typed.length !== expected.length || expected.length < MIN_LENGTH) return false;
   const index = [...expected].findIndex((character, position) => character !== typed[position]);
   return index !== -1 && (isSlippedKey(typed, expected, index) || isSwappedPair(typed, expected, index));
@@ -43,5 +43,5 @@ export function isLikelyTypo(typed, exercise) {
   if (exercise.type !== 'fill-blank') return false;
   const answer = normalizeAnswer(typed);
   if (exercise.hint && normalizeAnswer(exercise.hint) === answer) return false;
-  return exercise.answers.some((accepted) => isOneSlipAway(answer, normalizeAnswer(accepted)));
+  return exercise.answers.some((accepted) => isKeySlip(answer, normalizeAnswer(accepted)));
 }

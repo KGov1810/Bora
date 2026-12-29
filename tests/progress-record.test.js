@@ -91,3 +91,7 @@ test('two syncs at the same time send each attempt only once', async () => {
   await Promise.all([recorder.sync(), recorder.sync()]);
   assert.deepEqual(posts, [1]);
 });
+
+test('responseText gives the chosen option of a listen item', () => {
+  assert.equal(responseText({ type: 'listen', options: ['A', 'B', 'C'] }, 1), 'B');
+});
