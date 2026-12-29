@@ -153,5 +153,73 @@
       "explanation": "Primeiro o superlativo (the best) e o substantivo (movie), depois I've ever seen.",
       "translation": "É o melhor filme que eu já vi."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "I've never seen the northern lights.",
+      "translation": "Eu nunca vi a aurora boreal.",
+      "options": [
+        "Eu nunca vi a aurora boreal.",
+        "Eu já vi a aurora boreal.",
+        "Eu quero ver a aurora boreal."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "Have you ever traveled alone?",
+      "translation": "Você já viajou sozinho?",
+      "options": [
+        "Você já viajou sozinho?",
+        "Você vai viajar sozinho?",
+        "Você sempre viaja sozinho?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "She has lost her passport twice.",
+      "translation": "Ela já perdeu o passaporte duas vezes.",
+      "options": [
+        "Ela já perdeu o passaporte duas vezes.",
+        "Ela já perdeu o passaporte uma vez.",
+        "Ela vai perder o passaporte."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "We have visited many countries.",
+      "translation": "Nós já visitamos muitos países."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "He has never broken a bone.",
+      "translation": "Ele nunca quebrou um osso."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Have you ever tried fried insects?",
+      "translation": "Você já provou insetos fritos?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I've never been to this city.",
+      "translation": "Eu nunca estive nesta cidade."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "It's the best movie I've ever seen.",
+      "translation": "É o melhor filme que eu já vi."
+    }
   ]
 }

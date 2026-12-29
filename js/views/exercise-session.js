@@ -362,6 +362,7 @@ export async function renderExerciseSession(container, t, context) {
         'div',
         { class: 'summary-actions' },
         passed ? nextLessonAction(true) : null,
+        passed && lesson.oral ? h('a', { class: 'secondary-button', href: `#/speaking/${encodeURIComponent(lesson.id)}` }, t('exercises.summary.speaking')) : null,
         retryButton,
         redoButton,
         h('a', { class: 'secondary-button', href: `#/lessons/${encodeURIComponent(lesson.id)}` }, t('exercises.summary.backToLesson')),

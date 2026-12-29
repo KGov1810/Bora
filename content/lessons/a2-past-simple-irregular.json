@@ -158,5 +158,73 @@
       "explanation": "Sujeito (The airline) + verbo (found) + complemento (her suitcase).",
       "translation": "A companhia aérea encontrou a mala dela."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "She went to the airport by taxi.",
+      "translation": "Ela foi ao aeroporto de táxi.",
+      "options": [
+        "Ela foi ao aeroporto de táxi.",
+        "Ela vai ao aeroporto de táxi.",
+        "Ela foi ao hotel de táxi."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "They found the suitcase yesterday.",
+      "translation": "Eles encontraram a mala ontem.",
+      "options": [
+        "Eles encontraram a mala ontem.",
+        "Eles perderam a mala ontem.",
+        "Eles encontram a mala hoje."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "I slept for six hours on the plane.",
+      "translation": "Eu dormi por seis horas no avião.",
+      "options": [
+        "Eu dormi por seis horas no avião.",
+        "Eu dormi às seis horas no avião.",
+        "Eu li por seis horas no avião."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "She bought a new dress and a toothbrush.",
+      "translation": "Ela comprou um vestido novo e uma escova de dentes."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "The phone rang in the morning.",
+      "translation": "O telefone tocou de manhã."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "I took a taxi to my hotel.",
+      "translation": "Eu peguei um táxi até o meu hotel."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "We saw a lot of people.",
+      "translation": "Nós vimos muita gente."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "He gave me his phone number.",
+      "translation": "Ele me deu o número de telefone dele."
+    }
   ]
 }

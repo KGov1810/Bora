@@ -154,5 +154,73 @@
       "explanation": "O mais comum é pôr probably entre will e o verbo: will probably change. Probably will change também está certo.",
       "translation": "Os hotéis provavelmente também vão mudar."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "You won't need a passport.",
+      "translation": "Você não vai precisar de passaporte.",
+      "options": [
+        "Você não vai precisar de passaporte.",
+        "Você vai precisar de um passaporte.",
+        "Você não precisa de passaporte agora."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "Hotels will probably change too.",
+      "translation": "Os hotéis provavelmente também vão mudar.",
+      "options": [
+        "Os hotéis provavelmente também vão mudar.",
+        "Os hotéis provavelmente também mudaram.",
+        "Os hotéis provavelmente não vão mudar."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "Will it be too expensive?",
+      "translation": "Vai ser caro demais?",
+      "options": [
+        "Vai ser caro demais?",
+        "É caro demais?",
+        "Vai ser barato?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "I don't think that will happen soon.",
+      "translation": "Eu não acho que isso vai acontecer tão cedo."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "The camera will recognize your face.",
+      "translation": "A câmera vai reconhecer o seu rosto."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "I'll have a coffee, please.",
+      "translation": "Eu vou querer um café, por favor."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "It will probably rain tomorrow.",
+      "translation": "Provavelmente vai chover amanhã."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "Don't worry, I'll carry your bag.",
+      "translation": "Não se preocupe, eu levo a sua mala."
+    }
   ]
 }

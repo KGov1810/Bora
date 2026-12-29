@@ -153,5 +153,73 @@
       "explanation": "Primeiro a pergunta (what series), depois should + I + verbo.",
       "translation": "Que série eu deveria assistir primeiro?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "You shouldn't stop at every new word.",
+      "translation": "Você não deveria parar a cada palavra nova.",
+      "options": [
+        "Você não deveria parar a cada palavra nova.",
+        "Você deveria parar a cada palavra nova.",
+        "Você não pode parar a cada palavra nova."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "What should I watch tonight?",
+      "translation": "O que eu deveria assistir hoje à noite?",
+      "options": [
+        "O que eu deveria assistir hoje à noite?",
+        "O que eu assisti ontem à noite?",
+        "Quando eu deveria assistir a isso?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "I think he should rest.",
+      "translation": "Eu acho que ele deveria descansar.",
+      "options": [
+        "Eu acho que ele deveria descansar.",
+        "Eu acho que ele não deveria descansar.",
+        "Eu acho que ele está descansando."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "You should watch the same scene twice.",
+      "translation": "Você deveria assistir à mesma cena duas vezes."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "She should turn off the TV.",
+      "translation": "Ela deveria desligar a TV."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Should I use subtitles?",
+      "translation": "Eu deveria usar legendas?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "You should write down new words.",
+      "translation": "Você deveria anotar as palavras novas."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "We shouldn't be late.",
+      "translation": "Nós não deveríamos nos atrasar."
+    }
   ]
 }

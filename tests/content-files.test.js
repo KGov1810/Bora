@@ -2,6 +2,7 @@
 // automatically before it is pushed.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { validateLesson, validatePath, findDraftLessons } from '../js/content/validate.js';
@@ -77,11 +78,30 @@ test('no answer in the content is mistaken for a typo of another accepted form',
   }
 });
 
-test('every oral block has 3 listen, 2 dictation and 3 repeat items', () => {
+test('every lesson has an oral block with 3 listen, 2 dictation and 3 repeat items', () => {
   const { lessons } = loadLessons();
   for (const { fileName, lesson } of Object.values(lessons)) {
-    if (!lesson.oral) continue;
-    const types = lesson.oral.map((item) => item.type);
+    const types = (lesson.oral ?? []).map((item) => item.type);
     assert.deepEqual(types, ['listen', 'listen', 'listen', 'dictation', 'dictation', 'repeat', 'repeat', 'repeat'], fileName);
   }
+});
+
+test('every lesson text and oral sentence has up-to-date audio', () => {
+  const audio = new URL('../audio/', import.meta.url).pathname;
+  const { value: manifest = {} } = readJson(join(audio, 'manifest.json'), 'manifest.json');
+  const { lessons } = loadLessons();
+  const problems = [];
+  const check = (key, paragraphs) => {
+    const hash = createHash('sha256').update(paragraphs.join('\n')).digest('hex').slice(0, 16);
+    if (manifest[key] !== hash) problems.push(`${key}: run tools/generate-audio.py`);
+    for (const suffix of ['', '-slow']) {
+      if (!existsSync(join(audio, `${key}${suffix}.mp3`))) problems.push(`${key}${suffix}.mp3 is missing`);
+    }
+  };
+  for (const { lesson } of Object.values(lessons)) {
+    const plain = [lesson.text.title, ...lesson.text.paragraphs].map((text) => text.replace(/\[\[\s*(.*?)\s*\]\]/g, '$1'));
+    check(`${lesson.id}/text`, plain);
+    for (const item of lesson.oral ?? []) check(`${lesson.id}/${item.id}`, [item.sentence]);
+  }
+  assert.deepEqual(problems, []);
 });

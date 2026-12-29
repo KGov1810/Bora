@@ -1,7 +1,7 @@
 // Service worker for Bora!: caches the app shell so it opens fast.
 // Bump CACHE_VERSION on every deployment, or the installed app keeps the old files.
 
-const CACHE_VERSION = 'v18';
+const CACHE_VERSION = 'v19';
 const CACHE_NAME = `bora-shell-${CACHE_VERSION}`;
 
 // Lesson files: network first, then this cache as a fallback. Not versioned,
@@ -36,11 +36,13 @@ const SHELL_FILES = [
   'js/progress/queue.js',
   'js/progress/record.js',
   'js/progress/recorder.js',
+  'js/progress/summary-cache.js',
   'js/progress/summary.js',
   'js/progress/sync.js',
   'js/router.js',
   'js/speech/compare.js',
   'js/speech/oral-session.js',
+  'js/speech/player.js',
   'js/speech/read-aloud.js',
   'js/speech/recognizer.js',
   'js/speech/voices.js',
@@ -116,6 +118,9 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  const audioPath = new URL('audio/', self.registration.scope).pathname;
+  if (url.pathname.startsWith(audioPath)) return;
 
   const contentPath = new URL('content/', self.registration.scope).pathname;
   event.respondWith(url.pathname.startsWith(contentPath) ? contentResponse(request) : shellResponse(request));

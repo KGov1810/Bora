@@ -153,5 +153,73 @@
       "explanation": "Na pergunta, have vem antes de you, e yet fica no fim.",
       "translation": "Você já comprou os seus ingressos?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "I've already booked my hotel.",
+      "translation": "Eu já reservei meu hotel.",
+      "options": [
+        "Eu já reservei meu hotel.",
+        "Eu ainda não reservei meu hotel.",
+        "Eu vou reservar meu hotel."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "Have you bought your tickets yet?",
+      "translation": "Você já comprou os seus ingressos?",
+      "options": [
+        "Você já comprou os seus ingressos?",
+        "Quando você comprou os seus ingressos?",
+        "Você vai comprar os seus ingressos?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "He was buying a hot dog when I saw him.",
+      "translation": "Ele estava comprando um cachorro-quente quando eu o vi.",
+      "options": [
+        "Ele estava comprando um cachorro-quente quando eu o vi.",
+        "Ele comprou um cachorro-quente depois que eu o vi.",
+        "Eu estava comprando um cachorro-quente quando ele me viu."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "I went there for the first time last year.",
+      "translation": "Eu fui lá pela primeira vez no ano passado."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "We haven't bought any tickets yet.",
+      "translation": "Nós ainda não compramos nenhum ingresso."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "I was walking in the park when I saw him.",
+      "translation": "Eu estava caminhando no parque quando o vi."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I've been there four times.",
+      "translation": "Eu já estive lá quatro vezes."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "I saw that movie last night.",
+      "translation": "Eu vi esse filme ontem à noite."
+    }
   ]
 }

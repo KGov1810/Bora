@@ -1,6 +1,7 @@
 import { h } from '../dom.js';
 import { loadLesson, ContentError } from '../content/load.js';
 import { splitGlossaryMarks, splitSentences } from '../content/text.js';
+import { audioUrl } from '../speech/player.js';
 import { createReadAloud } from '../speech/read-aloud.js';
 
 /**
@@ -152,7 +153,7 @@ export async function renderLesson(container, t, context) {
   const spokenText = [lesson.text.title, ...lesson.text.paragraphs]
     .map((text) => splitGlossaryMarks(text).map((segment) => segment.text ?? segment.term).join(''))
     .join('\n');
-  const readAloud = createReadAloud(spokenText, t);
+  const readAloud = createReadAloud({ text: spokenText, urlFor: (speed) => audioUrl(lesson.id, 'text', speed), t });
 
   container.replaceChildren(h(
     'article',

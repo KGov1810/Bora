@@ -350,7 +350,14 @@
   margin-bottom: 14px;
 }
 
-.listen-controls[hidden] {
+.listen-message {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.listen-message:empty {
   display: none;
 }
 

@@ -4,7 +4,7 @@ Module from `CAPABILITY-MAP.md`. Status: **approved 2026-12-29**.
 
 ## Objective
 
-Let the learner train her ear and her voice with the sentences of the lessons she has read, for free, with the voices and the speech recognition of her iPhone. This version trains listening and pronouncing known sentences; free conversation is out of scope.
+Let the learner train her ear and her voice with the sentences of the lessons she has read, for free, with natural audio files and the speech recognition of her iPhone. This version trains listening and pronouncing known sentences; free conversation is out of scope.
 
 ### User stories
 
@@ -24,6 +24,7 @@ Let the learner train her ear and her voice with the sentences of the lessons sh
 | Place | A fifth tab, **Oral**, route `#/speaking` and `#/speaking/<lesson-id>` |
 | Progress | Tracked separately; a lesson is still "praticada" from its written exercises only |
 | Discovery | Once a lesson is passed, the success screen of the written exercises also offers **Praticar o oral**, as a secondary button below **Próxima lição** |
+| Voice | Audio files made in advance with Kokoro (open model, voice `af_heart`), at normal and slow speed, for the lesson texts and the oral sentences. The iPhone's own voice is the fallback, for example offline |
 | Speaking threshold | 80% of the words recognized, to adjust with her first summary |
 | Build order | Before `ai-correction`: this module needs neither the AI nor any paid service |
 
@@ -113,6 +114,9 @@ As the rest of the app: vanilla ES modules, no dependency, no build step. Browse
 
 ```
 Tests: node --test
+Audio: python3 tools/generate-audio.py --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+       (needs ffmpeg, pip packages kokoro-onnx and soundfile, and the two model files
+       from github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0)
 Local server: python3 -m http.server 8000
 ```
 
@@ -120,7 +124,10 @@ Local server: python3 -m http.server 8000
 
 ```
 js/speech/voices.js           → existing voice choice, unchanged
-js/speech/read-aloud.js       → existing "Ouvir" controls, reused
+js/speech/player.js           → plays the audio file, or the iPhone voice as a fallback (unit-tested)
+js/speech/read-aloud.js       → "Ouvir" and "Mais devagar" buttons
+tools/generate-audio.py       → makes the missing or outdated files of audio/ (run by Claude, never by the app)
+audio/<lesson-id>/            → text.mp3, text-slow.mp3, o1.mp3, o1-slow.mp3…
 js/speech/recognizer.js       → recognition wrapper: start, stop, timeout, errors (API injected, unit-tested)
 js/speech/compare.js          → word comparison (pure, unit-tested)
 js/speech/oral-session.js     → items, tries, items left out, score (pure, unit-tested)
@@ -173,7 +180,7 @@ export function compareSentences(expected, received) {
 2. With the microphone refused, she still finishes the round.
 3. A round without speaking never adds a mistake.
 4. Her 13 practiced lessons are unchanged after an oral round, and the owner summary shows the oral results separately.
-5. All 20 lessons have a valid `oral` block, and `node --test` passes.
+5. All 20 lessons have a valid `oral` block and up-to-date audio (checked by a test from `audio/manifest.json`), and `node --test` passes.
 
 ## Out of scope
 

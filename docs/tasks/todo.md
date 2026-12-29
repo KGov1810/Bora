@@ -27,19 +27,24 @@ Plan: `docs/tasks/plan.md`. Every task ends with `node --test` passing.
   - Verify: headless browser round with fake speech functions, then Checkpoint 1
   - Files: `index.html`, `js/app.js`, `js/views/speaking.js`, `js/views/speaking-session.js`, `css/speaking.css`, `locales/pt-BR.json`, `sw.js`
 
-- [ ] **Checkpoint 1: owner check on the real iPhone**
+- [x] **Checkpoint 1: owner check on the real iPhone** (2026-12-29: volume after the microphone, recognition and missed words are right; asked for a natural voice, faster validation and a slower "Mais devagar")
 
-- [ ] **Task 6: Oral progress and discovery**
+- [x] **Task 5b: Natural voice**
+  - Acceptance: lesson texts and oral sentences play audio files made with Kokoro; the iPhone voice is the fallback; a test fails when a text changes without its audio.
+  - Verify: `tests/speech-player.test.js`, `tests/content-files.test.js`
+  - Files: `tools/generate-audio.py`, `audio/`, `js/speech/player.js`, `js/speech/read-aloud.js`, `sw.js`
+
+- [x] **Task 6: Oral progress and discovery**
   - Acceptance: best oral score per lesson in the Oral tab; "Oral: n de 20" in Progresso; "Oral practice" section in the owner summary; written stats unchanged; **Praticar o oral** below **Próxima lição**.
   - Verify: `tests/progress-summary.test.js`, headless browser check
   - Files: `js/progress/summary.js`, `js/views/progress.js`, `js/views/speaking.js`, `js/views/exercise-session.js`
 
-- [ ] **Task 7: Content of units 1 to 3**
+- [x] **Task 7: Content of units 1 to 3**
   - Acceptance: 9 more lessons have a valid block; no names in `dictation` and `repeat`.
   - Verify: `tests/content-files.test.js`
   - Files: `content/lessons/`
 
-- [ ] **Task 8: Content of units 4 to 7**
+- [x] **Task 8: Content of units 4 to 7**
   - Acceptance: all 20 lessons have a block, and a test requires it.
   - Verify: `tests/content-files.test.js`
   - Files: `content/lessons/`

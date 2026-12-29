@@ -148,5 +148,73 @@
       "explanation": "Com o verbo to be, o advérbio vem depois dele: is usually quiet.",
       "translation": "A cafeteria geralmente fica tranquila à tarde."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "She never eats breakfast at home.",
+      "translation": "Ela nunca toma café da manhã em casa.",
+      "options": [
+        "Ela nunca toma café da manhã em casa.",
+        "Ela sempre toma café da manhã em casa.",
+        "Ela nunca janta em casa."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "They don't have much time in the morning.",
+      "translation": "Eles não têm muito tempo de manhã.",
+      "options": [
+        "Eles não têm muito tempo de manhã.",
+        "Eles têm muito tempo de manhã.",
+        "Ele não tem muito tempo de manhã."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "What time does the shop open?",
+      "translation": "A que horas a loja abre?",
+      "options": [
+        "A que horas a loja abre?",
+        "A que horas a loja fecha?",
+        "Onde fica a loja?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "The shop is usually quiet in the afternoon.",
+      "translation": "A loja geralmente fica tranquila à tarde."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "He takes a dance class twice a week.",
+      "translation": "Ele faz aula de dança duas vezes por semana."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "She always walks to work.",
+      "translation": "Ela sempre vai a pé para o trabalho."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I usually get up at seven.",
+      "translation": "Eu geralmente me levanto às sete."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "My sister doesn't drink coffee.",
+      "translation": "Minha irmã não toma café."
+    }
   ]
 }

@@ -70,7 +70,7 @@ The Lições tab stays highlighted on both. An unknown lesson id shows an error 
 
 ### Voice selection
 
-From the spike results (`docs/spikes/speech-results.md`), voices are picked from an allow-list, in order of preference: Samantha, then any other natural `en-US` voice from the allow-list (Alex, Ava, Allison, Nicky, Susan, Tom), then any `en-US` voice that is not a known novelty voice. Novelty voices (Albert, Bahh, Bells, Boing, Bubbles, Cellos, Fred, Junior, Kathy, Organ, Ralph, Superstar, Trinoids, Whisper, Wobble, Zarvox, and their localized names) are never used. If no suitable voice exists, the button is hidden.
+Since 2026-12-29, **Ouvir** plays an audio file made in advance (see `SPEC-speech.md`); the voices below are only the fallback. From the spike results (`docs/spikes/speech-results.md`), voices are picked from an allow-list, in order of preference: Samantha, then any other natural `en-US` voice from the allow-list (Alex, Ava, Allison, Nicky, Susan, Tom), then any `en-US` voice that is not a known novelty voice. Novelty voices (Albert, Bahh, Bells, Boing, Bubbles, Cellos, Fred, Junior, Kathy, Organ, Ralph, Superstar, Trinoids, Whisper, Wobble, Zarvox, and their localized names) are never used. If neither the file nor a suitable voice can be played, a message says so.
 
 The voice list can be empty on the first call; the app waits for the `voiceschanged` event.
 

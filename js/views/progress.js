@@ -4,40 +4,13 @@ import { createApiClient } from '../api/client.js';
 import { createCodeStore } from '../api/storage.js';
 import { loadCourse } from '../content/load.js';
 import { recorder } from '../progress/recorder.js';
-import { computeProgress, buildOwnerSummary } from '../progress/summary.js';
-
-const SUMMARY_CACHE_KEY = 'bora.lastSummary';
+import { computeOralProgress, computeProgress, buildOwnerSummary } from '../progress/summary.js';
+import { summaryCache } from '../progress/summary-cache.js';
 
 const RESULT_MESSAGES = {
   invalid_code: 'progress.connect.invalid',
   offline: 'progress.connect.offline',
   server_error: 'progress.connect.serverError',
-};
-
-/** The last summary received from the server, kept for offline use. */
-const summaryCache = {
-  get() {
-    try {
-      const cached = JSON.parse(globalThis.localStorage?.getItem(SUMMARY_CACHE_KEY) ?? 'null');
-      return cached && Array.isArray(cached.summary?.rounds) ? cached : null;
-    } catch {
-      return null;
-    }
-  },
-  set(summary) {
-    try {
-      globalThis.localStorage?.setItem(SUMMARY_CACHE_KEY, JSON.stringify({ summary, at: new Date().toISOString() }));
-    } catch {
-      // Offline display is a convenience; nothing else depends on it.
-    }
-  },
-  clear() {
-    try {
-      globalThis.localStorage?.removeItem(SUMMARY_CACHE_KEY);
-    } catch {
-      // Same as above.
-    }
-  },
 };
 
 /** Replaces {name} placeholders in a translated string. */
@@ -166,6 +139,21 @@ function statsSection(progress, t) {
   );
 }
 
+function oralSection(oral, t) {
+  if (oral.totalLessons === 0) return null;
+  return h(
+    'section',
+    { class: 'progress-section', 'aria-labelledby': 'oral-title' },
+    h('h2', { id: 'oral-title' }, t('speaking.title')),
+    h(
+      'p',
+      { class: 'progress-count' },
+      h('span', { class: 'progress-count-number' }, `${oral.doneCount}`),
+      format(t('progress.oral.count'), { total: oral.totalLessons }),
+    ),
+  );
+}
+
 function reviewSection(progress, t) {
   return h(
     'section',
@@ -253,7 +241,11 @@ export function render(container, t, context) {
     } else {
       if (state.summary && course) {
         const progress = computeProgress(state.summary, course);
-        children.push(statsSection(progress, t), reviewSection(progress, t));
+        children.push(...[
+          statsSection(progress, t),
+          oralSection(computeOralProgress(state.summary, course), t),
+          reviewSection(progress, t),
+        ].filter(Boolean));
       } else if (state.loading) {
         children.push(h('p', { class: 'loading' }, t('lessons.loading')));
       }

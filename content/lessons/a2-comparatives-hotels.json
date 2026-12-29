@@ -155,5 +155,73 @@
       "explanation": "Not as + adjetivo + as: The Palm isn't as expensive as the Sea Breeze.",
       "translation": "O Palm não é tão caro quanto o Sea Breeze."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "This hotel is cheaper than that one.",
+      "translation": "Este hotel é mais barato que aquele.",
+      "options": [
+        "Este hotel é mais barato que aquele.",
+        "Este hotel é mais caro que aquele.",
+        "Este hotel é tão barato quanto aquele."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "The breakfast was better at the other hotel.",
+      "translation": "O café da manhã era melhor no outro hotel.",
+      "options": [
+        "O café da manhã era melhor no outro hotel.",
+        "O café da manhã era pior no outro hotel.",
+        "O café da manhã é melhor neste hotel."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "My room isn't as big as yours.",
+      "translation": "Meu quarto não é tão grande quanto o seu.",
+      "options": [
+        "Meu quarto não é tão grande quanto o seu.",
+        "Meu quarto é maior que o seu.",
+        "Meu quarto é tão grande quanto o seu."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "The rooms are smaller, but they are quieter.",
+      "translation": "Os quartos são menores, mas são mais silenciosos."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "It's closer to the beach than my hotel.",
+      "translation": "Fica mais perto da praia que o meu hotel."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "This one is more expensive.",
+      "translation": "Este é mais caro."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "The staff were friendlier here.",
+      "translation": "Os funcionários eram mais simpáticos aqui."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "It isn't as comfortable as my bed.",
+      "translation": "Não é tão confortável quanto a minha cama."
+    }
   ]
 }

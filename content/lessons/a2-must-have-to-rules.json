@@ -148,5 +148,73 @@
       "explanation": "Sujeito + had to + verbo básico + objeto.",
       "translation": "Todo mundo teve que sair do prédio."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "You don't have to pay for breakfast.",
+      "translation": "Você não precisa pagar o café da manhã.",
+      "options": [
+        "Você não precisa pagar o café da manhã.",
+        "Você tem que pagar o café da manhã.",
+        "É proibido pagar o café da manhã."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "You must not smoke in the building.",
+      "translation": "É proibido fumar no prédio.",
+      "options": [
+        "É proibido fumar no prédio.",
+        "Você não precisa fumar no prédio.",
+        "Você pode fumar no prédio."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "He was cooking when the fire alarm rang.",
+      "translation": "Ele estava cozinhando quando o alarme de incêndio tocou.",
+      "options": [
+        "Ele estava cozinhando quando o alarme de incêndio tocou.",
+        "Ele cozinhou depois que o alarme de incêndio tocou.",
+        "Ele estava dormindo quando o alarme de incêndio tocou."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "She has to return her key before ten.",
+      "translation": "Ela tem que devolver a chave antes das dez."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "Everybody had to leave the building.",
+      "translation": "Todo mundo teve que sair do prédio."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Do I have to bring a towel?",
+      "translation": "Eu tenho que trazer uma toalha?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "We have to be quiet after midnight.",
+      "translation": "Nós temos que fazer silêncio depois da meia-noite."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "You don't have to wait for me.",
+      "translation": "Você não precisa me esperar."
+    }
   ]
 }

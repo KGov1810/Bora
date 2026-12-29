@@ -182,5 +182,73 @@
       "explanation": "Could + you + verbo básico + objeto + lugar.",
       "translation": "Você poderia colocar a mala na balança?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "Could you repeat that more slowly, please?",
+      "translation": "Você poderia repetir mais devagar, por favor?",
+      "options": [
+        "Você poderia repetir mais devagar, por favor?",
+        "Você poderia falar mais alto, por favor?",
+        "Você pode escrever isso, por favor?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "I couldn't sleep on the plane.",
+      "translation": "Eu não consegui dormir no avião.",
+      "options": [
+        "Eu não consegui dormir no avião.",
+        "Eu consegui dormir no avião.",
+        "Eu não consigo dormir em aviões."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "Can I take this backpack on the plane?",
+      "translation": "Posso levar esta mochila no avião?",
+      "options": [
+        "Posso levar esta mochila no avião?",
+        "Posso deixar esta mochila aqui?",
+        "Você pode levar esta mochila?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "Do you prefer a window seat?",
+      "translation": "Você prefere um assento na janela?"
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "You can't take this suitcase on the plane.",
+      "translation": "Você não pode levar esta mala no avião."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Could you help me, please?",
+      "translation": "Você poderia me ajudar, por favor?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "Can I see the menu, please?",
+      "translation": "Posso ver o cardápio, por favor?"
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "Two years ago, I couldn't speak English.",
+      "translation": "Dois anos atrás, eu não sabia falar inglês."
+    }
   ]
 }

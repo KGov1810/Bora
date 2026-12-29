@@ -153,5 +153,73 @@
       "explanation": "A few com contáveis (mangoes) e a little com incontáveis (honey).",
       "translation": "Comprei algumas mangas e um pouco de mel."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "I didn't have much money.",
+      "translation": "Eu não tinha muito dinheiro.",
+      "options": [
+        "Eu não tinha muito dinheiro.",
+        "Eu tinha muito dinheiro.",
+        "Eu não tenho muito dinheiro."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "How many tacos did you eat?",
+      "translation": "Quantos tacos você comeu?",
+      "options": [
+        "Quantos tacos você comeu?",
+        "Quanto custaram os tacos?",
+        "Quantos tacos você quer?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "I bought a few mangoes and a little honey.",
+      "translation": "Eu comprei algumas mangas e um pouco de mel.",
+      "options": [
+        "Eu comprei algumas mangas e um pouco de mel.",
+        "Eu comprei muitas mangas e um pouco de mel.",
+        "Eu comprei algumas mangas e muito mel."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "There were a lot of people at the market.",
+      "translation": "Havia muita gente no mercado."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "There isn't much space in the kitchen.",
+      "translation": "Não há muito espaço na cozinha."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "How much is this, please?",
+      "translation": "Quanto custa isto, por favor?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I don't eat much meat.",
+      "translation": "Eu não como muita carne."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "Can you give me some information?",
+      "translation": "Você pode me dar algumas informações?"
+    }
   ]
 }

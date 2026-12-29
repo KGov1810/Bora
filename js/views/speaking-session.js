@@ -2,15 +2,15 @@ import { h } from '../dom.js';
 import { loadLesson } from '../content/load.js';
 import { buildAttempt, makeId } from '../progress/record.js';
 import { recorder } from '../progress/recorder.js';
+import { oralLessonId } from '../progress/summary.js';
 import { compareSentences } from '../speech/compare.js';
 import { createOralSession } from '../speech/oral-session.js';
+import { audioUrl } from '../speech/player.js';
 import { createReadAloud } from '../speech/read-aloud.js';
 import { createRecognizer } from '../speech/recognizer.js';
 import { CHECK_ICON, CROSS_ICON, choiceBody, format, icon, sessionHeader } from './exercise-session.js';
 import { renderContentError } from './lesson.js';
 
-const ORAL_SUFFIX = '-oral';
-const VOICE_WAIT = 2500;
 const MIC_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a2.8 2.8 0 0 1 2.8 2.8v4.4a2.8 2.8 0 0 1-5.6 0V6.8A2.8 2.8 0 0 1 12 4z" fill="currentColor"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
 const recognizer = createRecognizer({ Recognition: window.SpeechRecognition ?? window.webkitSpeechRecognition });
@@ -185,7 +185,7 @@ export async function renderSpeakingSession(container, t, context) {
   let stopItem = () => {};
 
   const recordAnswer = (item, result) => recorder.record(buildAttempt({
-    lessonId: `${lesson.id}${ORAL_SUFFIX}`,
+    lessonId: oralLessonId(lesson.id),
     exercise: item,
     response: result.response,
     result,
@@ -229,12 +229,13 @@ export async function renderSpeakingSession(container, t, context) {
     const current = session.current();
     const { item } = current;
     const isLast = current.position === current.total;
-    const readAloud = createReadAloud(item.sentence, t, () => recognizer.cancel());
+    const readAloud = createReadAloud({
+      text: item.sentence,
+      urlFor: (speed) => audioUrl(lesson.id, item.id, speed),
+      t,
+      onPlay: () => recognizer.cancel(),
+    });
     const feedback = h('div', { class: 'feedback-slot' });
-    const noVoice = h('p', { class: 'speak-status', role: 'status' });
-    const voiceTimer = setTimeout(() => {
-      if (readAloud.element.hidden) noVoice.textContent = t('speaking.noVoice');
-    }, VOICE_WAIT);
 
     const showFeedback = (result) => {
       const panel = feedbackPanel(item, result, isLast, t, () => {
@@ -258,7 +259,7 @@ export async function renderSpeakingSession(container, t, context) {
         submit(index);
         body.lock(index);
       });
-      body.element.querySelector('.exercise-prompt').after(readAloud.element, noVoice);
+      body.element.querySelector('.exercise-prompt').after(readAloud.element);
       return body.element;
     };
 
@@ -267,7 +268,7 @@ export async function renderSpeakingSession(container, t, context) {
         submit(text);
         form.remove();
       });
-      return h('div', {}, h('h2', { class: 'exercise-prompt' }, t('speaking.dictation.prompt')), readAloud.element, noVoice, form);
+      return h('div', {}, h('h2', { class: 'exercise-prompt' }, t('speaking.dictation.prompt')), readAloud.element, form);
     };
 
     const repeatBody = () => h(
@@ -276,7 +277,6 @@ export async function renderSpeakingSession(container, t, context) {
       h('h2', { class: 'exercise-prompt' }, t('speaking.repeat.prompt')),
       h('p', { class: 'exercise-sentence', lang: 'en' }, item.sentence),
       readAloud.element,
-      noVoice,
       repeatControls(t, {
         stopSound: readAloud.stop,
         isComplete: (text) => compareSentences(item.sentence, text).ratio === 1,
@@ -290,7 +290,6 @@ export async function renderSpeakingSession(container, t, context) {
 
     const bodies = { listen: listenBody, dictation: dictationBody, repeat: repeatBody };
     stopItem = () => {
-      clearTimeout(voiceTimer);
       recognizer.cancel();
       readAloud.cleanup();
     };

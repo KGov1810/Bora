@@ -152,5 +152,73 @@
       "explanation": "Na pergunta, are vem antes de there, e usamos any: Are there any museums nearby?",
       "translation": "Há museus por perto?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "There isn't a supermarket on this street.",
+      "translation": "Não há supermercado nesta rua.",
+      "options": [
+        "Não há supermercado nesta rua.",
+        "Há um supermercado nesta rua.",
+        "Não há restaurante nesta rua."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "Are there any museums nearby?",
+      "translation": "Há museus por perto?",
+      "options": [
+        "Há museus por perto?",
+        "Há um museu por perto.",
+        "Há farmácias por perto?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "There are two coffee shops across the street.",
+      "translation": "Há duas cafeterias do outro lado da rua.",
+      "options": [
+        "Há duas cafeterias do outro lado da rua.",
+        "Há duas cafeterias nesta rua.",
+        "Há uma cafeteria do outro lado da rua."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "There is a big park near the hotel.",
+      "translation": "Há um parque grande perto do hotel."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "There are some great places to eat.",
+      "translation": "Há alguns ótimos lugares para comer."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Is there a pharmacy near here?",
+      "translation": "Há uma farmácia aqui perto?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "There aren't any shops on this street.",
+      "translation": "Não há lojas nesta rua."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "The museum is two blocks away.",
+      "translation": "O museu fica a dois quarteirões daqui."
+    }
   ]
 }

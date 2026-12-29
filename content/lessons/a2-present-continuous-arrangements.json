@@ -227,5 +227,73 @@
       "explanation": "Sujeito + am + verbo com -ing + complemento: I'm taking my cousin to the airport.",
       "translation": "Eu vou levar minha prima ao aeroporto."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "We're meeting at the subway station at noon.",
+      "translation": "Vamos nos encontrar na estação de metrô ao meio-dia.",
+      "options": [
+        "Vamos nos encontrar na estação de metrô ao meio-dia.",
+        "Vamos nos encontrar na estação de metrô à meia-noite.",
+        "Nós nos encontramos na estação de metrô ontem."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "She isn't working on Monday.",
+      "translation": "Ela não vai trabalhar na segunda-feira.",
+      "options": [
+        "Ela não vai trabalhar na segunda-feira.",
+        "Ela vai trabalhar na segunda-feira.",
+        "Ela não vai trabalhar na sexta-feira."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "What time are you leaving?",
+      "translation": "A que horas você vai embora?",
+      "options": [
+        "A que horas você vai embora?",
+        "A que horas você chega?",
+        "Por que você vai embora?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "I'm having dinner with my cousin tonight.",
+      "translation": "Vou jantar com a minha prima hoje à noite."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "They are starting a new job on Monday.",
+      "translation": "Eles vão começar em um emprego novo na segunda-feira."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "What are you doing this weekend?",
+      "translation": "O que você vai fazer neste fim de semana?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I'm taking my cousin to the airport.",
+      "translation": "Vou levar minha prima ao aeroporto."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "We aren't staying late tonight.",
+      "translation": "Nós não vamos ficar até tarde hoje."
+    }
   ]
 }

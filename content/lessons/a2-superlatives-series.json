@@ -160,5 +160,73 @@
       "explanation": "The + superlativo + substantivo + of the year: This is the worst series of the year.",
       "translation": "Esta é a pior série do ano."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "This is the worst series of the year.",
+      "translation": "Esta é a pior série do ano.",
+      "options": [
+        "Esta é a pior série do ano.",
+        "Esta é a melhor série do ano.",
+        "Esta é a primeira série do ano."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "It had the longest episodes of all.",
+      "translation": "Ela teve os episódios mais longos de todos.",
+      "options": [
+        "Ela teve os episódios mais longos de todos.",
+        "Ela teve os episódios mais curtos de todos.",
+        "Ela tem mais episódios que todas."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "What's the funniest show on TV?",
+      "translation": "Qual é a série mais engraçada da TV?",
+      "options": [
+        "Qual é a série mais engraçada da TV?",
+        "Qual é a série mais triste da TV?",
+        "Qual é a série mais nova da TV?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "It was the most popular show of the year.",
+      "translation": "Foi a série mais popular do ano."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "That was the biggest surprise of the season.",
+      "translation": "Essa foi a maior surpresa da temporada."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "This is the best restaurant in the city.",
+      "translation": "Este é o melhor restaurante da cidade."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "She is the funniest person I know.",
+      "translation": "Ela é a pessoa mais engraçada que eu conheço."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "It's the scariest movie of all.",
+      "translation": "É o filme mais assustador de todos."
+    }
   ]
 }

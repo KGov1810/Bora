@@ -147,5 +147,73 @@
       "explanation": "A expressão de tempo pode vir no começo da frase: Last month, they visited Chicago.",
       "translation": "No mês passado, elas visitaram Chicago."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "They stayed at the hotel all day.",
+      "translation": "Elas ficaram no hotel o dia todo.",
+      "options": [
+        "Elas ficaram no hotel o dia todo.",
+        "Elas ficam no hotel o dia todo.",
+        "Elas ficaram no parque o dia todo."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "The weather was cold, but the view was amazing.",
+      "translation": "O tempo estava frio, mas a vista era incrível.",
+      "options": [
+        "O tempo estava frio, mas a vista era incrível.",
+        "O tempo estava quente, mas a vista era incrível.",
+        "O tempo está frio, mas a vista é incrível."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "We walked along the lake for two hours.",
+      "translation": "Nós caminhamos pela beira do lago por duas horas.",
+      "options": [
+        "Nós caminhamos pela beira do lago por duas horas.",
+        "Nós caminhamos pela beira do lago às duas horas.",
+        "Nós caminhamos pela beira do rio por duas horas."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "They visited an art museum on Saturday.",
+      "translation": "Elas visitaram um museu de arte no sábado."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "We listened to jazz in a small bar.",
+      "translation": "Nós ouvimos jazz em um bar pequeno."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Last month, we visited the city.",
+      "translation": "No mês passado, nós visitamos a cidade."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "It rained all day on Sunday.",
+      "translation": "Choveu o dia todo no domingo."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "She loved the pizza, but I didn't.",
+      "translation": "Ela adorou a pizza, mas eu não."
+    }
   ]
 }

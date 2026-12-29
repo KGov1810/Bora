@@ -155,5 +155,73 @@
       "explanation": "Na pergunta, is vem antes do sujeito: Is he coming in?",
       "translation": "Ele está entrando?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "She isn't cooking, she's ordering pizza.",
+      "translation": "Ela não está cozinhando, está pedindo pizza.",
+      "options": [
+        "Ela não está cozinhando, está pedindo pizza.",
+        "Ela está cozinhando, não está pedindo pizza.",
+        "Ela não está comendo, está pedindo pizza."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "Someone is knocking at the door.",
+      "translation": "Alguém está batendo na porta.",
+      "options": [
+        "Alguém está batendo na porta.",
+        "Alguém está abrindo a porta.",
+        "Ninguém está batendo na porta."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "Why are they whispering?",
+      "translation": "Por que eles estão cochichando?",
+      "options": [
+        "Por que eles estão cochichando?",
+        "Quando eles estão cochichando?",
+        "Por que ela está cochichando?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "Everybody is laughing in the living room.",
+      "translation": "Todo mundo está rindo na sala."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "He is holding a big sign.",
+      "translation": "Ele está segurando um cartaz grande."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "What are you doing right now?",
+      "translation": "O que você está fazendo agora?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I'm getting ready for a party.",
+      "translation": "Eu estou me preparando para uma festa."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "They aren't working today.",
+      "translation": "Eles não estão trabalhando hoje."
+    }
   ]
 }

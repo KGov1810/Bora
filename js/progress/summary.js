@@ -79,6 +79,43 @@ export function computeProgress(summary, course) {
   };
 }
 
+export function oralLessonId(lessonId) {
+  return `${lessonId}-oral`;
+}
+
+export function computeOralProgress(summary, course) {
+  const lessons = lessonOrder(course).map((id) => course.lessons[id]).filter((lesson) => lesson.oral).map((lesson) => {
+    const total = lesson.oral.length;
+    const full = summary.rounds.filter((item) => item.lessonId === oralLessonId(lesson.id) && item.answered === total);
+    const best = full.length > 0 ? Math.max(...full.map((item) => item.correct)) : null;
+    return { id: lesson.id, title: lesson.title, total, best, fullRounds: full.length, done: best !== null && best / total >= PRACTICED_RATIO };
+  });
+  return { lessons, doneCount: lessons.filter((lesson) => lesson.done).length, totalLessons: lessons.length };
+}
+
+function oralSummaryLines(summary, course) {
+  const oral = computeOralProgress(summary, course);
+  const items = new Map(oral.lessons.flatMap(({ id }) => course.lessons[id].oral.map((item) => [`${oralLessonId(id)}#${item.id}`, { lessonId: id, item }])));
+  const answered = summary.exercises
+    .map((stats) => ({ stats, ...items.get(`${stats.lessonId}#${stats.exerciseId}`) }))
+    .filter(({ item }) => item);
+  const started = oral.lessons.filter((lesson) => lesson.best !== null);
+  if (answered.length === 0 && started.length === 0) return [];
+
+  const missed = answered
+    .filter(({ stats }) => stats.wrong > 0)
+    .sort((a, b) => b.stats.wrong - a.stats.wrong)
+    .slice(0, 10);
+  return [
+    '',
+    `Oral practice: ${oral.doneCount} of ${oral.totalLessons} (full round with at least ${Math.round(PRACTICED_RATIO * 100)}% right)`,
+    ...started.map((lesson) => `- ${lesson.id} (${lesson.title}): best ${lesson.best}/${lesson.total}, ${lesson.fullRounds} full round(s)${lesson.done ? ', done' : ''}`),
+    '',
+    'Most missed oral sentences:',
+    ...(missed.length === 0 ? ['- None yet.'] : missed.map(({ stats, lessonId, item }) => `- ${lessonId}#${item.id} (${item.type}): "${item.sentence}", wrong ${stats.wrong} of ${stats.attempts}, last answer "${stats.lastWrongResponse ?? ''}"`)),
+  ];
+}
+
 /**
  * Builds the plain-text summary the owner pastes to Claude to adapt the next lessons.
  * Written in English, like the rest of the project's working documents.
@@ -115,5 +152,6 @@ export function buildOwnerSummary(summary, course, now = new Date()) {
   }
 
   lines.push('', `To review now: ${progress.review.length} exercise(s) whose last answer was wrong.`);
+  lines.push(...oralSummaryLines(summary, course));
   return lines.join('\n');
 }

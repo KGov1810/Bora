@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { computeProgress, buildOwnerSummary, questionOf } from '../js/progress/summary.js';
+import { computeOralProgress, computeProgress, buildOwnerSummary, questionOf } from '../js/progress/summary.js';
 
 const nine = Array.from({ length: 9 }, (_, i) => ({ id: `q${i + 1}`, type: 'choice', prompt: `Pergunta ${i + 1}?`, options: ['A', 'B'], answer: 0, explanation: '.' }));
 nine[4] = { id: 'q5', type: 'fill-blank', prompt: 'Complete.', sentence: 'Maya ___ work at three.', answers: ['finishes'], explanation: '.' };
@@ -99,4 +99,45 @@ test('Para revisar follows the course order', () => {
 
 test('a reorder question shows its words in alphabetical order, not the answer', () => {
   assert.equal(questionOf({ type: 'reorder', prompt: 'Ordene.', words: ['She', 'always', 'walks', 'to', 'work'] }), 'always · She · to · walks · work');
+});
+
+const ORAL_COURSE = {
+  path: COURSE.path,
+  lessons: {
+    'a2-one': {
+      ...COURSE.lessons['a2-one'],
+      oral: Array.from({ length: 8 }, (_, i) => ({ id: `o${i + 1}`, type: 'repeat', sentence: `It was sentence ${i + 1}.`, translation: '.' })),
+    },
+    'a2-two': COURSE.lessons['a2-two'],
+  },
+};
+const ORAL_SUMMARY = {
+  rounds: [round('a2-one', 's1', 9, 9), round('a2-one-oral', 's2', 5, 8), round('a2-one-oral', 's3', 6, 8), round('a2-one-oral', 's4', 3, 3)],
+  exercises: [
+    { lessonId: 'a2-one-oral', exerciseId: 'o2', attempts: 2, wrong: 2, lastCorrect: false, lastWrongResponse: 'it sentence two' },
+  ],
+};
+
+test('oral progress counts only full rounds with at least 75% right', () => {
+  assert.deepEqual(computeOralProgress(ORAL_SUMMARY, ORAL_COURSE), {
+    lessons: [{ id: 'a2-one', title: 'Lição um', total: 8, best: 6, fullRounds: 2, done: true }],
+    doneCount: 1,
+    totalLessons: 1,
+  });
+});
+
+test('oral answers never change the written progress', () => {
+  const written = { rounds: [ORAL_SUMMARY.rounds[0]], exercises: [] };
+  assert.deepEqual(computeProgress(ORAL_SUMMARY, ORAL_COURSE), computeProgress(written, ORAL_COURSE));
+});
+
+test('the owner summary has a separate oral section', () => {
+  const text = buildOwnerSummary(ORAL_SUMMARY, ORAL_COURSE);
+  assert.match(text, /Oral practice: 1 of 1/);
+  assert.match(text, /- a2-one \(Lição um\): best 6\/8, 2 full round\(s\), done/);
+  assert.match(text, /- a2-one#o2 \(repeat\): "It was sentence 2\.", wrong 2 of 2, last answer "it sentence two"/);
+});
+
+test('the owner summary has no oral section before any oral practice', () => {
+  assert.doesNotMatch(buildOwnerSummary({ rounds: [], exercises: [] }, ORAL_COURSE), /Oral practice/);
 });

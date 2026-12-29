@@ -154,5 +154,73 @@
       "explanation": "Palavra de pergunta + did + sujeito + verbo básico: What did you do before the show?",
       "translation": "O que você fazia antes da série?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "Did you like the movie?",
+      "translation": "Você gostou do filme?",
+      "options": [
+        "Você gostou do filme?",
+        "Você gosta do filme?",
+        "Eles gostaram do filme?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "I didn't have time to prepare.",
+      "translation": "Eu não tive tempo de me preparar.",
+      "options": [
+        "Eu não tive tempo de me preparar.",
+        "Eu tive tempo de me preparar.",
+        "Eu não tenho tempo de me preparar."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "Where did they work before?",
+      "translation": "Onde eles trabalhavam antes?",
+      "options": [
+        "Onde eles trabalhavam antes?",
+        "Onde ele trabalha agora?",
+        "Quando eles trabalhavam?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "My dad didn't say anything.",
+      "translation": "Meu pai não disse nada."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "What did you do last weekend?",
+      "translation": "O que você fez no fim de semana passado?"
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "Did you watch the first episode?",
+      "translation": "Você assistiu ao primeiro episódio?"
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I didn't earn much money.",
+      "translation": "Eu não ganhei muito dinheiro."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "How did you get the job?",
+      "translation": "Como você conseguiu o emprego?"
+    }
   ]
 }

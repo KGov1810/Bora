@@ -154,5 +154,73 @@
       "explanation": "Sujeito + be going to + verbo básico: We're going to relax on the beach.",
       "translation": "Nós vamos relaxar na praia."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "We aren't going to drive at night.",
+      "translation": "Nós não vamos dirigir à noite.",
+      "options": [
+        "Nós não vamos dirigir à noite.",
+        "Nós vamos dirigir à noite.",
+        "Nós não dirigimos à noite."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "She's going to take a lot of photos.",
+      "translation": "Ela vai tirar muitas fotos.",
+      "options": [
+        "Ela vai tirar muitas fotos.",
+        "Ela tirou muitas fotos.",
+        "Eles vão tirar muitas fotos."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "Are you going to rent a car?",
+      "translation": "Você vai alugar um carro?",
+      "options": [
+        "Você vai alugar um carro?",
+        "Você alugou um carro?",
+        "Você vai comprar um carro?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "We are going to relax on the beach.",
+      "translation": "Nós vamos relaxar na praia."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "It's going to be hot all week.",
+      "translation": "Vai fazer calor a semana toda."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "We're going to stop in small towns.",
+      "translation": "Nós vamos parar em cidades pequenas."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I'm not going to work tomorrow.",
+      "translation": "Eu não vou trabalhar amanhã."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "What are you going to do tonight?",
+      "translation": "O que você vai fazer hoje à noite?"
+    }
   ]
 }

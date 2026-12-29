@@ -24,16 +24,16 @@ Add an Oral tab with one round of 8 items per lesson (listen, dictation, repeat 
 - [x] Task 5: Oral tab and round screen
 
 ### Checkpoint 1: Real iPhone (owner)
-- [ ] In the installed app, the sound still plays normally after the microphone was used
-- [ ] The three item types work, and so does the round with the microphone refused
-- [ ] Decision to continue, or to change the design, before writing the content
+- [x] In the installed app, the sound still plays normally after the microphone was used
+- [x] The three item types work (the round with the microphone refused is still to confirm)
+- [x] Decision to continue, with a natural voice (Task 5b)
 
 ### Phase 2: Progress and discovery
-- [ ] Task 6: Oral progress, owner summary, and "Praticar o oral" on the success screen
+- [x] Task 6: Oral progress, owner summary, and "Praticar o oral" on the success screen
 
 ### Phase 3: Content
-- [ ] Task 7: `oral` blocks of units 1 to 3 (9 remaining lessons)
-- [ ] Task 8: `oral` blocks of units 4 to 7 (10 lessons)
+- [x] Task 7: `oral` blocks of units 1 to 3 (9 remaining lessons)
+- [x] Task 8: `oral` blocks of units 4 to 7 (10 lessons)
 - [ ] Task 9: Remove `spikes/` and close the module documents
 
 ### Checkpoint 2: Complete

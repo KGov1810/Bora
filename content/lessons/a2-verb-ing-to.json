@@ -148,5 +148,73 @@
       "explanation": "Would + you + like + to + verbo.",
       "translation": "Você gostaria de praticar comigo?"
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "I enjoy trying new recipes.",
+      "translation": "Eu gosto de experimentar receitas novas.",
+      "options": [
+        "Eu gosto de experimentar receitas novas.",
+        "Eu quero experimentar receitas novas.",
+        "Eu parei de experimentar receitas novas."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "She decided to stay at home.",
+      "translation": "Ela decidiu ficar em casa.",
+      "options": [
+        "Ela decidiu ficar em casa.",
+        "Ela decidiu sair de casa.",
+        "Ela gosta de ficar em casa."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "Would you like to cook with me?",
+      "translation": "Você gostaria de cozinhar comigo?",
+      "options": [
+        "Você gostaria de cozinhar comigo?",
+        "Você gosta de cozinhar comigo?",
+        "Você cozinhou para mim?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "I need to practice speaking every day.",
+      "translation": "Eu preciso praticar a fala todos os dias."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "He finished reading his first book.",
+      "translation": "Ele terminou de ler o primeiro livro dele."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "I want to improve my English.",
+      "translation": "Eu quero melhorar meu inglês."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I don't mind making mistakes.",
+      "translation": "Eu não me importo de cometer erros."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "We hope to go back next year.",
+      "translation": "Nós esperamos voltar no ano que vem."
+    }
   ]
 }

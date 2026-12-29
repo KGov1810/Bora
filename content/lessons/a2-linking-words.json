@@ -149,5 +149,73 @@
       "explanation": "Primeiro o resultado (I went to bed), depois because + a causa.",
       "translation": "Eu fui para a cama porque estava cansado."
     }
+  ],
+  "oral": [
+    {
+      "id": "o1",
+      "type": "listen",
+      "sentence": "I was tired, so I went to bed.",
+      "translation": "Eu estava cansado, então fui para a cama.",
+      "options": [
+        "Eu estava cansado, então fui para a cama.",
+        "Eu estava cansado, mas não fui para a cama.",
+        "Eu estou cansado, então vou para a cama."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o2",
+      "type": "listen",
+      "sentence": "Although it was raining, we went out.",
+      "translation": "Embora estivesse chovendo, nós saímos.",
+      "options": [
+        "Embora estivesse chovendo, nós saímos.",
+        "Estava chovendo, então nós não saímos.",
+        "Embora esteja chovendo, nós vamos sair."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o3",
+      "type": "listen",
+      "sentence": "She stayed home because she was sick.",
+      "translation": "Ela ficou em casa porque estava doente.",
+      "options": [
+        "Ela ficou em casa porque estava doente.",
+        "Ela ficou doente porque saiu de casa.",
+        "Ela saiu de casa, mas estava doente."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "o4",
+      "type": "dictation",
+      "sentence": "I like the series because it's funny.",
+      "translation": "Eu gosto da série porque ela é engraçada."
+    },
+    {
+      "id": "o5",
+      "type": "dictation",
+      "sentence": "While I was cooking, the phone rang.",
+      "translation": "Enquanto eu estava cozinhando, o telefone tocou."
+    },
+    {
+      "id": "o6",
+      "type": "repeat",
+      "sentence": "It was expensive, but I bought it.",
+      "translation": "Era caro, mas eu comprei."
+    },
+    {
+      "id": "o7",
+      "type": "repeat",
+      "sentence": "I was hungry, so I made a sandwich.",
+      "translation": "Eu estava com fome, então fiz um sanduíche."
+    },
+    {
+      "id": "o8",
+      "type": "repeat",
+      "sentence": "Although it isn't easy, I like it.",
+      "translation": "Embora não seja fácil, eu gosto."
+    }
   ]
 }
