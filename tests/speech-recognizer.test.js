@@ -41,7 +41,7 @@ test('is not supported without the browser API', async () => {
 test('listens in American English and returns what was heard', async () => {
   const { recognizer, instances } = setup();
   const interim = [];
-  const heard = recognizer.listen((text) => interim.push(text));
+  const heard = recognizer.listen({ onInterim: (text) => interim.push(text) });
   assert.equal(instances[0].lang, 'en-US');
   instances[0].say('it was');
   instances[0].say('it was raining');
@@ -79,7 +79,7 @@ test('stops after ten seconds, and releases the microphone if the browser never 
   const heard = recognizer.listen();
   fire(10000);
   assert.deepEqual(instances[0].calls, ['start', 'stop']);
-  fire(1500);
+  fire(500);
   assert.equal((await heard).status, 'silence');
   assert.equal(instances[0].calls.at(-1), 'abort');
   assert.equal(timers.size, 0);
@@ -89,10 +89,20 @@ test('stops after a pause once something was heard', async () => {
   const { recognizer, instances, fire } = setup();
   const heard = recognizer.listen();
   instances[0].say('it was raining');
-  fire(2500);
+  fire(1500);
   assert.deepEqual(instances[0].calls, ['start', 'stop']);
   instances[0].onend();
   assert.equal((await heard).transcript, 'it was raining');
+});
+
+test('answers at once when the whole sentence was heard', async () => {
+  const { recognizer, instances, timers } = setup();
+  const heard = recognizer.listen({ isComplete: (text) => text === 'it was raining' });
+  instances[0].say('it was');
+  instances[0].say('it was raining');
+  assert.deepEqual(await heard, { status: 'heard', transcript: 'it was raining' });
+  assert.equal(instances[0].calls.at(-1), 'abort');
+  assert.equal(timers.size, 0);
 });
 
 test('stop keeps what was heard; cancel drops it', async () => {

@@ -2,6 +2,7 @@ import { h } from '../dom.js';
 import { loadLesson } from '../content/load.js';
 import { buildAttempt, makeId } from '../progress/record.js';
 import { recorder } from '../progress/recorder.js';
+import { compareSentences } from '../speech/compare.js';
 import { createOralSession } from '../speech/oral-session.js';
 import { createReadAloud } from '../speech/read-aloud.js';
 import { createRecognizer } from '../speech/recognizer.js';
@@ -95,7 +96,7 @@ function feedbackPanel(item, result, isLast, t, onContinue) {
   );
 }
 
-function repeatControls(t, { stopSound, onHeard, onLeaveOut }) {
+function repeatControls(t, { stopSound, isComplete, onHeard, onLeaveOut }) {
   const status = h('p', { class: 'speak-status', role: 'status' });
   const button = h('button', { type: 'button', class: 'primary-button speak-button' });
   const privacy = h('p', { class: 'speak-privacy' }, t('speaking.privacy'));
@@ -137,8 +138,11 @@ function repeatControls(t, { stopSound, onHeard, onLeaveOut }) {
     listening = true;
     showButton();
     status.textContent = t('speaking.listening');
-    const { status: outcome, transcript } = await recognizer.listen((text) => {
-      status.textContent = text;
+    const { status: outcome, transcript } = await recognizer.listen({
+      onInterim: (text) => {
+        status.textContent = text;
+      },
+      isComplete,
     });
     listening = false;
     if (!button.isConnected) return;
@@ -275,6 +279,7 @@ export async function renderSpeakingSession(container, t, context) {
       noVoice,
       repeatControls(t, {
         stopSound: readAloud.stop,
+        isComplete: (text) => compareSentences(item.sentence, text).ratio === 1,
         onHeard: submit,
         onLeaveOut: () => {
           session.leaveOutSpeaking();

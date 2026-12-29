@@ -1,6 +1,6 @@
 const MAX_DURATION = 10000;
-const PAUSE = 2500;
-const END_GRACE = 1500;
+const PAUSE = 1500;
+const END_GRACE = 500;
 
 const STATUS_BY_ERROR = {
   'not-allowed': 'denied',
@@ -17,7 +17,7 @@ export function createRecognizer({
 }) {
   let active = null;
 
-  const listen = (onInterim = () => {}) => {
+  const listen = ({ onInterim = () => {}, isComplete = () => false } = {}) => {
     if (!Recognition) return Promise.resolve({ status: 'unavailable', transcript: '' });
     active?.cancel();
 
@@ -79,6 +79,11 @@ export function createRecognizer({
         if (settled) return;
         transcript = Array.from(event.results, (result) => result[0].transcript.trim()).join(' ').trim();
         onInterim(transcript);
+        if (isComplete(transcript)) {
+          finish();
+          release();
+          return;
+        }
         setNamedTimer('pause', stop, PAUSE);
       };
       recognition.onerror = (event) => {

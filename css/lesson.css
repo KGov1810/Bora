@@ -374,7 +374,8 @@
   color: var(--color-on-primary);
 }
 
-.listen-button svg {
+.listen-button svg,
+.slow-toggle svg {
   width: 18px;
   height: 18px;
 }
@@ -382,11 +383,6 @@
 .slow-toggle {
   border: 1.5px solid var(--color-border);
   background: none;
-  color: var(--color-muted);
-}
-
-.slow-toggle[aria-pressed="true"] {
-  border-color: var(--color-primary);
   color: var(--color-primary);
 }
 
