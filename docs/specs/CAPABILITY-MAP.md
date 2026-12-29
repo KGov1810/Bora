@@ -17,18 +17,18 @@ Approved: 2026-10-26
 | `exercises` | Multiple choice, fill-in, dictation, local auto-grading | `content-format` |
 | `progress` | Online storage, stats, export of frequent mistakes | `access`, `exercises` |
 | `ai-correction` | Free-writing correction with Claude Haiku 5.5 | `access`, `progress` |
-| `speech` | Text-to-speech, speech recognition or iOS dictation, spoken-answer correction | `exercises`, `ai-correction` |
+| `speech` | Listening, dictation and repeating aloud, with the iPhone's voices and speech recognition | `lessons`, `progress` |
 
 ## Build order
 
-Updated 2026-10-26: `lessons` and `exercises` come before `access`, so the learner can start studying before any server exists.
+Updated 2026-10-26: `lessons` and `exercises` come before `access`, so the learner can start studying before any server exists. Updated 2026-12-29: `speech` comes before `ai-correction`, because its first version needs neither the AI nor a paid service.
 
 0. ✅ Speech recognition feasibility spike on the target iPhone
 1. ✅ `app-shell`, ✅ `content-format`
 2. ✅ `lessons`, ✅ `exercises`
 3. ✅ `access`, ✅ `progress`
-4. `ai-correction`
-5. `speech`
+4. `speech` (spec approved)
+5. `ai-correction`
 
 ## Architecture
 
