@@ -25,3 +25,8 @@ export function splitGlossaryMarks(paragraph) {
   if (position < paragraph.length) segments.push({ text: paragraph.slice(position) });
   return segments;
 }
+
+export function splitSentences(paragraph) {
+  const sentences = paragraph.match(/.*?[.!?]+["”]?(?=\s|$)|.+$/g) ?? [];
+  return sentences.map((sentence) => sentence.trim()).filter(Boolean);
+}

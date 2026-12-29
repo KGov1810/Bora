@@ -9,10 +9,34 @@
   "text": {
     "title": "A Day in the Life of a Barista",
     "paragraphs": [
-      "Maya is twenty-six, and she lives in Brooklyn, New York. She works as a barista in a small coffee shop near her apartment. Her day usually starts very early.",
-      "Maya [[gets up]] at five thirty every morning. She takes a quick shower, but she never eats breakfast at home. She always walks to work, because the shop is only [[ten minutes away]].",
-      "The shop opens at six thirty. The first [[customers]] are often nurses and taxi drivers. They don't have much time, so they order their coffee [[to go]]. Maya knows a lot of them by name.",
-      "In the afternoon, the shop is usually quiet. Maya cleans the coffee machines and [[restocks]] the cups and the milk. She finishes work at three. She takes a dance class [[twice a week]], and on Sundays she sometimes has dinner with her parents in New Jersey."
+      "Maya is twenty-six, and she lives in Brooklyn, New York. She works as a barista in a small coffee shop [[near]] her apartment. Her day usually starts very [[early]].",
+      "Maya [[gets up]] at five thirty every morning. She [[takes a quick shower]], but she never eats breakfast at home. She always [[walks to work]], because the shop is only [[ten minutes away]].",
+      "The shop opens at six thirty. The first [[customers]] are often [[nurses]] and taxi drivers. They don't have much time, so they order their coffee [[to go]]. Maya knows a lot of them [[by name]].",
+      "In the afternoon, the shop is usually [[quiet]]. Maya cleans the coffee machines and [[restocks]] the cups and the milk. She finishes work at three. She takes a dance class [[twice a week]], and on Sundays she sometimes has dinner with her parents in New Jersey."
+    ],
+    "translations": [
+      [
+        "A Maya tem vinte e seis anos e mora no Brooklyn, em Nova York.",
+        "Ela trabalha como barista em uma pequena cafeteria perto do apartamento dela.",
+        "O dia dela geralmente começa muito cedo."
+      ],
+      [
+        "A Maya se levanta às cinco e meia todas as manhãs.",
+        "Ela toma um banho rápido, mas nunca toma café da manhã em casa.",
+        "Ela sempre vai a pé para o trabalho, porque a cafeteria fica a apenas dez minutos."
+      ],
+      [
+        "A cafeteria abre às seis e meia.",
+        "Os primeiros clientes muitas vezes são enfermeiros e taxistas.",
+        "Eles não têm muito tempo, então pedem o café para viagem.",
+        "A Maya conhece muitos deles pelo nome."
+      ],
+      [
+        "À tarde, a cafeteria geralmente fica tranquila.",
+        "A Maya limpa as máquinas de café e repõe os copos e o leite.",
+        "Ela termina o trabalho às três.",
+        "Ela faz aula de dança duas vezes por semana e, aos domingos, às vezes janta com os pais em Nova Jersey."
+      ]
     ]
   },
   "glossary": {
@@ -21,7 +45,14 @@
     "customers": { "pt": "clientes" },
     "to go": { "pt": "para viagem", "note": "Num café: \"For here or to go?\" = \"Para comer aqui ou para levar?\"" },
     "restocks": { "pt": "repõe", "note": "to restock = repor o estoque" },
-    "twice a week": { "pt": "duas vezes por semana", "note": "once = uma vez, twice = duas vezes, three times = três vezes" }
+    "twice a week": { "pt": "duas vezes por semana", "note": "once = uma vez, twice = duas vezes, three times = três vezes" },
+    "near": { "pt": "perto de" },
+    "early": { "pt": "cedo" },
+    "takes a quick shower": { "pt": "toma um banho rápido", "note": "take a shower = tomar banho" },
+    "walks to work": { "pt": "vai a pé para o trabalho" },
+    "nurses": { "pt": "enfermeiros, enfermeiras" },
+    "by name": { "pt": "pelo nome" },
+    "quiet": { "pt": "tranquilo, silencioso" }
   },
   "grammar": {
     "title": "Present simple: rotinas e hábitos",
@@ -52,7 +83,8 @@
       "type": "true-false",
       "statement": "Maya eats breakfast at home every day.",
       "answer": false,
-      "explanation": "Falso: ela nunca toma café da manhã em casa (\"she never eats breakfast at home\")."
+      "explanation": "Falso: ela nunca toma café da manhã em casa (\"she never eats breakfast at home\").",
+      "translation": "A Maya toma café da manhã em casa todos os dias."
     },
     {
       "id": "q3",
@@ -67,7 +99,8 @@
       "type": "true-false",
       "statement": "Maya takes a dance class twice a week.",
       "answer": true,
-      "explanation": "Verdadeiro: \"She takes a dance class twice a week\" (duas vezes por semana)."
+      "explanation": "Verdadeiro: \"She takes a dance class twice a week\" (duas vezes por semana).",
+      "translation": "A Maya faz aula de dança duas vezes por semana."
     },
     {
       "id": "q5",
@@ -76,7 +109,8 @@
       "sentence": "Maya ___ work at three.",
       "answers": ["finishes"],
       "hint": "finish",
-      "explanation": "Com she (Maya), verbos que terminam em -sh ganham -es: finish → finishes."
+      "explanation": "Com she (Maya), verbos que terminam em -sh ganham -es: finish → finishes.",
+      "translation": "A Maya termina o trabalho às três."
     },
     {
       "id": "q6",
@@ -85,7 +119,8 @@
       "sentence": "The nurses ___ have much time.",
       "answers": ["don't", "do not"],
       "hint": "não",
-      "explanation": "Com they (the nurses), a negativa usa don't (do not) + o verbo na forma básica."
+      "explanation": "Com they (the nurses), a negativa usa don't (do not) + o verbo na forma básica.",
+      "translation": "Os enfermeiros não têm muito tempo."
     },
     {
       "id": "q7",
@@ -94,21 +129,24 @@
       "sentence": "My brother ___ in Chicago.",
       "answers": ["lives"],
       "hint": "live",
-      "explanation": "Com he (my brother), o verbo ganha -s: live → lives."
+      "explanation": "Com he (my brother), o verbo ganha -s: live → lives.",
+      "translation": "Meu irmão mora em Chicago."
     },
     {
       "id": "q8",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["She", "always", "walks", "to", "work"],
-      "explanation": "O advérbio de frequência vem antes do verbo principal: She always walks to work."
+      "explanation": "O advérbio de frequência vem antes do verbo principal: She always walks to work.",
+      "translation": "Ela sempre vai a pé para o trabalho."
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["The", "shop", "is", "usually", "quiet", "in", "the", "afternoon"],
-      "explanation": "Com o verbo to be, o advérbio vem depois dele: is usually quiet."
+      "explanation": "Com o verbo to be, o advérbio vem depois dele: is usually quiet.",
+      "translation": "A cafeteria geralmente fica tranquila à tarde."
     }
   ]
 }

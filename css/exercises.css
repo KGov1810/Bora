@@ -291,6 +291,28 @@ a.primary-button,
   font-weight: 700;
 }
 
+.feedback-translation {
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.feedback-translation-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-muted);
+}
+
+.typo-note {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.typo-note:empty {
+  display: none;
+}
+
 .feedback .primary-button {
   margin-top: 8px;
 }
@@ -394,9 +416,8 @@ a.primary-button,
 
 .summary-actions .primary-button,
 .summary-actions .secondary-button {
-  display: block;
+  padding: 10px 16px;
   text-align: center;
-  text-decoration: none;
 }
 
 @keyframes success-pop {

@@ -9,11 +9,37 @@
   "text": {
     "title": "Welcome to the Maple Street Hotel",
     "paragraphs": [
-      "The Maple Street Hotel is in a quiet neighborhood in Portland, Oregon, ten minutes from [[downtown]]. Here is a short guide to the area around the hotel.",
-      "There is a big park [[across the street]]. In the morning, there are always people running or walking their dogs. There is also a small [[farmers market]] in the park every Saturday.",
+      "The Maple Street Hotel is in a quiet [[neighborhood]] in Portland, Oregon, ten minutes from [[downtown]]. Here is a short guide to the [[area around]] the hotel.",
+      "There is a big park [[across the street]]. In the morning, there are always people running or [[walking their dogs]]. There is also a small [[farmers market]] in the park every Saturday.",
       "On Maple Street, there are some great places to eat. There's a Mexican restaurant, a pizza place and two coffee shops. There isn't a supermarket on our street, but there is one [[two blocks away]].",
-      "Are there any museums [[nearby]]? Yes, there are! The Art Museum is a fifteen-minute walk from the hotel. There aren't any big shopping malls in the neighborhood, but there are some cute little shops on Pine Street.",
-      "Do you need help? There is always someone at the [[front desk]], day and night."
+      "Are there any museums [[nearby]]? Yes, there are! The Art Museum is [[a fifteen-minute walk]] from the hotel. There aren't any big [[shopping malls]] in the neighborhood, but there are some [[cute]] little shops on Pine Street.",
+      "Do you need [[help]]? There is always someone at the [[front desk]], day and night."
+    ],
+    "translations": [
+      [
+        "O Maple Street Hotel fica em um bairro tranquilo de Portland, no Oregon, a dez minutos do centro.",
+        "Aqui está um pequeno guia da região em volta do hotel."
+      ],
+      [
+        "Há um parque grande do outro lado da rua.",
+        "De manhã, sempre há pessoas correndo ou passeando com seus cachorros.",
+        "Também há uma pequena feira no parque todo sábado."
+      ],
+      [
+        "Na Maple Street, há alguns ótimos lugares para comer.",
+        "Há um restaurante mexicano, uma pizzaria e duas cafeterias.",
+        "Não há supermercado na nossa rua, mas há um a dois quarteirões daqui."
+      ],
+      [
+        "Há museus por perto?",
+        "Sim, há!",
+        "O Museu de Arte fica a quinze minutos a pé do hotel.",
+        "Não há grandes shoppings no bairro, mas há algumas lojinhas bonitinhas na Pine Street."
+      ],
+      [
+        "Você precisa de ajuda?",
+        "Sempre há alguém na recepção, dia e noite."
+      ]
     ]
   },
   "glossary": {
@@ -22,7 +48,14 @@
     "farmers market": { "pt": "feira (de produtores)" },
     "two blocks away": { "pt": "a dois quarteirões daqui", "note": "block = quarteirão; nos EUA, as distâncias na cidade são contadas em blocks." },
     "nearby": { "pt": "perto, por perto" },
-    "front desk": { "pt": "recepção (do hotel)" }
+    "front desk": { "pt": "recepção (do hotel)" },
+    "neighborhood": { "pt": "bairro", "note": "Nos EUA, neighborhood; na Inglaterra, neighbourhood." },
+    "area around": { "pt": "região em volta de" },
+    "walking their dogs": { "pt": "passeando com seus cachorros" },
+    "a fifteen-minute walk": { "pt": "uma caminhada de quinze minutos" },
+    "shopping malls": { "pt": "shoppings", "note": "Em inglês, shopping sozinho significa \"compras\"." },
+    "cute": { "pt": "bonitinho, fofo" },
+    "help": { "pt": "ajuda" }
   },
   "grammar": {
     "title": "There is / there are: dizer o que tem em um lugar",
@@ -53,7 +86,8 @@
       "type": "true-false",
       "statement": "There is a supermarket on Maple Street.",
       "answer": false,
-      "explanation": "Falso: \"There isn't a supermarket on our street\". O supermercado fica a dois quarteirões."
+      "explanation": "Falso: \"There isn't a supermarket on our street\". O supermercado fica a dois quarteirões.",
+      "translation": "Há um supermercado na Maple Street."
     },
     {
       "id": "q3",
@@ -68,7 +102,8 @@
       "type": "true-false",
       "statement": "There are some small shops on Pine Street.",
       "answer": true,
-      "explanation": "Verdadeiro: \"there are some cute little shops on Pine Street\"."
+      "explanation": "Verdadeiro: \"there are some cute little shops on Pine Street\".",
+      "translation": "Há algumas lojas pequenas na Pine Street."
     },
     {
       "id": "q5",
@@ -76,7 +111,8 @@
       "prompt": "Complete com is ou are.",
       "sentence": "There ___ two coffee shops on Maple Street.",
       "answers": ["are"],
-      "explanation": "Two coffee shops está no plural, então usamos there are."
+      "explanation": "Two coffee shops está no plural, então usamos there are.",
+      "translation": "Há duas cafeterias na Maple Street."
     },
     {
       "id": "q6",
@@ -84,7 +120,8 @@
       "prompt": "Complete com some ou any.",
       "sentence": "There aren't ___ big shopping malls in the neighborhood.",
       "answers": ["any"],
-      "explanation": "Em frases negativas, usamos any: there aren't any malls."
+      "explanation": "Em frases negativas, usamos any: there aren't any malls.",
+      "translation": "Não há grandes shoppings no bairro."
     },
     {
       "id": "q7",
@@ -92,7 +129,8 @@
       "prompt": "Complete a pergunta.",
       "sentence": "___ there a pharmacy near the hotel?",
       "answers": ["Is"],
-      "explanation": "Na pergunta, is vem antes de there. A pharmacy está no singular, então: Is there...?"
+      "explanation": "Na pergunta, is vem antes de there. A pharmacy está no singular, então: Is there...?",
+      "translation": "Há uma farmácia perto do hotel?"
     },
     {
       "id": "q8",
@@ -111,7 +149,8 @@
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["Are", "there", "any", "museums", "nearby?"],
-      "explanation": "Na pergunta, are vem antes de there, e usamos any: Are there any museums nearby?"
+      "explanation": "Na pergunta, are vem antes de there, e usamos any: Are there any museums nearby?",
+      "translation": "Há museus por perto?"
     }
   ]
 }

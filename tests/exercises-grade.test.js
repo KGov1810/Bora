@@ -50,3 +50,9 @@ test('reorder: missing words are wrong', () => {
 test('an unknown type throws', () => {
   assert.throws(() => gradeExercise({ type: 'essay' }, 'x'), /Unsupported exercise type "essay"/);
 });
+
+test('reorder: an alternative order is correct', () => {
+  const exercise = { ...REORDER, words: ['It', 'will', 'probably', 'rain'], alternatives: [['It', 'probably', 'will', 'rain']] };
+  assert.equal(gradeExercise(exercise, ['It', 'probably', 'will', 'rain']).correct, true);
+  assert.equal(gradeExercise(exercise, ['It', 'will', 'rain', 'probably']).correct, false);
+});

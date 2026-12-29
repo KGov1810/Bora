@@ -146,7 +146,7 @@
 }
 
 .reading-hint {
-  margin: 0;
+  margin: 0 0 12px;
   font-size: 13px;
   color: var(--color-muted);
 }
@@ -173,6 +173,17 @@
   background: color-mix(in srgb, var(--color-primary) 18%, transparent);
   border-radius: 6px;
   text-decoration-style: solid;
+}
+
+.sentence {
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sentence.is-open {
+  background: color-mix(in srgb, var(--color-primary) 14%, transparent);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .lesson-section h2 {
@@ -298,6 +309,16 @@
 .glossary-pt {
   font-size: 20px;
   font-weight: 700;
+}
+
+.glossary-card.is-sentence .glossary-term {
+  display: none;
+}
+
+.glossary-card.is-sentence .glossary-pt {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .glossary-note {

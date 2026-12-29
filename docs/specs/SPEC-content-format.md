@@ -136,8 +136,9 @@ docs/
 | `text.title`, `text.paragraphs` | English. At least one paragraph. |
 | Glossary marks | `[[word]]` in a paragraph. The key is the marked text in lower case. Every mark must have a `glossary` entry, and every entry must be used at least once. Marks cannot be nested or empty. |
 | `glossary.<key>.pt` | Non-empty pt-BR translation. `note` is optional. |
+| `text.translations` | One list per paragraph, with one pt-BR translation per sentence (split by `splitSentences`). Optional for the validator, so that older cached lessons still open; a test requires it in every file of the repository. |
 | `grammar` | `title`, at least one `explanation` paragraph, at least one `{ en, pt }` example. |
-| `exercises` | At least 3. Each `id` is unique within the lesson. Every exercise has a non-empty pt-BR `explanation`. |
+| `exercises` | At least 3. Each `id` is unique within the lesson. Every exercise has a non-empty pt-BR `explanation`, and a pt-BR `translation` of its English sentence (required by a test, except for `choice`). |
 
 ### Exercise types
 
@@ -146,7 +147,7 @@ docs/
 | `choice` | `prompt`, `options` (2 to 5 strings), `answer` (index) | The chosen index equals `answer`. |
 | `true-false` | `statement` (English), `answer` (boolean) | The chosen value equals `answer`. |
 | `fill-blank` | `prompt`, `sentence` with exactly one `___`, `answers` (at least one accepted string), optional `hint` | The typed text matches one of `answers` after normalization. |
-| `reorder` | `prompt`, `words` (2 to 12, in the correct order) | The words are put back in exactly that order. The app shuffles them for display. |
+| `reorder` | `prompt`, `words` (2 to 12, in the correct order), optional `alternatives` (other correct orders of the same words) | The words are put back in that order, or in one of the `alternatives`. The app shuffles them for display. |
 
 **Normalization for `fill-blank`:** trim, lower case, collapse inner spaces, and turn curly apostrophes (’) into straight ones ('). This way, "Visited", " visited " and "didn’t" all count when the expected answers are "visited" and "didn't".
 

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-can-could-requests",
+  "level": "A2",
+  "title": "No balcão do aeroporto",
+  "grammarPoint": "Can / could for ability and polite requests",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "At the Check-in Desk",
+    "paragraphs": [
+      "Agent: Good morning! Can I see your passport, please?",
+      "Bruno: Of course. [[Here you are]]. Can I take this [[backpack]] on the plane?",
+      "Agent: Yes, you can. Could you put the suitcase on the [[scale]], please? Hmm, it's too [[heavy]]. It's twenty-five kilos, and the limit is twenty-three.",
+      "Bruno: Oh no! Could I [[move]] some clothes to my backpack?",
+      "Agent: [[Sure]], no problem. [[Take your time]].",
+      "Bruno: Done! Sorry, my English isn't perfect. Two years ago, I couldn't [[say a word]]!",
+      "Agent: Your English is great! Do you prefer a [[window seat]] or an [[aisle seat]]?",
+      "Bruno: A window seat, please. I can't sleep in an aisle seat.",
+      "Agent: Here is your boarding pass. You can go to [[gate]] 14. [[Boarding]] starts at ten fifteen.",
+      "Bruno: Could you repeat that more [[slowly]], please?",
+      "Agent: Of course! Gate 14, at ten fifteen. Have a nice flight!"
+    ],
+    "translations": [
+      [
+        "Atendente: Bom dia!",
+        "Posso ver o seu passaporte, por favor?"
+      ],
+      [
+        "Bruno: Claro.",
+        "Aqui está.",
+        "Posso levar esta mochila no avião?"
+      ],
+      [
+        "Atendente: Pode, sim.",
+        "Você poderia colocar a mala na balança, por favor?",
+        "Hum, está pesada demais.",
+        "Tem vinte e cinco quilos, e o limite é vinte e três."
+      ],
+      [
+        "Bruno: Ah, não!",
+        "Eu poderia passar algumas roupas para a minha mochila?"
+      ],
+      [
+        "Atendente: Claro, sem problema.",
+        "Não tenha pressa."
+      ],
+      [
+        "Bruno: Pronto!",
+        "Desculpe, meu inglês não é perfeito.",
+        "Dois anos atrás, eu não conseguia dizer uma palavra!"
+      ],
+      [
+        "Atendente: Seu inglês é ótimo!",
+        "Você prefere um assento na janela ou no corredor?"
+      ],
+      [
+        "Bruno: Na janela, por favor.",
+        "Não consigo dormir em um assento no corredor."
+      ],
+      [
+        "Atendente: Aqui está o seu cartão de embarque.",
+        "Você pode ir para o portão 14.",
+        "O embarque começa às dez e quinze."
+      ],
+      [
+        "Bruno: Você poderia repetir mais devagar, por favor?"
+      ],
+      [
+        "Atendente: Claro!",
+        "Portão 14, às dez e quinze.",
+        "Tenha um bom voo!"
+      ]
+    ]
+  },
+  "glossary": {
+    "here you are": { "pt": "aqui está", "note": "Usamos ao entregar algo a alguém." },
+    "backpack": { "pt": "mochila" },
+    "scale": { "pt": "balança" },
+    "heavy": { "pt": "pesado, pesada", "note": "O contrário é light (leve)." },
+    "move": { "pt": "passar, mudar de lugar" },
+    "sure": { "pt": "claro, com certeza" },
+    "take your time": { "pt": "não tenha pressa" },
+    "say a word": { "pt": "dizer uma palavra" },
+    "window seat": { "pt": "assento na janela" },
+    "aisle seat": { "pt": "assento no corredor", "note": "O s de aisle não é pronunciado: \"áil\"." },
+    "gate": { "pt": "portão (de embarque)" },
+    "boarding": { "pt": "embarque" },
+    "slowly": { "pt": "devagar" }
+  },
+  "grammar": {
+    "title": "Can e could: capacidade e pedidos educados",
+    "explanation": [
+      "Can fala do que sabemos ou conseguimos fazer: I can swim. A negativa é can't: I can't sleep in an aisle seat.",
+      "Could é o passado de can: Two years ago, I couldn't say a word. Usamos could para capacidades gerais no passado.",
+      "Can também serve para pedir algo ou pedir permissão: Can I see your passport? Could faz a mesma coisa, mas é mais educado, como \"poderia\" em português: Could you repeat that, please?",
+      "Depois de can e could, o verbo fica na forma básica, sem to e sem -s: she can speak, e não she can to speak nem she can speaks.",
+      "Na pergunta, can e could vêm antes do sujeito, sem do nem did: Can I take this backpack? Could you help me? Em viagem, Could you repeat that more slowly, please? vai salvar você muitas vezes!"
+    ],
+    "examples": [
+      { "en": "Can I see your passport, please?", "pt": "Posso ver o seu passaporte, por favor?" },
+      { "en": "Could you repeat that more slowly, please?", "pt": "Você poderia repetir mais devagar, por favor?" },
+      { "en": "I can't sleep on planes.", "pt": "Eu não consigo dormir em aviões." },
+      { "en": "Two years ago, I couldn't speak English.", "pt": "Dois anos atrás, eu não sabia falar inglês." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Qual é o problema com a mala do Bruno?",
+      "options": ["Está pesada demais", "Está quebrada", "É grande demais"],
+      "answer": 0,
+      "explanation": "A atendente diz: \"it's too heavy\". Tem 25 quilos, e o limite é 23."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Bruno can take his backpack on the plane.",
+      "answer": true,
+      "explanation": "Verdadeiro: ele pergunta, e a atendente responde \"Yes, you can\".",
+      "translation": "O Bruno pode levar a mochila no avião."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "Como o Bruno resolve o problema da mala?",
+      "options": ["Passa algumas roupas para a mochila", "Paga uma taxa", "Compra outra mala"],
+      "answer": 0,
+      "explanation": "Ele pergunta: \"Could I move some clothes to my backpack?\""
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "Bruno wants an aisle seat.",
+      "answer": false,
+      "explanation": "Falso: ele pede \"a window seat\", porque não consegue dormir no corredor.",
+      "translation": "O Bruno quer um assento no corredor."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete o pedido educado com could.",
+      "sentence": "___ you repeat that, please?",
+      "answers": ["Could"],
+      "explanation": "Could you...? é um pedido educado, como \"você poderia...?\".",
+      "translation": "Você poderia repetir, por favor?"
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de could.",
+      "sentence": "Two years ago, Bruno ___ speak English.",
+      "answers": ["couldn't", "could not"],
+      "explanation": "Capacidade no passado, na negativa: couldn't (could not).",
+      "translation": "Dois anos atrás, o Bruno não sabia falar inglês."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Depois de can, use o verbo na forma básica.",
+      "sentence": "Can I ___ this backpack on the plane?",
+      "answers": ["take"],
+      "hint": "taking",
+      "explanation": "Depois de can, o verbo fica na forma básica: can take.",
+      "translation": "Posso levar esta mochila no avião?"
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "Você quer pedir a conta em um restaurante. O que você diz?",
+      "options": ["Could I have the check, please?", "Could I to have the check, please?", "I could have the check, please?"],
+      "answer": 0,
+      "explanation": "Na pergunta, could vem antes de I, e o verbo fica sem to: Could I have...?",
+      "translation": "Eu poderia receber a conta, por favor?"
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Could", "you", "put", "the", "suitcase", "on", "the", "scale?"],
+      "explanation": "Could + you + verbo básico + objeto + lugar.",
+      "translation": "Você poderia colocar a mala na balança?"
+    }
+  ]
+}

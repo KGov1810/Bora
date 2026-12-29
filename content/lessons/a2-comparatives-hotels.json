@@ -10,10 +10,37 @@
     "title": "Two Hotels in Miami Beach",
     "paragraphs": [
       "Last month, I spent two nights in two different hotels in Miami Beach. Here is my [[comparison]].",
-      "The Palm Hotel is cheaper than the Sea Breeze: $120 a night [[instead of]] $180. It's also closer to the beach, only two minutes away. But the rooms are smaller, and the beds are less [[comfortable]].",
-      "The Sea Breeze is more expensive, but it's newer and much quieter. The [[staff]] were friendlier, and the breakfast was better: fresh fruit, eggs and great coffee. At the Palm, the breakfast was worse: just bread and juice.",
-      "So, is the Palm as nice as the Sea Breeze? Not really. But it isn't as expensive, [[either]]. If you want to save money and spend all day at the beach, choose the Palm. If you want to rest, the Sea Breeze is the better [[choice]].",
-      "My rating: the Palm, 3 out of 5. The Sea Breeze, 4 out of 5."
+      "The Palm Hotel is cheaper than the Sea Breeze: $120 a night [[instead of]] $180. It's also closer to the beach, only two minutes away. But the rooms are smaller, and the [[beds]] are less [[comfortable]].",
+      "The Sea Breeze is more expensive, but it's newer and much quieter. The [[staff]] were [[friendlier]], and the breakfast was better: fresh fruit, eggs and great coffee. At the Palm, the breakfast was [[worse]]: just bread and [[juice]].",
+      "So, is the Palm as nice as the Sea Breeze? [[Not really]]. But it isn't as expensive, [[either]]. If you want to [[save money]] and spend all day at the beach, choose the Palm. If you want to [[rest]], the Sea Breeze is the better [[choice]].",
+      "My [[rating]]: the Palm, 3 out of 5. The Sea Breeze, 4 out of 5."
+    ],
+    "translations": [
+      [
+        "No mês passado, passei duas noites em dois hotéis diferentes em Miami Beach.",
+        "Aqui está a minha comparação."
+      ],
+      [
+        "O Palm Hotel é mais barato que o Sea Breeze: 120 dólares por noite em vez de 180.",
+        "Ele também fica mais perto da praia, a apenas dois minutos.",
+        "Mas os quartos são menores, e as camas são menos confortáveis."
+      ],
+      [
+        "O Sea Breeze é mais caro, mas é mais novo e muito mais silencioso.",
+        "Os funcionários eram mais simpáticos, e o café da manhã era melhor: frutas frescas, ovos e um café ótimo.",
+        "No Palm, o café da manhã era pior: só pão e suco."
+      ],
+      [
+        "Então, o Palm é tão bom quanto o Sea Breeze?",
+        "Na verdade, não.",
+        "Mas também não é tão caro.",
+        "Se você quer economizar e passar o dia todo na praia, escolha o Palm.",
+        "Se você quer descansar, o Sea Breeze é a melhor escolha."
+      ],
+      [
+        "Minha nota: o Palm, 3 de 5.",
+        "O Sea Breeze, 4 de 5."
+      ]
     ]
   },
   "glossary": {
@@ -22,7 +49,15 @@
     "comfortable": { "pt": "confortável", "note": "Pronúncia: \"CÂMF-ter-bol\", com três sílabas." },
     "staff": { "pt": "funcionários, equipe" },
     "either": { "pt": "também não", "note": "No fim de uma frase negativa: \"it isn't expensive, either\" = \"também não é caro\"." },
-    "choice": { "pt": "escolha" }
+    "choice": { "pt": "escolha" },
+    "beds": { "pt": "camas" },
+    "friendlier": { "pt": "mais simpáticos", "note": "friendly = simpático; friendlier = mais simpático" },
+    "worse": { "pt": "pior", "note": "comparativo de bad" },
+    "juice": { "pt": "suco" },
+    "not really": { "pt": "na verdade, não; nem tanto" },
+    "save money": { "pt": "economizar dinheiro" },
+    "rest": { "pt": "descansar" },
+    "rating": { "pt": "nota, avaliação" }
   },
   "grammar": {
     "title": "Comparativos: mais barato, mais caro, tão bom quanto",
@@ -55,7 +90,8 @@
       "type": "true-false",
       "statement": "The Sea Breeze is closer to the beach than the Palm.",
       "answer": false,
-      "explanation": "Falso: é o Palm que fica mais perto da praia (\"It's also closer to the beach\")."
+      "explanation": "Falso: é o Palm que fica mais perto da praia (\"It's also closer to the beach\").",
+      "translation": "O Sea Breeze fica mais perto da praia que o Palm."
     },
     {
       "id": "q3",
@@ -70,7 +106,8 @@
       "type": "true-false",
       "statement": "The author gave the Sea Breeze a better rating.",
       "answer": true,
-      "explanation": "Verdadeiro: o Palm ganhou 3 de 5 e o Sea Breeze, 4 de 5."
+      "explanation": "Verdadeiro: o Palm ganhou 3 de 5 e o Sea Breeze, 4 de 5.",
+      "translation": "O autor deu uma nota melhor ao Sea Breeze."
     },
     {
       "id": "q5",
@@ -79,7 +116,8 @@
       "sentence": "The Palm is ___ than the Sea Breeze.",
       "answers": ["cheaper"],
       "hint": "cheap",
-      "explanation": "Cheap tem uma sílaba, então ganha -er: cheaper than."
+      "explanation": "Cheap tem uma sílaba, então ganha -er: cheaper than.",
+      "translation": "O Palm é mais barato que o Sea Breeze."
     },
     {
       "id": "q6",
@@ -87,7 +125,8 @@
       "prompt": "Complete com o comparativo.",
       "sentence": "The Sea Breeze is ___ expensive than the Palm.",
       "answers": ["more"],
-      "explanation": "Expensive é um adjetivo longo, então usamos more: more expensive than."
+      "explanation": "Expensive é um adjetivo longo, então usamos more: more expensive than.",
+      "translation": "O Sea Breeze é mais caro que o Palm."
     },
     {
       "id": "q7",
@@ -96,7 +135,8 @@
       "sentence": "The breakfast at the Sea Breeze was ___ than at the Palm.",
       "answers": ["better"],
       "hint": "good",
-      "explanation": "Good é irregular: good → better. Nunca more good nem more better."
+      "explanation": "Good é irregular: good → better. Nunca more good nem more better.",
+      "translation": "O café da manhã do Sea Breeze era melhor que o do Palm."
     },
     {
       "id": "q8",
@@ -104,14 +144,16 @@
       "prompt": "Qual frase está correta?",
       "options": ["This room is bigger than mine.", "This room is more big than mine.", "This room is bigger that mine."],
       "answer": 0,
-      "explanation": "Big é curto: bigger (com o g dobrado). E a comparação usa than, não that."
+      "explanation": "Big é curto: bigger (com o g dobrado). E a comparação usa than, não that.",
+      "translation": "Este quarto é maior que o meu."
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["The", "Palm", "isn't", "as", "expensive", "as", "the", "Sea", "Breeze."],
-      "explanation": "Not as + adjetivo + as: The Palm isn't as expensive as the Sea Breeze."
+      "explanation": "Not as + adjetivo + as: The Palm isn't as expensive as the Sea Breeze.",
+      "translation": "O Palm não é tão caro quanto o Sea Breeze."
     }
   ]
 }

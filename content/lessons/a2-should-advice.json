@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-should-advice",
+  "level": "A2",
+  "title": "Dicas para assistir séries em inglês",
+  "grammarPoint": "Should / shouldn't for advice",
+  "theme": "articles",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Five Tips for Watching Series in English",
+    "paragraphs": [
+      "Do you want to learn English with TV series? Great idea! Here are five tips from our teachers.",
+      "First, you should choose a series you [[really]] like. You shouldn't start with a difficult show about doctors or [[lawyers]]. Comedies with short episodes are the best choice for [[beginners]].",
+      "Second, you should use [[subtitles]] in English, not in your language. It's [[hard]] [[at first]], but it gets easier every week.",
+      "Third, you shouldn't stop at every new word. [[Write down]] two or three [[useful]] expressions per episode. That's [[enough]]!",
+      "Fourth, you should watch the same scene [[twice]]. The second time, repeat the [[lines]] [[out loud]]. And fifth, you should [[have fun]]! If you're tired, you should [[turn off]] the TV and go to bed."
+    ],
+    "translations": [
+      [
+        "Você quer aprender inglês com séries de TV?",
+        "Ótima ideia!",
+        "Aqui estão cinco dicas dos nossos professores."
+      ],
+      [
+        "Primeiro, você deveria escolher uma série de que gosta de verdade.",
+        "Você não deveria começar com uma série difícil sobre médicos ou advogados.",
+        "Comédias com episódios curtos são a melhor escolha para iniciantes."
+      ],
+      [
+        "Segundo, você deveria usar legendas em inglês, e não na sua língua.",
+        "É difícil no começo, mas fica mais fácil a cada semana."
+      ],
+      [
+        "Terceiro, você não deveria parar a cada palavra nova.",
+        "Anote duas ou três expressões úteis por episódio.",
+        "Isso é suficiente!"
+      ],
+      [
+        "Quarto, você deveria assistir à mesma cena duas vezes.",
+        "Na segunda vez, repita as falas em voz alta.",
+        "E quinto, você deveria se divertir!",
+        "Se estiver cansado, você deveria desligar a TV e ir para a cama."
+      ]
+    ]
+  },
+  "glossary": {
+    "really": { "pt": "de verdade, realmente" },
+    "lawyers": { "pt": "advogados" },
+    "beginners": { "pt": "iniciantes" },
+    "subtitles": { "pt": "legendas" },
+    "hard": { "pt": "difícil", "note": "hard também significa \"duro\"." },
+    "at first": { "pt": "no começo" },
+    "write down": { "pt": "anote", "note": "write down = anotar" },
+    "useful": { "pt": "úteis" },
+    "enough": { "pt": "suficiente" },
+    "twice": { "pt": "duas vezes" },
+    "lines": { "pt": "falas (de um ator)", "note": "Na lição 10, lines queria dizer \"filas\"." },
+    "out loud": { "pt": "em voz alta" },
+    "have fun": { "pt": "se divertir" },
+    "turn off": { "pt": "desligar", "note": "O contrário é turn on (ligar)." }
+  },
+  "grammar": {
+    "title": "Should e shouldn't: dar conselhos",
+    "explanation": [
+      "Usamos should + verbo básico para dar um conselho ou dizer o que achamos uma boa ideia: You should choose a series you like. É como \"deveria\" ou \"é bom\" em português.",
+      "A forma é a mesma para todas as pessoas: I should, she should, they should. A negativa é shouldn't: You shouldn't stop at every new word.",
+      "Depois de should, o verbo fica na forma básica, sem to: you should use, e não you should to use.",
+      "Para pedir um conselho, should vem antes do sujeito: What should I watch? Should I use subtitles?",
+      "Should é mais leve que must e have to. You should rest é um conselho; You have to rest é uma obrigação. Para soar mais gentil, comece com I think: I think you should rest."
+    ],
+    "examples": [
+      { "en": "You should use subtitles in English.", "pt": "Você deveria usar legendas em inglês." },
+      { "en": "You shouldn't stop at every new word.", "pt": "Você não deveria parar a cada palavra nova." },
+      { "en": "What should I watch?", "pt": "O que eu deveria assistir?" },
+      { "en": "I think you should rest.", "pt": "Acho que você deveria descansar." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Segundo o texto, que tipo de série é melhor para iniciantes?",
+      "options": ["Comédias com episódios curtos", "Séries sobre médicos", "Dramas com episódios longos"],
+      "answer": 0,
+      "explanation": "O texto diz: \"Comedies with short episodes are the best choice for beginners\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "You should use subtitles in your language.",
+      "answer": false,
+      "explanation": "Falso: \"you should use subtitles in English, not in your language\".",
+      "translation": "Você deveria usar legendas na sua língua."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que você deveria fazer com as palavras novas?",
+      "options": ["Anotar duas ou três expressões por episódio", "Parar a cada palavra nova", "Procurar todas no dicionário"],
+      "answer": 0,
+      "explanation": "O texto diz: \"Write down two or three useful expressions per episode\"."
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "You should watch the same scene twice.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"you should watch the same scene twice\", e repetir as falas na segunda vez.",
+      "translation": "Você deveria assistir à mesma cena duas vezes."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de should.",
+      "sentence": "You ___ stop at every new word.",
+      "answers": ["shouldn't", "should not"],
+      "explanation": "Para dizer que algo não é uma boa ideia, usamos shouldn't.",
+      "translation": "Você não deveria parar a cada palavra nova."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Depois de should, use o verbo na forma básica.",
+      "sentence": "You should ___ a series you like.",
+      "answers": ["choose"],
+      "hint": "choosing",
+      "explanation": "Depois de should, o verbo fica na forma básica, sem to: should choose.",
+      "translation": "Você deveria escolher uma série de que gosta."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Peça um conselho com should.",
+      "sentence": "___ I use subtitles?",
+      "answers": ["Should"],
+      "explanation": "Na pergunta, should vem antes do sujeito: Should I...?",
+      "translation": "Eu deveria usar legendas?"
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "Uma amiga está com dor de cabeça. O que você diz?",
+      "options": ["You should rest.", "You should to rest.", "You should resting."],
+      "answer": 0,
+      "explanation": "Should + verbo básico, sem to e sem -ing: You should rest.",
+      "translation": "Você deveria descansar."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["What", "series", "should", "I", "watch", "first?"],
+      "explanation": "Primeiro a pergunta (what series), depois should + I + verbo.",
+      "translation": "Que série eu deveria assistir primeiro?"
+    }
+  ]
+}

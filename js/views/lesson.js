@@ -1,6 +1,6 @@
 import { h } from '../dom.js';
 import { loadLesson, ContentError } from '../content/load.js';
-import { splitGlossaryMarks } from '../content/text.js';
+import { splitGlossaryMarks, splitSentences } from '../content/text.js';
 import { createReadAloud } from '../speech/read-aloud.js';
 
 /**
@@ -22,14 +22,21 @@ export function renderContentError(container, t, messageKey, error) {
   ));
 }
 
-/** Builds one English paragraph, with glossary terms as buttons. */
-function paragraph(text) {
-  const parts = splitGlossaryMarks(text).map((segment) => (
+function textParts(text) {
+  return splitGlossaryMarks(text).map((segment) => (
     'term' in segment
       ? h('button', { type: 'button', class: 'term', 'data-key': segment.key, 'aria-expanded': 'false' }, segment.term)
       : segment.text
   ));
-  return h('p', { lang: 'en' }, ...parts);
+}
+
+function paragraph(text, translations) {
+  if (!translations) return h('p', { lang: 'en' }, ...textParts(text));
+  const sentences = splitSentences(text).flatMap((sentence, index) => [
+    h('span', { class: 'sentence', 'data-translation': translations[index] }, ...textParts(sentence)),
+    ' ',
+  ]);
+  return h('p', { lang: 'en' }, ...sentences);
 }
 
 /** Builds the grammar section: title, explanation and translated examples. */
@@ -75,42 +82,45 @@ function glossaryCard(t) {
   );
 }
 
-/**
- * Wires the glossary: tapping a term opens its card, tapping it again, the
- * close button or anywhere else closes it.
- *
- * @returns {() => void} A cleanup function removing the listener.
- */
-function wireGlossary(container, glossary) {
+function wireTranslations(container, glossary) {
   const card = container.querySelector('.glossary-card');
-  let openTerm = null;
+  let opened = null;
 
   const close = () => {
-    if (openTerm) openTerm.setAttribute('aria-expanded', 'false');
-    openTerm = null;
+    opened?.classList.remove('is-open');
+    if (opened?.matches('.term')) opened.setAttribute('aria-expanded', 'false');
+    opened = null;
     card.hidden = true;
   };
 
-  const open = (button) => {
-    const entry = glossary[button.dataset.key];
-    if (!entry) return;
-    if (openTerm) openTerm.setAttribute('aria-expanded', 'false');
-    openTerm = button;
-    button.setAttribute('aria-expanded', 'true');
-    card.querySelector('.glossary-term').textContent = button.textContent;
-    card.querySelector('.glossary-pt').textContent = entry.pt;
-    card.querySelector('.glossary-note').textContent = entry.note ?? '';
+  const open = (element, { term, pt, note }) => {
+    close();
+    opened = element;
+    element.classList.add('is-open');
+    if (element.matches('.term')) element.setAttribute('aria-expanded', 'true');
+    card.classList.toggle('is-sentence', element.matches('.sentence'));
+    card.querySelector('.glossary-term').textContent = term;
+    card.querySelector('.glossary-pt').textContent = pt;
+    card.querySelector('.glossary-note').textContent = note;
     card.hidden = false;
   };
 
   const onClick = (event) => {
-    const term = event.target.closest('.term');
-    if (term) {
-      if (term === openTerm) close();
-      else open(term);
-    } else if (!event.target.closest('.glossary-card') || event.target.closest('.glossary-close')) {
-      close();
+    if (event.target.closest('.glossary-card')) {
+      if (event.target.closest('.glossary-close')) close();
+      return;
     }
+    const target = event.target.closest('.term') ?? event.target.closest('.sentence');
+    if (!target || target === opened) {
+      close();
+      return;
+    }
+    if (target.matches('.sentence')) {
+      open(target, { term: '', pt: target.dataset.translation, note: '' });
+      return;
+    }
+    const entry = glossary[target.dataset.key];
+    if (entry) open(target, { term: target.textContent, pt: entry.pt, note: entry.note ?? '' });
   };
 
   container.addEventListener('click', onClick);
@@ -160,8 +170,8 @@ export async function renderLesson(container, t, context) {
       { class: 'reading', 'aria-labelledby': 'text-title' },
       h('div', { class: 'reading-header' }, h('h2', { id: 'text-title', lang: 'en' }, lesson.text.title)),
       readAloud.element,
-      ...lesson.text.paragraphs.map(paragraph),
-      h('p', { class: 'reading-hint' }, t('lesson.glossary.hint')),
+      h('p', { class: 'reading-hint' }, t(lesson.text.translations ? 'lesson.translation.hint' : 'lesson.glossary.hint')),
+      ...lesson.text.paragraphs.map((text, index) => paragraph(text, lesson.text.translations?.[index])),
     ),
     grammarSection(lesson.grammar, t),
     vocabularySection(lesson.glossary, t),
@@ -173,9 +183,9 @@ export async function renderLesson(container, t, context) {
     glossaryCard(t),
   ));
 
-  const unwireGlossary = wireGlossary(container, lesson.glossary);
+  const unwireTranslations = wireTranslations(container, lesson.glossary);
   return () => {
-    unwireGlossary();
+    unwireTranslations();
     readAloud.cleanup();
   };
 }

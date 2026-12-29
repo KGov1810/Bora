@@ -318,3 +318,39 @@ test('isAcceptedAnswer accepts any listed answer after normalization', () => {
 test('isAcceptedAnswer rejects an answer that is not listed', () => {
   assert.equal(isAcceptedAnswer('visit', ['visited']), false);
 });
+
+test('accepts sentence translations that match the text', () => {
+  const lesson = validLesson();
+  lesson.text.translations = [['No fim de semana passado, a Ana visitou Chicago.'], ['Elas reservaram um hotel.']];
+  assert.deepEqual(validateLesson(lesson, FILE), []);
+});
+
+test('rejects translations with a missing paragraph', () => {
+  const lesson = validLesson();
+  lesson.text.translations = [['Uma frase.']];
+  assertError(validateLesson(lesson, FILE), 'text.translations must have one list per paragraph');
+});
+
+test('rejects a paragraph whose translations do not match its sentences', () => {
+  const lesson = validLesson();
+  lesson.text.translations = [['Uma.', 'Duas.'], ['Uma.']];
+  assertError(validateLesson(lesson, FILE), 'text.translations[0] must have 1 sentence(s), got 2');
+});
+
+test('rejects an empty exercise translation', () => {
+  const lesson = validLesson();
+  lesson.exercises[1].translation = ' ';
+  assertError(validateLesson(lesson, FILE), 'exercises[1].translation must be a non-empty string when present');
+});
+
+test('accepts a reorder alternative made of the same words', () => {
+  const lesson = validLesson();
+  lesson.exercises.push({ id: 'q4', type: 'reorder', prompt: 'Ordene.', words: ['It', 'will', 'probably', 'rain'], alternatives: [['It', 'probably', 'will', 'rain']], explanation: '.' });
+  assert.deepEqual(validateLesson(lesson, FILE), []);
+});
+
+test('rejects a reorder alternative made of other words', () => {
+  const lesson = validLesson();
+  lesson.exercises.push({ id: 'q4', type: 'reorder', prompt: 'Ordene.', words: ['It', 'will', 'rain'], alternatives: [['It', 'can', 'rain']], explanation: '.' });
+  assertError(validateLesson(lesson, FILE), 'exercises[3].alternatives[0] must use the same words');
+});

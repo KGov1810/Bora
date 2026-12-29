@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-linking-words",
+  "level": "A2",
+  "title": "Por que aprender com séries?",
+  "grammarPoint": "And, but, because, so, although",
+  "theme": "articles",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Why You Should Learn a Language with TV",
+    "paragraphs": [
+      "Many people think TV is a [[waste of time]], but I don't [[agree]]. I learned Spanish with TV series, and it was the best decision I've ever made.",
+      "First, series are fun, [[so]] you don't [[get bored]]. When I was using a [[textbook]], I usually stopped after ten minutes. With a good series, I always wanted to watch [[one more]] episode!",
+      "Second, you learn real language, because the [[characters]] speak like people in [[everyday life]]. You hear [[jokes]], [[slang]] and different accents.",
+      "Of course, TV isn't perfect. [[Although]] I understood a lot, I couldn't speak well, because I never practiced. So I found a conversation partner, and we talked twice a week.",
+      "My [[advice]] is simple: choose a series, [[turn on]] the subtitles and start today. Although it isn't magic, it [[works]]!"
+    ],
+    "translations": [
+      [
+        "Muita gente acha que TV é perda de tempo, mas eu não concordo.",
+        "Eu aprendi espanhol com séries de TV, e foi a melhor decisão que já tomei."
+      ],
+      [
+        "Primeiro, as séries são divertidas, então você não fica entediado.",
+        "Quando eu usava um livro didático, geralmente parava depois de dez minutos.",
+        "Com uma boa série, eu sempre queria assistir a mais um episódio!"
+      ],
+      [
+        "Segundo, você aprende a língua real, porque os personagens falam como as pessoas no dia a dia.",
+        "Você ouve piadas, gírias e sotaques diferentes."
+      ],
+      [
+        "É claro que a TV não é perfeita.",
+        "Embora eu entendesse muito, eu não conseguia falar bem, porque nunca praticava.",
+        "Então encontrei um parceiro de conversa, e nós conversávamos duas vezes por semana."
+      ],
+      [
+        "Meu conselho é simples: escolha uma série, ligue as legendas e comece hoje.",
+        "Embora não seja mágica, funciona!"
+      ]
+    ]
+  },
+  "glossary": {
+    "waste of time": { "pt": "perda de tempo" },
+    "agree": { "pt": "concordar", "note": "Dizemos I agree, e não I am agree." },
+    "so": { "pt": "então, por isso" },
+    "get bored": { "pt": "ficar entediado" },
+    "textbook": { "pt": "livro didático" },
+    "one more": { "pt": "mais um, mais uma" },
+    "characters": { "pt": "personagens" },
+    "everyday life": { "pt": "o dia a dia, a vida cotidiana" },
+    "jokes": { "pt": "piadas" },
+    "slang": { "pt": "gírias" },
+    "although": { "pt": "embora, apesar de" },
+    "advice": { "pt": "conselho, conselhos", "note": "É incontável: não dizemos an advice nem advices." },
+    "turn on": { "pt": "ligar" },
+    "works": { "pt": "funciona", "note": "work = trabalhar ou funcionar" }
+  },
+  "grammar": {
+    "title": "Ligar ideias: and, but, because, so, although",
+    "explanation": [
+      "And acrescenta uma ideia e but mostra um contraste: I learned Spanish, and it was fun. / Many people think so, but I don't agree.",
+      "Because dá a causa e so dá a consequência. Compare: I was tired, so I went to bed. / I went to bed because I was tired. A informação é a mesma, só muda a ordem.",
+      "Although quer dizer \"embora\" e também mostra um contraste. Ele pode começar a frase: Although it was raining, we went out. Repare na vírgula entre as duas partes.",
+      "Não use although e but na mesma frase. Escolha um: Although I was tired, I watched one more episode. / I was tired, but I watched one more episode.",
+      "Para lembrar (lição 7): while quer dizer \"enquanto\" e vem com was ou were + -ing: While I was watching TV, the phone rang."
+    ],
+    "examples": [
+      { "en": "Series are fun, so you don't get bored.", "pt": "As séries são divertidas, então você não fica entediado." },
+      { "en": "I couldn't speak well, because I never practiced.", "pt": "Eu não conseguia falar bem, porque nunca praticava." },
+      { "en": "Although it isn't magic, it works!", "pt": "Embora não seja mágica, funciona!" },
+      { "en": "I was tired, but I watched one more episode.", "pt": "Eu estava cansado, mas assisti a mais um episódio." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Que língua o autor aprendeu com séries?",
+      "options": ["Espanhol", "Inglês", "Português"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I learned Spanish with TV series\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "The author thinks TV is a waste of time.",
+      "answer": false,
+      "explanation": "Falso: muita gente pensa isso, \"but I don't agree\", diz o autor.",
+      "translation": "O autor acha que TV é perda de tempo."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "Por que o autor não conseguia falar bem?",
+      "options": ["Porque nunca praticava", "Porque não entendia nada", "Porque usava legendas"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I couldn't speak well, because I never practiced\"."
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "The author found a conversation partner.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"So I found a conversation partner, and we talked twice a week\".",
+      "translation": "O autor encontrou um parceiro de conversa."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com because, so ou although.",
+      "sentence": "Series are fun, ___ you don't get bored.",
+      "answers": ["so"],
+      "explanation": "Não ficar entediado é a consequência, então usamos so.",
+      "translation": "As séries são divertidas, então você não fica entediado."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com because, so ou although.",
+      "sentence": "I couldn't speak well ___ I never practiced.",
+      "answers": ["because"],
+      "explanation": "Nunca praticar é a causa, então usamos because.",
+      "translation": "Eu não conseguia falar bem porque nunca praticava."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com because, so ou although.",
+      "sentence": "___ I was tired, I watched one more episode.",
+      "answers": ["Although"],
+      "explanation": "Há um contraste (cansado, mas assistiu), então usamos although.",
+      "translation": "Embora eu estivesse cansado, assisti a mais um episódio."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["While I was watching TV, the phone rang.", "While I watching TV, the phone rang.", "While I was watch TV, the phone ringing."],
+      "answer": 0,
+      "explanation": "Ação em andamento: was + watching. Ação curta: past simple, rang.",
+      "translation": "Enquanto eu estava assistindo à TV, o telefone tocou."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["I", "went", "to", "bed", "because", "I", "was", "tired."],
+      "explanation": "Primeiro o resultado (I went to bed), depois because + a causa.",
+      "translation": "Eu fui para a cama porque estava cansado."
+    }
+  ]
+}

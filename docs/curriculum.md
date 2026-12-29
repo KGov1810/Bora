@@ -67,6 +67,8 @@ Past tenses come early, because most stories, series summaries and articles are 
 
 ## Notes
 
+- **Calibration (2026-12-29):** lessons 1 to 13 are well dosed; she asked for more help with unknown words and sentences. All lessons now translate every sentence and explain about twice as many words. Lessons 15, 17 and 20 bring back the past continuous, and 14 the word order of superlatives, her weakest points.
+
 - **Order:** unit 1 is a review, to build confidence with reading before the new grammar. If it feels too easy, she can skip ahead; nothing in the format forces the order.
 - **Lesson ids:** they are final once a lesson is written, because progress will be stored by lesson id.
 - **The spec's example lesson** (the London weekend) is replaced by lesson 4, set in Chicago, to keep the texts American.

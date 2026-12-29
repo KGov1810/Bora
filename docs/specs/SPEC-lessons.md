@@ -66,7 +66,7 @@ The Lições tab stays highlighted on both. An unknown lesson id shows an error 
 
 ### Glossary marks
 
-`[[word]]` marks become tappable elements (`<button>` styled as underlined text, so they are reachable by keyboard and screen readers). The card shows `pt` and `note`. Only one card is open at a time. The text never goes through `innerHTML`.
+`[[word]]` marks become tappable elements (`<button>` styled as underlined text, so they are reachable by keyboard and screen readers). The card shows `pt` and `note`. Tapping anywhere else in a sentence shows the translation of that sentence in the same card. Only one card is open at a time. The text never goes through `innerHTML`.
 
 ### Voice selection
 

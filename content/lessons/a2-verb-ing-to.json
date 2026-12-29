@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-verb-ing-to",
+  "level": "A2",
+  "title": "Perfil de intercâmbio",
+  "grammarPoint": "Verb + -ing or to + verb (like, love, want, decide)",
+  "theme": "daily life",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Hi, I'm Grace!",
+    "paragraphs": [
+      "My name is Grace, and I'm twenty-nine. I live in Denver, and I want to learn Portuguese. I [[decided]] to study it last year, after a trip to Salvador.",
+      "I love cooking, and I [[enjoy]] trying new [[recipes]]. I also like [[hiking]] in the mountains, but I hate [[getting up]] early!",
+      "I've just finished reading my first book in Portuguese, and now I'm [[planning]] to watch a Brazilian [[soap opera]]. I need to practice speaking, because I'm [[shy]]. I [[don't mind]] making [[mistakes]], but I want to [[improve]]!",
+      "I can help you with your English. We can talk about food, travel or movies. I [[hope]] to [[go back]] to Brazil next year. Would you like to practice with me?"
+    ],
+    "translations": [
+      [
+        "Meu nome é Grace, e eu tenho vinte e nove anos.",
+        "Moro em Denver e quero aprender português.",
+        "Decidi estudar no ano passado, depois de uma viagem a Salvador."
+      ],
+      [
+        "Eu amo cozinhar e gosto muito de experimentar receitas novas.",
+        "Também gosto de fazer trilhas nas montanhas, mas odeio acordar cedo!"
+      ],
+      [
+        "Acabei de ler meu primeiro livro em português e agora estou planejando assistir a uma novela brasileira.",
+        "Preciso praticar a fala, porque sou tímida.",
+        "Não me importo de cometer erros, mas quero melhorar!"
+      ],
+      [
+        "Eu posso ajudar você com o seu inglês.",
+        "Podemos conversar sobre comida, viagens ou filmes.",
+        "Espero voltar ao Brasil no ano que vem.",
+        "Você gostaria de praticar comigo?"
+      ]
+    ]
+  },
+  "glossary": {
+    "decided": { "pt": "decidi" },
+    "enjoy": { "pt": "gostar muito de, curtir" },
+    "recipes": { "pt": "receitas (de cozinha)" },
+    "hiking": { "pt": "fazer trilhas" },
+    "getting up": { "pt": "acordar, se levantar" },
+    "planning": { "pt": "planejando" },
+    "soap opera": { "pt": "novela" },
+    "shy": { "pt": "tímido, tímida" },
+    "don't mind": { "pt": "não me importo de" },
+    "mistakes": { "pt": "erros", "note": "make a mistake = cometer um erro" },
+    "improve": { "pt": "melhorar" },
+    "hope": { "pt": "espero", "note": "hope = ter esperança; wait = esperar alguém ou algo" },
+    "go back": { "pt": "voltar" }
+  },
+  "grammar": {
+    "title": "Dois verbos juntos: -ing ou to?",
+    "explanation": [
+      "Em português, o segundo verbo fica sempre no infinitivo: quero aprender, gosto de cozinhar. Em inglês, depende do primeiro verbo: alguns pedem to + verbo, outros pedem verbo + -ing.",
+      "Com to + verbo: want, need, decide, hope, plan e would like. Exemplos: I want to learn, I decided to study, I hope to go back. Muitos falam de planos e desejos.",
+      "Com verbo + -ing: enjoy, finish, practice e don't mind. Exemplos: I enjoy trying new recipes, I finished reading, I practice speaking.",
+      "Com like, love, hate e prefer, as duas formas estão certas: I love cooking e I love to cook têm quase o mesmo sentido.",
+      "Cuidado com like e would like: I like cooking = gosto de cozinhar (em geral). I would like to cook = eu gostaria de cozinhar (agora ou no futuro). Depois de would like, use sempre to."
+    ],
+    "examples": [
+      { "en": "I want to learn Portuguese.", "pt": "Eu quero aprender português." },
+      { "en": "I enjoy trying new recipes.", "pt": "Eu gosto muito de experimentar receitas novas." },
+      { "en": "I've just finished reading my first book.", "pt": "Acabei de ler meu primeiro livro." },
+      { "en": "Would you like to practice with me?", "pt": "Você gostaria de praticar comigo?" }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Quando a Grace decidiu estudar português?",
+      "options": ["Depois de uma viagem a Salvador", "Depois de assistir a uma novela", "Quando era criança"],
+      "answer": 0,
+      "explanation": "Ela diz: \"I decided to study it last year, after a trip to Salvador\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Grace likes getting up early.",
+      "answer": false,
+      "explanation": "Falso: \"I hate getting up early!\"",
+      "translation": "A Grace gosta de acordar cedo."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "Por que a Grace precisa praticar a fala?",
+      "options": ["Porque é tímida", "Porque vai se mudar para o Brasil", "Porque tem uma prova"],
+      "answer": 0,
+      "explanation": "Ela diz: \"I need to practice speaking, because I'm shy\"."
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "Grace hopes to go back to Brazil.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"I hope to go back to Brazil next year\".",
+      "translation": "A Grace espera voltar ao Brasil."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com to + verbo ou verbo + -ing.",
+      "sentence": "I want ___ Portuguese.",
+      "answers": ["to learn"],
+      "hint": "learn",
+      "explanation": "Want pede to + verbo: want to learn.",
+      "translation": "Eu quero aprender português."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com to + verbo ou verbo + -ing.",
+      "sentence": "I enjoy ___ new recipes.",
+      "answers": ["trying"],
+      "hint": "try",
+      "explanation": "Enjoy pede verbo + -ing: enjoy trying.",
+      "translation": "Eu gosto muito de experimentar receitas novas."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com to + verbo ou verbo + -ing.",
+      "sentence": "She decided ___ at home last night.",
+      "answers": ["to stay"],
+      "hint": "stay",
+      "explanation": "Decide pede to + verbo: decided to stay.",
+      "translation": "Ela decidiu ficar em casa ontem à noite."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["I finished reading the book.", "I finished to read the book.", "I finished read the book."],
+      "answer": 0,
+      "explanation": "Finish pede verbo + -ing: finished reading.",
+      "translation": "Eu terminei de ler o livro."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Would", "you", "like", "to", "practice", "with", "me?"],
+      "explanation": "Would + you + like + to + verbo.",
+      "translation": "Você gostaria de praticar comigo?"
+    }
+  ]
+}

@@ -10,11 +10,41 @@
     "title": "The Best Series of the Year",
     "paragraphs": [
       "It's December, and it's time for our list! These are the five series our [[readers]] loved most this year.",
-      "Number one is Night Shift, the most popular show of the year. This hospital drama is the funniest and the saddest series on our list, sometimes in the same episode.",
-      "Number two is Harbor Town, the best mystery series this year. The last episode had the biggest [[cliffhanger]] of the season.",
-      "Number three is Green Valley, the most [[relaxing]] show on TV. Nothing dramatic happens, and that's why people love it. It's perfect for the end of a long day.",
-      "Number four is Code Red, the [[scariest]] series of the year. Don't watch it alone at night! And number five is Kitchen Kings, the cheapest show to make, but one of the most fun. Ten home cooks [[compete]] to win $50,000.",
-      "And the worst series of the year? We won't say. But it had the longest and most [[boring]] episodes of all!"
+      "Number one is Night Shift, the most popular [[show]] of the year. This hospital drama is the funniest and the saddest series on our list, sometimes in the same episode.",
+      "Number two is Harbor Town, the best mystery series this year. The last episode had the biggest [[cliffhanger]] of the [[season]].",
+      "Number three is Green Valley, the most [[relaxing]] show on TV. [[Nothing]] dramatic happens, and [[that's why]] people love it. It's perfect for the end of a long day.",
+      "Number four is Code Red, the [[scariest]] series of the year. Don't watch it [[alone]] at night! And number five is Kitchen Kings, the cheapest show to make, but one of the most fun. Ten [[home cooks]] [[compete]] to [[win]] $50,000.",
+      "And the [[worst]] series of the year? We won't say. But it had the longest and most [[boring]] episodes of all!"
+    ],
+    "translations": [
+      [
+        "É dezembro, e chegou a hora da nossa lista!",
+        "Estas são as cinco séries que os nossos leitores mais amaram este ano."
+      ],
+      [
+        "Em primeiro lugar está Night Shift, a série mais popular do ano.",
+        "Este drama de hospital é a série mais engraçada e a mais triste da nossa lista, às vezes no mesmo episódio."
+      ],
+      [
+        "Em segundo lugar está Harbor Town, a melhor série de mistério deste ano.",
+        "O último episódio teve o maior gancho da temporada."
+      ],
+      [
+        "Em terceiro lugar está Green Valley, a série mais relaxante da TV.",
+        "Nada de dramático acontece, e é por isso que as pessoas a amam.",
+        "É perfeita para o fim de um dia longo."
+      ],
+      [
+        "Em quarto lugar está Code Red, a série mais assustadora do ano.",
+        "Não assista sozinho à noite!",
+        "E em quinto lugar está Kitchen Kings, a série mais barata de produzir, mas uma das mais divertidas.",
+        "Dez cozinheiros amadores competem para ganhar 50 mil dólares."
+      ],
+      [
+        "E a pior série do ano?",
+        "Não vamos dizer.",
+        "Mas ela teve os episódios mais longos e mais chatos de todos!"
+      ]
     ]
   },
   "glossary": {
@@ -23,7 +53,15 @@
     "relaxing": { "pt": "relaxante" },
     "scariest": { "pt": "mais assustadora", "note": "scary = assustador; the scariest = o mais assustador" },
     "compete": { "pt": "competem" },
-    "boring": { "pt": "chato, entediante", "note": "Cuidado: bored = entediado (a pessoa); boring = entediante (a coisa)." }
+    "boring": { "pt": "chato, entediante", "note": "Cuidado: bored = entediado (a pessoa); boring = entediante (a coisa)." },
+    "show": { "pt": "série, programa de TV" },
+    "season": { "pt": "temporada", "note": "Também significa \"estação do ano\"." },
+    "nothing": { "pt": "nada" },
+    "that's why": { "pt": "é por isso que" },
+    "alone": { "pt": "sozinho, sozinha" },
+    "home cooks": { "pt": "cozinheiros amadores" },
+    "win": { "pt": "ganhar, vencer" },
+    "worst": { "pt": "pior", "note": "the worst = o pior de todos" }
   },
   "grammar": {
     "title": "Superlativos: o mais, o melhor, o pior",
@@ -56,7 +94,8 @@
       "type": "true-false",
       "statement": "Green Valley has a lot of dramatic moments.",
       "answer": false,
-      "explanation": "Falso: \"Nothing dramatic happens, and that's why people love it.\""
+      "explanation": "Falso: \"Nothing dramatic happens, and that's why people love it.\"",
+      "translation": "Green Valley tem muitos momentos dramáticos."
     },
     {
       "id": "q3",
@@ -71,7 +110,8 @@
       "type": "true-false",
       "statement": "Kitchen Kings was the cheapest show to make.",
       "answer": true,
-      "explanation": "Verdadeiro: \"Kitchen Kings, the cheapest show to make\"."
+      "explanation": "Verdadeiro: \"Kitchen Kings, the cheapest show to make\".",
+      "translation": "Kitchen Kings foi a série mais barata de produzir."
     },
     {
       "id": "q5",
@@ -80,7 +120,8 @@
       "sentence": "Night Shift is the ___ series on our list.",
       "answers": ["funniest"],
       "hint": "funny",
-      "explanation": "Funny termina em -y, então vira -iest: the funniest."
+      "explanation": "Funny termina em -y, então vira -iest: the funniest.",
+      "translation": "Night Shift é a série mais engraçada da nossa lista."
     },
     {
       "id": "q6",
@@ -89,7 +130,8 @@
       "sentence": "The last episode had the ___ cliffhanger of the season.",
       "answers": ["biggest"],
       "hint": "big",
-      "explanation": "Big é curto e termina em consoante + vogal + consoante: dobramos o g e acrescentamos -est: the biggest."
+      "explanation": "Big é curto e termina em consoante + vogal + consoante: dobramos o g e acrescentamos -est: the biggest.",
+      "translation": "O último episódio teve o maior gancho da temporada."
     },
     {
       "id": "q7",
@@ -98,7 +140,8 @@
       "sentence": "Harbor Town is the ___ mystery series this year.",
       "answers": ["best"],
       "hint": "good",
-      "explanation": "Good é irregular: good → better → the best."
+      "explanation": "Good é irregular: good → better → the best.",
+      "translation": "Harbor Town é a melhor série de mistério deste ano."
     },
     {
       "id": "q8",
@@ -106,14 +149,16 @@
       "prompt": "Qual frase está correta?",
       "options": ["It's the most popular show of the year.", "It's the more popular show of the year.", "It's most popular show of the year."],
       "answer": 0,
-      "explanation": "Popular é longo: the most popular. O superlativo sempre leva the."
+      "explanation": "Popular é longo: the most popular. O superlativo sempre leva the.",
+      "translation": "É a série mais popular do ano."
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["This", "is", "the", "worst", "series", "of", "the", "year."],
-      "explanation": "The + superlativo + substantivo + of the year: This is the worst series of the year."
+      "explanation": "The + superlativo + substantivo + of the year: This is the worst series of the year.",
+      "translation": "Esta é a pior série do ano."
     }
   ]
 }

@@ -9,11 +9,37 @@
   "text": {
     "title": "The Lost Suitcase",
     "paragraphs": [
-      "Last summer, Carla flew from São Paulo to Miami for a conference. The flight was long, but she slept for six hours and felt great when the plane landed.",
-      "At the airport, she went to the [[baggage claim]] and waited. She saw a lot of suitcases, but not hers. After forty minutes, she went to the airline desk. A woman took her name and gave her a [[form]].",
-      "Carla had a big problem: her dress for the conference was in the suitcase! So she took a taxi to a mall, bought a new dress and a toothbrush, and [[spent]] two hundred dollars.",
+      "Last summer, Carla [[flew]] from São Paulo to Miami for a conference. The flight was long, but she slept for six hours and felt great when the plane [[landed]].",
+      "At the airport, she went to the [[baggage claim]] and waited. She saw a lot of [[suitcases]], but not hers. After forty minutes, she went to the [[airline desk]]. A woman took her name and gave her a [[form]].",
+      "Carla had a big problem: her [[dress]] for the conference was in the suitcase! So she took a taxi to a mall, bought a new dress and a [[toothbrush]], and [[spent]] two hundred dollars.",
       "The next morning, the phone [[rang]]. It was the airline: \"We found your suitcase! It went to Chicago [[by mistake]].\" They brought it to her hotel that afternoon.",
-      "Carla [[wore]] her new dress at the conference anyway. Now she always packs a change of clothes in her [[carry-on bag]]."
+      "Carla [[wore]] her new dress at the conference [[anyway]]. Now she always packs [[a change of clothes]] in her [[carry-on bag]]."
+    ],
+    "translations": [
+      [
+        "No verão passado, a Carla voou de São Paulo para Miami para uma conferência.",
+        "O voo foi longo, mas ela dormiu por seis horas e se sentia ótima quando o avião pousou."
+      ],
+      [
+        "No aeroporto, ela foi até a esteira de bagagens e esperou.",
+        "Ela viu muitas malas, mas não a dela.",
+        "Depois de quarenta minutos, ela foi ao balcão da companhia aérea.",
+        "Uma mulher anotou o nome dela e lhe deu um formulário."
+      ],
+      [
+        "A Carla tinha um grande problema: o vestido dela para a conferência estava na mala!",
+        "Então ela pegou um táxi até um shopping, comprou um vestido novo e uma escova de dentes e gastou duzentos dólares."
+      ],
+      [
+        "Na manhã seguinte, o telefone tocou.",
+        "Era a companhia aérea: \"Nós encontramos a sua mala!",
+        "Ela foi para Chicago por engano.\"",
+        "Eles a levaram ao hotel dela naquela tarde."
+      ],
+      [
+        "Mesmo assim, a Carla usou o vestido novo na conferência.",
+        "Agora ela sempre coloca uma troca de roupa na bagagem de mão."
+      ]
     ]
   },
   "glossary": {
@@ -23,7 +49,15 @@
     "rang": { "pt": "tocou", "note": "to ring → rang = tocar (telefone, campainha)" },
     "by mistake": { "pt": "por engano" },
     "wore": { "pt": "usou, vestiu", "note": "to wear → wore = usar (roupa, óculos)" },
-    "carry-on bag": { "pt": "bagagem de mão" }
+    "carry-on bag": { "pt": "bagagem de mão" },
+    "flew": { "pt": "voou, viajou de avião", "note": "passado de fly" },
+    "landed": { "pt": "pousou" },
+    "suitcases": { "pt": "malas" },
+    "airline desk": { "pt": "balcão da companhia aérea" },
+    "dress": { "pt": "vestido" },
+    "toothbrush": { "pt": "escova de dentes" },
+    "anyway": { "pt": "mesmo assim" },
+    "a change of clothes": { "pt": "uma troca de roupa" }
   },
   "grammar": {
     "title": "Past simple: verbos irregulares",
@@ -55,7 +89,8 @@
       "type": "true-false",
       "statement": "Carla slept on the plane.",
       "answer": true,
-      "explanation": "Verdadeiro: \"she slept for six hours\"."
+      "explanation": "Verdadeiro: \"she slept for six hours\".",
+      "translation": "A Carla dormiu no avião."
     },
     {
       "id": "q3",
@@ -74,7 +109,8 @@
       "type": "true-false",
       "statement": "The airline found the suitcase in Miami.",
       "answer": false,
-      "explanation": "Falso: a mala foi para Chicago por engano (\"It went to Chicago by mistake\")."
+      "explanation": "Falso: a mala foi para Chicago por engano (\"It went to Chicago by mistake\").",
+      "translation": "A companhia aérea encontrou a mala em Miami."
     },
     {
       "id": "q5",
@@ -83,7 +119,8 @@
       "sentence": "Carla ___ a taxi to a mall.",
       "answers": ["took"],
       "hint": "take",
-      "explanation": "Take é irregular: take → took."
+      "explanation": "Take é irregular: take → took.",
+      "translation": "A Carla pegou um táxi até um shopping."
     },
     {
       "id": "q6",
@@ -92,7 +129,8 @@
       "sentence": "She ___ a new dress and a toothbrush.",
       "answers": ["bought"],
       "hint": "buy",
-      "explanation": "Buy é irregular: buy → bought (como brought e thought)."
+      "explanation": "Buy é irregular: buy → bought (como brought e thought).",
+      "translation": "Ela comprou um vestido novo e uma escova de dentes."
     },
     {
       "id": "q7",
@@ -101,7 +139,8 @@
       "sentence": "Yesterday, I ___ to the airport by train.",
       "answers": ["went"],
       "hint": "go",
-      "explanation": "Go é irregular: go → went."
+      "explanation": "Go é irregular: go → went.",
+      "translation": "Ontem, eu fui ao aeroporto de trem."
     },
     {
       "id": "q8",
@@ -116,7 +155,8 @@
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["The", "airline", "found", "her", "suitcase."],
-      "explanation": "Sujeito (The airline) + verbo (found) + complemento (her suitcase)."
+      "explanation": "Sujeito (The airline) + verbo (found) + complemento (her suitcase).",
+      "translation": "A companhia aérea encontrou a mala dela."
     }
   ]
 }

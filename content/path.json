@@ -40,6 +40,31 @@
             "a2-superlatives-series",
             "a2-countable-much-many"
           ]
+        },
+        {
+          "id": "a2-u5",
+          "title": "Experiências",
+          "lessons": [
+            "a2-present-perfect-experiences",
+            "a2-present-perfect-vs-past"
+          ]
+        },
+        {
+          "id": "a2-u6",
+          "title": "Regras, pedidos e conselhos",
+          "lessons": [
+            "a2-can-could-requests",
+            "a2-must-have-to-rules",
+            "a2-should-advice"
+          ]
+        },
+        {
+          "id": "a2-u7",
+          "title": "Ligar ideias",
+          "lessons": [
+            "a2-verb-ing-to",
+            "a2-linking-words"
+          ]
         }
       ]
     }

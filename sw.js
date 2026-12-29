@@ -1,7 +1,7 @@
 // Service worker for Bora!: caches the app shell so it opens fast.
 // Bump CACHE_VERSION on every deployment, or the installed app keeps the old files.
 
-const CACHE_VERSION = 'v15';
+const CACHE_VERSION = 'v16';
 const CACHE_NAME = `bora-shell-${CACHE_VERSION}`;
 
 // Lesson files: network first, then this cache as a fallback. Not versioned,
@@ -30,6 +30,7 @@ const SHELL_FILES = [
   'js/exercises/progression.js',
   'js/exercises/session.js',
   'js/exercises/shuffle.js',
+  'js/exercises/typo.js',
   'js/i18n.js',
   'js/progress/queue.js',
   'js/progress/record.js',

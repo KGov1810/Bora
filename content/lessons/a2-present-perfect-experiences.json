@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-present-perfect-experiences",
+  "level": "A2",
+  "title": "Coisas que eu já fiz",
+  "grammarPoint": "Present perfect for experiences (ever / never)",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Things I've Done",
+    "paragraphs": [
+      "Hi, I'm Zoe! I write a travel blog, and people often ask me about my [[adventures]]. Here is a list of things I have done, and some things I haven't done [[yet]].",
+      "I have visited twenty-three countries. I've [[slept]] in an airport three times, and I've [[lost]] my passport [[once]]. I've never broken a [[bone]], but I've [[fallen off]] a camel!",
+      "I have eaten some strange food too. Have you ever tried [[fried]] insects? I have! They're [[crunchy]] and a little [[salty]].",
+      "There are many things I've never done. I've never seen the [[northern lights]], and I've never been to Brazil. My best friend [[has been to]] Rio five times, and she says it's the most beautiful city she has ever seen.",
+      "[[What about you]]? Have you ever traveled alone? Tell me in the comments!"
+    ],
+    "translations": [
+      [
+        "Oi, eu sou a Zoe!",
+        "Eu escrevo um blog de viagens, e as pessoas sempre me perguntam sobre as minhas aventuras.",
+        "Aqui está uma lista de coisas que eu já fiz, e algumas que ainda não fiz."
+      ],
+      [
+        "Eu já visitei vinte e três países.",
+        "Já dormi em um aeroporto três vezes e já perdi meu passaporte uma vez.",
+        "Nunca quebrei um osso, mas já caí de um camelo!"
+      ],
+      [
+        "Eu também já comi algumas comidas estranhas.",
+        "Você já provou insetos fritos?",
+        "Eu já!",
+        "Eles são crocantes e um pouco salgados."
+      ],
+      [
+        "Há muitas coisas que eu nunca fiz.",
+        "Nunca vi a aurora boreal e nunca fui ao Brasil.",
+        "Minha melhor amiga já foi ao Rio cinco vezes, e ela diz que é a cidade mais bonita que ela já viu."
+      ],
+      [
+        "E você?",
+        "Você já viajou sozinho?",
+        "Me conte nos comentários!"
+      ]
+    ]
+  },
+  "glossary": {
+    "adventures": { "pt": "aventuras" },
+    "yet": { "pt": "ainda (em frases negativas)", "note": "I haven't done it yet = ainda não fiz isso" },
+    "slept": { "pt": "dormido", "note": "sleep, slept, slept" },
+    "lost": { "pt": "perdido", "note": "lose, lost, lost" },
+    "once": { "pt": "uma vez", "note": "once = uma vez; twice = duas vezes; three times = três vezes" },
+    "bone": { "pt": "osso" },
+    "fallen off": { "pt": "caído de", "note": "fall, fell, fallen" },
+    "fried": { "pt": "fritos" },
+    "crunchy": { "pt": "crocantes" },
+    "salty": { "pt": "salgados" },
+    "northern lights": { "pt": "aurora boreal" },
+    "has been to": { "pt": "já foi a (e voltou)", "note": "been é o particípio de be; aqui, tem o sentido de \"ir e voltar\"." },
+    "what about you": { "pt": "e você?" }
+  },
+  "grammar": {
+    "title": "Present perfect: experiências de vida",
+    "explanation": [
+      "Usamos o present perfect para falar de experiências, sem dizer quando aconteceram: I have visited twenty-three countries. O importante é a experiência, e não a data.",
+      "A forma é have ou has + particípio: I have visited, she has visited. Na fala, usamos a contração: I've visited, she's visited. A negativa é haven't ou hasn't.",
+      "Nos verbos regulares, o particípio é igual ao passado (visit → visited). Os irregulares precisam ser memorizados: see → seen, eat → eaten, be → been, lose → lost, break → broken.",
+      "Ever quer dizer \"alguma vez\" e aparece nas perguntas: Have you ever tried fried insects? Never quer dizer \"nunca\": I've never been to Brazil. Os dois ficam logo antes do particípio.",
+      "Cuidado com a tradução! Em português dizemos \"já visitei\", com o passado simples. Em inglês, para experiências sem data, usamos have + particípio. E, com um superlativo, é muito comum: the best movie I've ever seen (o melhor filme que eu já vi)."
+    ],
+    "examples": [
+      { "en": "I've lost my passport once.", "pt": "Eu já perdi meu passaporte uma vez." },
+      { "en": "She has been to Rio five times.", "pt": "Ela já foi ao Rio cinco vezes." },
+      { "en": "Have you ever traveled alone?", "pt": "Você já viajou sozinho?" },
+      { "en": "I've never seen the northern lights.", "pt": "Eu nunca vi a aurora boreal." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Quantos países a Zoe já visitou?",
+      "options": ["Vinte e três", "Três", "Cinco"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I have visited twenty-three countries\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Zoe has broken a bone.",
+      "answer": false,
+      "explanation": "Falso: \"I've never broken a bone\". Ela caiu de um camelo, mas não quebrou nada.",
+      "translation": "A Zoe já quebrou um osso."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que a Zoe diz sobre os insetos fritos?",
+      "options": ["Que são crocantes e um pouco salgados", "Que são horríveis", "Que ela nunca provou"],
+      "answer": 0,
+      "explanation": "Ela diz: \"They're crunchy and a little salty\"."
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "Zoe has never been to Brazil.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"I've never been to Brazil\". Quem já foi ao Rio é a melhor amiga dela.",
+      "translation": "A Zoe nunca foi ao Brasil."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com have ou has.",
+      "sentence": "I ___ lost my passport once.",
+      "answers": ["have", "'ve"],
+      "explanation": "Com I, you, we e they, usamos have: I have lost (I've lost).",
+      "translation": "Eu já perdi meu passaporte uma vez."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com have ou has.",
+      "sentence": "My best friend ___ been to Rio five times.",
+      "answers": ["has", "'s"],
+      "explanation": "My best friend = she, então usamos has: has been.",
+      "translation": "Minha melhor amiga já foi ao Rio cinco vezes."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com o particípio do verbo.",
+      "sentence": "Have you ever ___ fried insects?",
+      "answers": ["tried"],
+      "hint": "try",
+      "explanation": "Try é regular: consoante + y vira -ied, tried.",
+      "translation": "Você já provou insetos fritos?"
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["I've never seen snow.", "I've never saw snow.", "I never have see snow."],
+      "answer": 0,
+      "explanation": "A ordem é have + never + particípio, e o particípio de see é seen.",
+      "translation": "Eu nunca vi neve."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["It's", "the", "best", "movie", "I've", "ever", "seen."],
+      "explanation": "Primeiro o superlativo (the best) e o substantivo (movie), depois I've ever seen.",
+      "translation": "É o melhor filme que eu já vi."
+    }
+  ]
+}

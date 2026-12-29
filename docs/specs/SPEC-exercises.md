@@ -30,6 +30,8 @@ The text field uses `lang="en"`, `autocapitalize="off"`, `autocorrect="off"` and
 
 - **Right:** a green panel with a check icon, "Correto!", and the explanation.
 - **Wrong:** a red panel with a cross icon, "Não foi dessa vez", the correct answer, and the explanation.
+- **Translation:** when the exercise has a `translation`, the panel shows it after the answer, never before.
+- **Typing slip:** in `fill-blank`, one slipped or swapped key ("wilk" for "will") shows "Quase! Confira a digitação e tente de novo." once, without recording an answer. Grammar mistakes ("lived" for "lives") are never treated as slips (`js/exercises/typo.js`).
 - The panel never relies on color alone (icon and words), and it is announced to screen readers.
 - After answering, the exercise is locked; **Continuar** moves on.
 

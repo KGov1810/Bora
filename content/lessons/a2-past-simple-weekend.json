@@ -9,10 +9,32 @@
   "text": {
     "title": "A Weekend in Chicago",
     "paragraphs": [
-      "Last month, Ana and her sister Bia visited Chicago for the first time. They [[booked]] a small hotel near the river and arrived on Friday night.",
-      "On Saturday morning, they walked [[along]] the lake for two hours. The weather was cold, but the [[view]] was amazing. In the afternoon, they visited an art museum and watched a short film about the history of the city.",
-      "In the evening, they tried a [[deep-dish pizza]]. Bia loved it, but Ana preferred her salad! After dinner, they listened to [[live]] jazz in a small bar. They stayed there until midnight.",
-      "On Sunday, it rained all day, so they stayed at the hotel. They played cards, talked and laughed a lot. Before they [[checked out]] on Monday, they planned their next trip: New York!"
+      "Last month, Ana and her sister Bia visited Chicago [[for the first time]]. They [[booked]] a small hotel near the river and arrived on Friday night.",
+      "On Saturday morning, they walked [[along]] the lake for two hours. The [[weather]] was cold, but the [[view]] was amazing. In the afternoon, they visited an art museum and watched a short film about the history of the city.",
+      "In the evening, they [[tried]] a [[deep-dish pizza]]. Bia loved it, but Ana preferred her salad! After dinner, they listened to [[live]] jazz in a small bar. They stayed there [[until midnight]].",
+      "On Sunday, it rained [[all day]], so they stayed at the hotel. They played cards, talked and [[laughed]] a lot. Before they [[checked out]] on Monday, they planned their next [[trip]]: New York!"
+    ],
+    "translations": [
+      [
+        "No mês passado, a Ana e a irmã dela, a Bia, visitaram Chicago pela primeira vez.",
+        "Elas reservaram um hotel pequeno perto do rio e chegaram na sexta-feira à noite."
+      ],
+      [
+        "No sábado de manhã, elas caminharam pela beira do lago por duas horas.",
+        "O tempo estava frio, mas a vista era incrível.",
+        "À tarde, elas visitaram um museu de arte e assistiram a um filme curto sobre a história da cidade."
+      ],
+      [
+        "À noite, elas provaram uma pizza de massa alta.",
+        "A Bia adorou, mas a Ana preferiu a salada dela!",
+        "Depois do jantar, elas ouviram jazz ao vivo em um bar pequeno.",
+        "Elas ficaram lá até a meia-noite."
+      ],
+      [
+        "No domingo, choveu o dia todo, então elas ficaram no hotel.",
+        "Elas jogaram cartas, conversaram e riram muito.",
+        "Antes de saírem do hotel na segunda-feira, elas planejaram a próxima viagem: Nova York!"
+      ]
     ]
   },
   "glossary": {
@@ -21,7 +43,14 @@
     "view": { "pt": "vista" },
     "deep-dish pizza": { "pt": "pizza de massa alta", "note": "A pizza típica de Chicago, alta como uma torta." },
     "live": { "pt": "ao vivo", "note": "Aqui, live se pronuncia /laɪv/, como \"laiv\"." },
-    "checked out": { "pt": "fizeram o check-out, saíram do hotel" }
+    "checked out": { "pt": "fizeram o check-out, saíram do hotel" },
+    "for the first time": { "pt": "pela primeira vez" },
+    "weather": { "pt": "tempo (clima)" },
+    "tried": { "pt": "provaram, experimentaram", "note": "to try = provar, tentar" },
+    "until midnight": { "pt": "até a meia-noite" },
+    "all day": { "pt": "o dia todo" },
+    "laughed": { "pt": "riram", "note": "to laugh = rir; laughed se pronuncia \"léft\"." },
+    "trip": { "pt": "viagem" }
   },
   "grammar": {
     "title": "Past simple: verbos regulares",
@@ -53,7 +82,8 @@
       "type": "true-false",
       "statement": "The weather was warm on Saturday.",
       "answer": false,
-      "explanation": "Falso: \"The weather was cold, but the view was amazing.\""
+      "explanation": "Falso: \"The weather was cold, but the view was amazing.\"",
+      "translation": "O tempo estava quente no sábado."
     },
     {
       "id": "q3",
@@ -68,7 +98,8 @@
       "type": "true-false",
       "statement": "They stayed at the hotel on Sunday because it rained.",
       "answer": true,
-      "explanation": "Verdadeiro: \"On Sunday, it rained all day, so they stayed at the hotel.\""
+      "explanation": "Verdadeiro: \"On Sunday, it rained all day, so they stayed at the hotel.\"",
+      "translation": "Elas ficaram no hotel no domingo porque choveu."
     },
     {
       "id": "q5",
@@ -77,7 +108,8 @@
       "sentence": "Last night, we ___ a movie at home.",
       "answers": ["watched"],
       "hint": "watch",
-      "explanation": "Verbo regular: watch + -ed = watched."
+      "explanation": "Verbo regular: watch + -ed = watched.",
+      "translation": "Ontem à noite, nós assistimos a um filme em casa."
     },
     {
       "id": "q6",
@@ -86,7 +118,8 @@
       "sentence": "Bia ___ deep-dish pizza for the first time.",
       "answers": ["tried"],
       "hint": "try",
-      "explanation": "Try termina em consoante + y, então o y vira -ied: tried."
+      "explanation": "Try termina em consoante + y, então o y vira -ied: tried.",
+      "translation": "A Bia provou pizza de massa alta pela primeira vez."
     },
     {
       "id": "q7",
@@ -95,7 +128,8 @@
       "sentence": "They ___ their next trip on Monday.",
       "answers": ["planned"],
       "hint": "plan",
-      "explanation": "Plan termina em consoante + vogal + consoante, então dobramos o n: planned."
+      "explanation": "Plan termina em consoante + vogal + consoante, então dobramos o n: planned.",
+      "translation": "Elas planejaram a próxima viagem na segunda-feira."
     },
     {
       "id": "q8",
@@ -110,7 +144,8 @@
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["Last", "month,", "they", "visited", "Chicago."],
-      "explanation": "A expressão de tempo pode vir no começo da frase: Last month, they visited Chicago."
+      "explanation": "A expressão de tempo pode vir no começo da frase: Last month, they visited Chicago.",
+      "translation": "No mês passado, elas visitaram Chicago."
     }
   ]
 }

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { splitGlossaryMarks } from '../js/content/text.js';
+import { splitGlossaryMarks, splitSentences } from '../js/content/text.js';
 
 test('returns one text segment when there is no mark', () => {
   assert.deepEqual(splitGlossaryMarks('She works early.'), [{ text: 'She works early.' }]);
@@ -38,4 +38,16 @@ test('keeps the displayed case and lower-cases the key', () => {
 
 test('trims spaces inside a mark', () => {
   assert.deepEqual(splitGlossaryMarks('A [[ to go ]] coffee.')[1], { term: 'to go', key: 'to go' });
+});
+
+test('splitSentences splits on final punctuation', () => {
+  assert.deepEqual(splitSentences('She works. Does she? Yes!'), ['She works.', 'Does she?', 'Yes!']);
+});
+
+test('splitSentences keeps closing quotes with their sentence', () => {
+  assert.deepEqual(splitSentences('He says "Hi, Tom!" Priya waits.'), ['He says "Hi, Tom!"', 'Priya waits.']);
+});
+
+test('splitSentences keeps glossary marks and prices intact', () => {
+  assert.deepEqual(splitSentences('It costs $1.50 [[to go]]. Cheap'), ['It costs $1.50 [[to go]].', 'Cheap']);
 });

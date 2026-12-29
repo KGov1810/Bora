@@ -9,11 +9,39 @@
   "text": {
     "title": "Our Week in California",
     "paragraphs": [
-      "Next month, my wife Julia and I are going to spend a week in California. It's our first [[road trip]] in the United States, so we planned everything carefully. Here is our itinerary.",
-      "We're going to land in San Francisco on Saturday. On Sunday, we're going to ride a [[cable car]] and walk across the Golden Gate Bridge. Julia is going to take a lot of photos, I'm sure!",
-      "On Monday, we're going to [[rent]] a car and drive south along the coast. We aren't going to drive at night, because the road has a lot of [[curves]]. We're going to stop in small towns and eat fresh seafood.",
+      "Next month, my wife Julia and I are going to [[spend a week]] in California. It's our first [[road trip]] in the United States, so we planned everything [[carefully]]. Here is our itinerary.",
+      "We're going to [[land]] in San Francisco on Saturday. On Sunday, we're going to [[ride]] a [[cable car]] and walk across the Golden Gate Bridge. Julia is going to take a lot of photos, I'm sure!",
+      "On Monday, we're going to [[rent]] a car and drive [[south]] along the [[coast]]. We aren't going to drive at night, because the road has a lot of [[curves]]. We're going to stop in small towns and eat fresh [[seafood]].",
       "On Thursday, we're going to arrive in Los Angeles. Are we going to visit Hollywood? Of course! But we're also going to relax on the beach.",
-      "The [[weather forecast]] says sunny days all week, so it's going to be hot. We're packing [[sunscreen]], hats and sunglasses. I think it's going to be the trip of our lives!"
+      "The [[weather forecast]] says sunny days all week, so it's going to be hot. We're [[packing]] [[sunscreen]], hats and sunglasses. I think it's going to be the trip of our lives!"
+    ],
+    "translations": [
+      [
+        "No mês que vem, minha esposa Julia e eu vamos passar uma semana na Califórnia.",
+        "É a nossa primeira viagem de carro nos Estados Unidos, então planejamos tudo com cuidado.",
+        "Aqui está o nosso roteiro."
+      ],
+      [
+        "Vamos chegar de avião a São Francisco no sábado.",
+        "No domingo, vamos andar de bondinho e atravessar a ponte Golden Gate a pé.",
+        "A Julia vai tirar muitas fotos, tenho certeza!"
+      ],
+      [
+        "Na segunda-feira, vamos alugar um carro e dirigir para o sul pelo litoral.",
+        "Não vamos dirigir à noite, porque a estrada tem muitas curvas.",
+        "Vamos parar em cidades pequenas e comer frutos do mar frescos."
+      ],
+      [
+        "Na quinta-feira, vamos chegar a Los Angeles.",
+        "Vamos visitar Hollywood?",
+        "Claro!",
+        "Mas também vamos relaxar na praia."
+      ],
+      [
+        "A previsão do tempo diz que vai fazer sol a semana toda, então vai fazer calor.",
+        "Estamos levando protetor solar, chapéus e óculos de sol.",
+        "Acho que vai ser a viagem das nossas vidas!"
+      ]
     ]
   },
   "glossary": {
@@ -22,7 +50,15 @@
     "rent": { "pt": "alugar" },
     "curves": { "pt": "curvas" },
     "weather forecast": { "pt": "previsão do tempo" },
-    "sunscreen": { "pt": "protetor solar" }
+    "sunscreen": { "pt": "protetor solar" },
+    "spend a week": { "pt": "passar uma semana", "note": "spend = gastar (dinheiro) ou passar (tempo)" },
+    "carefully": { "pt": "com cuidado" },
+    "land": { "pt": "pousar, chegar de avião" },
+    "ride": { "pt": "andar de", "note": "ride a bike, ride a bus, ride a horse" },
+    "south": { "pt": "sul" },
+    "coast": { "pt": "litoral, costa" },
+    "seafood": { "pt": "frutos do mar" },
+    "packing": { "pt": "colocando na mala", "note": "to pack = fazer a mala" }
   },
   "grammar": {
     "title": "Be going to: planos e previsões",
@@ -54,7 +90,8 @@
       "type": "true-false",
       "statement": "They are going to drive at night.",
       "answer": false,
-      "explanation": "Falso: \"We aren't going to drive at night\"."
+      "explanation": "Falso: \"We aren't going to drive at night\".",
+      "translation": "Eles vão dirigir à noite."
     },
     {
       "id": "q3",
@@ -69,7 +106,8 @@
       "type": "true-false",
       "statement": "Julia is going to take a lot of photos.",
       "answer": true,
-      "explanation": "Verdadeiro: \"Julia is going to take a lot of photos, I'm sure!\""
+      "explanation": "Verdadeiro: \"Julia is going to take a lot of photos, I'm sure!\"",
+      "translation": "A Julia vai tirar muitas fotos."
     },
     {
       "id": "q5",
@@ -78,7 +116,8 @@
       "sentence": "On Monday, we ___ rent a car.",
       "answers": ["are going to", "'re going to"],
       "hint": "we + be going to",
-      "explanation": "Com we, usamos are going to (ou a contração we're going to)."
+      "explanation": "Com we, usamos are going to (ou a contração we're going to).",
+      "translation": "Na segunda-feira, nós vamos alugar um carro."
     },
     {
       "id": "q6",
@@ -86,7 +125,8 @@
       "prompt": "Complete a negativa.",
       "sentence": "Julia ___ going to work during the trip.",
       "answers": ["isn't", "is not"],
-      "explanation": "Com she (Julia), a negativa é isn't going to."
+      "explanation": "Com she (Julia), a negativa é isn't going to.",
+      "translation": "A Julia não vai trabalhar durante a viagem."
     },
     {
       "id": "q7",
@@ -94,7 +134,8 @@
       "prompt": "Complete a pergunta.",
       "sentence": "___ you going to visit Hollywood?",
       "answers": ["Are"],
-      "explanation": "Na pergunta, are vem antes do sujeito: Are you going to...?"
+      "explanation": "Na pergunta, are vem antes do sujeito: Are you going to...?",
+      "translation": "Vocês vão visitar Hollywood?"
     },
     {
       "id": "q8",
@@ -102,14 +143,16 @@
       "prompt": "Você vê nuvens escuras no céu. O que você diz?",
       "options": ["It's going to rain.", "It rains.", "It's raining going."],
       "answer": 0,
-      "explanation": "Previsão com evidência (as nuvens): it's going to rain."
+      "explanation": "Previsão com evidência (as nuvens): it's going to rain.",
+      "translation": "Vai chover."
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["We're", "going", "to", "relax", "on", "the", "beach."],
-      "explanation": "Sujeito + be going to + verbo básico: We're going to relax on the beach."
+      "explanation": "Sujeito + be going to + verbo básico: We're going to relax on the beach.",
+      "translation": "Nós vamos relaxar na praia."
     }
   ]
 }

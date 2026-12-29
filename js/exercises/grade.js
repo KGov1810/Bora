@@ -7,6 +7,10 @@ function sameWords(a, b) {
   return Array.isArray(b) && a.length === b.length && a.every((word, index) => word === b[index]);
 }
 
+function isAcceptedOrder(exercise, response) {
+  return [exercise.words, ...(exercise.alternatives ?? [])].some((words) => sameWords(words, response));
+}
+
 /**
  * Grades one answer.
  * Responses: choice → option index; true-false → boolean; fill-blank → typed text;
@@ -30,7 +34,7 @@ export function gradeExercise(exercise, response) {
         expected: exercise.answers[0],
       };
     case 'reorder':
-      return { correct: sameWords(exercise.words, response), expected: exercise.words.join(' ') };
+      return { correct: isAcceptedOrder(exercise, response), expected: exercise.words.join(' ') };
     default:
       throw new Error(`Unsupported exercise type "${exercise.type}"`);
   }

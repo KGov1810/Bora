@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-must-have-to-rules",
+  "level": "A2",
+  "title": "As regras do hostel",
+  "grammarPoint": "Must / have to / don't have to",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Welcome to the Blue Door Hostel",
+    "paragraphs": [
+      "Welcome to the Blue Door Hostel in San Diego! We want everybody to [[have a good time]], so please read our [[house rules]].",
+      "You have to check in before midnight. If your flight is late, you have to call us. On your last day, you have to [[return]] your key before ten in the morning.",
+      "You don't have to bring [[towels]] or [[sheets]], because we have them here. You don't have to pay for breakfast, [[either]]: it's free!",
+      "You must be quiet after eleven at night. You must not smoke [[inside]] the [[building]], and you must not cook in the rooms. The kitchen is open all day, but you have to [[wash your own dishes]].",
+      "Last week, a [[guest]] was cooking in his room when the [[fire alarm]] rang. Everybody had to [[leave]] the building at two in the morning. So please, follow the rules!"
+    ],
+    "translations": [
+      [
+        "Bem-vindos ao Blue Door Hostel, em San Diego!",
+        "Queremos que todos se divirtam, então, por favor, leiam as regras da casa."
+      ],
+      [
+        "Vocês têm que fazer o check-in antes da meia-noite.",
+        "Se o seu voo atrasar, vocês têm que nos ligar.",
+        "No último dia, vocês têm que devolver a chave antes das dez da manhã."
+      ],
+      [
+        "Vocês não precisam trazer toalhas nem lençóis, porque nós temos aqui.",
+        "Vocês também não precisam pagar o café da manhã: é de graça!"
+      ],
+      [
+        "Vocês devem fazer silêncio depois das onze da noite.",
+        "É proibido fumar dentro do prédio e é proibido cozinhar nos quartos.",
+        "A cozinha fica aberta o dia todo, mas cada um tem que lavar a própria louça."
+      ],
+      [
+        "Na semana passada, um hóspede estava cozinhando no quarto quando o alarme de incêndio tocou.",
+        "Todo mundo teve que sair do prédio às duas da manhã.",
+        "Então, por favor, sigam as regras!"
+      ]
+    ]
+  },
+  "glossary": {
+    "have a good time": { "pt": "se divertir" },
+    "house rules": { "pt": "regras da casa" },
+    "return": { "pt": "devolver", "note": "return também significa \"voltar\"." },
+    "towels": { "pt": "toalhas" },
+    "sheets": { "pt": "lençóis" },
+    "either": { "pt": "também não" },
+    "inside": { "pt": "dentro de" },
+    "building": { "pt": "prédio" },
+    "wash your own dishes": { "pt": "lavar a própria louça", "note": "own = próprio" },
+    "guest": { "pt": "hóspede" },
+    "fire alarm": { "pt": "alarme de incêndio" },
+    "leave": { "pt": "sair de" }
+  },
+  "grammar": {
+    "title": "Must, have to e don't have to",
+    "explanation": [
+      "Have to e must falam de obrigação. Have to é o mais comum no dia a dia nos EUA: You have to call us. Must é mais forte e aparece muito em regras escritas: You must be quiet.",
+      "Com he, she e it, have to vira has to: She has to return her key. Must não muda nunca, e o verbo depois dele fica sem to: you must be, e não you must to be.",
+      "Atenção, as negativas têm sentidos bem diferentes! You must not smoke = é proibido fumar. You don't have to pay = você não precisa pagar, mas pode, se quiser.",
+      "Na pergunta, usamos do ou does: Do I have to pay for breakfast? No, you don't.",
+      "No passado, tanto must quanto have to viram had to: Everybody had to leave the building (todo mundo teve que sair do prédio)."
+    ],
+    "examples": [
+      { "en": "You have to return your key.", "pt": "Você tem que devolver a chave." },
+      { "en": "You must not smoke here.", "pt": "É proibido fumar aqui." },
+      { "en": "You don't have to pay for breakfast.", "pt": "Você não precisa pagar o café da manhã." },
+      { "en": "Everybody had to leave the building.", "pt": "Todo mundo teve que sair do prédio." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "O que você tem que fazer se o seu voo atrasar?",
+      "options": ["Ligar para o hostel", "Pagar uma taxa", "Procurar outro hostel"],
+      "answer": 0,
+      "explanation": "O texto diz: \"If your flight is late, you have to call us\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Guests have to pay for breakfast.",
+      "answer": false,
+      "explanation": "Falso: \"You don't have to pay for breakfast\". É de graça!",
+      "translation": "Os hóspedes têm que pagar o café da manhã."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que o hóspede estava fazendo quando o alarme tocou?",
+      "options": ["Cozinhando no quarto", "Fumando no quarto", "Dormindo"],
+      "answer": 0,
+      "explanation": "O texto diz: \"a guest was cooking in his room when the fire alarm rang\"."
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "Guests have to wash their own dishes.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"you have to wash your own dishes\".",
+      "translation": "Os hóspedes têm que lavar a própria louça."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de must (é proibido).",
+      "sentence": "You ___ smoke inside the building.",
+      "answers": ["must not", "mustn't"],
+      "explanation": "Para proibir, usamos must not + verbo básico.",
+      "translation": "É proibido fumar dentro do prédio."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete para dizer \"não precisa\".",
+      "sentence": "You don't ___ to bring towels.",
+      "answers": ["have"],
+      "explanation": "Don't have to = não precisa.",
+      "translation": "Você não precisa trazer toalhas."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com have to na forma certa.",
+      "sentence": "She ___ to return her key before ten.",
+      "answers": ["has"],
+      "hint": "have",
+      "explanation": "Com she, have to vira has to.",
+      "translation": "Ela tem que devolver a chave antes das dez."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "O que significa \"You don't have to cook\"?",
+      "options": ["Você não precisa cozinhar.", "É proibido cozinhar.", "Você não sabe cozinhar."],
+      "answer": 0,
+      "explanation": "Don't have to = não é necessário. Para proibir, seria You must not cook."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Everybody", "had", "to", "leave", "the", "building."],
+      "explanation": "Sujeito + had to + verbo básico + objeto.",
+      "translation": "Todo mundo teve que sair do prédio."
+    }
+  ]
+}

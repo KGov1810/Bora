@@ -10,13 +10,56 @@
     "title": "Weekend Plans",
     "paragraphs": [
       "Mia: Hi Rafa! What are you doing this weekend?",
-      "Rafa: Hi! On Saturday morning, I'm playing soccer with some friends from work. In the evening, I'm having dinner with my cousin. She's visiting from Brazil!",
-      "Mia: Nice! Are you doing anything on Sunday? Sara and I are going to a [[food festival]] downtown. We're [[meeting]] at the [[subway]] station at noon.",
-      "Rafa: [[Sounds fun]]! But I'm not sure. I'm [[taking]] my cousin to the airport on Sunday. Her flight is at three.",
-      "Mia: No problem! The festival ends at eight. Come after the airport! I'm sending you the address now.",
-      "Rafa: Perfect, [[count me in]]! What time are you leaving? I'm working early on Monday.",
-      "Mia: Around seven. Sara is starting a new job on Monday, so we aren't staying late either.",
+      "Rafa: Hi! On Saturday morning, I'm playing soccer with some friends from work. In the evening, I'm having dinner with my [[cousin]]. She's visiting from Brazil!",
+      "Mia: Nice! Are you doing anything on Sunday? Sara and I are going to a [[food festival]] downtown. We're [[meeting]] at the [[subway]] station [[at noon]].",
+      "Rafa: [[Sounds fun]]! But I'm not sure. I'm [[taking]] my cousin to the airport on Sunday. Her [[flight]] is at three.",
+      "Mia: No problem! The festival ends at eight. Come after the airport! I'm sending you the [[address]] now.",
+      "Rafa: Perfect, [[count me in]]! What time are you [[leaving]]? I'm working early on Monday.",
+      "Mia: [[Around seven]]. Sara is starting a new job on Monday, so we aren't [[staying late]] [[either]].",
       "Rafa: Great. See you on Sunday!"
+    ],
+    "translations": [
+      [
+        "Mia: Oi, Rafa!",
+        "O que você vai fazer neste fim de semana?"
+      ],
+      [
+        "Rafa: Oi!",
+        "No sábado de manhã, vou jogar futebol com alguns amigos do trabalho.",
+        "À noite, vou jantar com a minha prima.",
+        "Ela está nos Estados Unidos, vindo do Brasil!"
+      ],
+      [
+        "Mia: Que legal!",
+        "Você vai fazer alguma coisa no domingo?",
+        "A Sara e eu vamos a um festival de comida no centro.",
+        "Vamos nos encontrar na estação de metrô ao meio-dia."
+      ],
+      [
+        "Rafa: Parece divertido!",
+        "Mas não tenho certeza.",
+        "Vou levar minha prima ao aeroporto no domingo.",
+        "O voo dela é às três."
+      ],
+      [
+        "Mia: Sem problema!",
+        "O festival termina às oito.",
+        "Venha depois do aeroporto!",
+        "Estou te mandando o endereço agora."
+      ],
+      [
+        "Rafa: Perfeito, pode contar comigo!",
+        "A que horas vocês vão embora?",
+        "Eu trabalho cedo na segunda-feira."
+      ],
+      [
+        "Mia: Por volta das sete.",
+        "A Sara vai começar em um emprego novo na segunda, então também não vamos ficar até tarde."
+      ],
+      [
+        "Rafa: Ótimo.",
+        "Até domingo!"
+      ]
     ]
   },
   "glossary": {
@@ -40,7 +83,15 @@
     },
     "count me in": {
       "pt": "pode contar comigo, tô dentro"
-    }
+    },
+    "cousin": { "pt": "primo, prima" },
+    "at noon": { "pt": "ao meio-dia" },
+    "flight": { "pt": "voo" },
+    "address": { "pt": "endereço" },
+    "leaving": { "pt": "indo embora, saindo" },
+    "around seven": { "pt": "por volta das sete" },
+    "staying late": { "pt": "ficando até tarde" },
+    "either": { "pt": "também não", "note": "Usamos either em frases negativas; em afirmativas, too." }
   },
   "grammar": {
     "title": "Present continuous para compromissos marcados",
@@ -87,7 +138,8 @@
       "type": "true-false",
       "statement": "Rafa's cousin is visiting from Brazil.",
       "answer": true,
-      "explanation": "Verdadeiro: \"She's visiting from Brazil!\""
+      "explanation": "Verdadeiro: \"She's visiting from Brazil!\"",
+      "translation": "A prima do Rafa veio do Brasil fazer uma visita."
     },
     {
       "id": "q3",
@@ -106,7 +158,8 @@
       "type": "true-false",
       "statement": "Rafa is going to the festival in the morning.",
       "answer": false,
-      "explanation": "Falso: ele vai ao aeroporto primeiro e encontra as amigas no festival depois."
+      "explanation": "Falso: ele vai ao aeroporto primeiro e encontra as amigas no festival depois.",
+      "translation": "O Rafa vai ao festival de manhã."
     },
     {
       "id": "q5",
@@ -118,7 +171,8 @@
         "'m having"
       ],
       "hint": "have",
-      "explanation": "Compromisso marcado: am + having. Have dinner = jantar."
+      "explanation": "Compromisso marcado: am + having. Have dinner = jantar.",
+      "translation": "No sábado à noite, vou jantar com a minha prima."
     },
     {
       "id": "q6",
@@ -128,7 +182,8 @@
       "answers": [
         "are"
       ],
-      "explanation": "Pergunta no present continuous: What are you doing...?"
+      "explanation": "Pergunta no present continuous: What are you doing...?",
+      "translation": "O que você vai fazer neste fim de semana?"
     },
     {
       "id": "q7",
@@ -140,7 +195,8 @@
         "'re going"
       ],
       "hint": "go",
-      "explanation": "Sara and I = we, então: are going."
+      "explanation": "Sara and I = we, então: are going.",
+      "translation": "A Sara e eu vamos a um festival de comida no domingo."
     },
     {
       "id": "q8",
@@ -152,7 +208,8 @@
         "What you do tomorrow?"
       ],
       "answer": 0,
-      "explanation": "Para perguntar sobre planos, usamos o present continuous: What are you doing tomorrow?"
+      "explanation": "Para perguntar sobre planos, usamos o present continuous: What are you doing tomorrow?",
+      "translation": "O que você vai fazer amanhã?"
     },
     {
       "id": "q9",
@@ -167,7 +224,8 @@
         "the",
         "airport."
       ],
-      "explanation": "Sujeito + am + verbo com -ing + complemento: I'm taking my cousin to the airport."
+      "explanation": "Sujeito + am + verbo com -ing + complemento: I'm taking my cousin to the airport.",
+      "translation": "Eu vou levar minha prima ao aeroporto."
     }
   ]
 }

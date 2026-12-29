@@ -9,11 +9,37 @@
   "text": {
     "title": "A Morning at a Market in Mexico City",
     "paragraphs": [
-      "Yesterday, I visited a big food market in Mexico City. There were a lot of people and a lot of noise, but I loved every minute.",
-      "There are many [[stalls]] with fresh fruit: mangoes, papayas and some fruits I didn't know. I bought a few mangoes and a little [[honey]] for my hotel room.",
-      "I wanted to try everything, but I didn't have much money, and I didn't have much time. So I asked a [[vendor]]: \"How much are these tacos?\" \"Twenty pesos for three,\" she said. Very cheap!",
-      "How many tacos did I eat? Too many! The salsa had a lot of [[chili]], so I drank a lot of water. My friend doesn't eat much meat, so she had [[quesadillas]] with cheese and mushrooms.",
-      "My tip: go early. In the afternoon, there isn't much space to walk, and the best stalls don't have many tacos [[left]]."
+      "Yesterday, I visited a big food market in Mexico City. There were a lot of people and a lot of [[noise]], but I loved every minute.",
+      "There are many [[stalls]] with fresh fruit: mangoes, papayas and some fruits I didn't know. I bought [[a few]] mangoes and [[a little]] [[honey]] for my hotel room.",
+      "I wanted to try everything, but I didn't have much money, and I didn't have much time. So I asked a [[vendor]]: \"[[How much]] are these tacos?\" \"Twenty pesos for three,\" she said. Very cheap!",
+      "How many tacos did I eat? [[Too many]]! The salsa had a lot of [[chili]], so I drank a lot of water. My friend doesn't eat much [[meat]], so she had [[quesadillas]] with cheese and [[mushrooms]].",
+      "My [[tip]]: go early. In the afternoon, there isn't much [[space]] to walk, and the best stalls don't have many tacos [[left]]."
+    ],
+    "translations": [
+      [
+        "Ontem, visitei um grande mercado de comida na Cidade do México.",
+        "Havia muita gente e muito barulho, mas eu amei cada minuto."
+      ],
+      [
+        "Há muitas barracas com frutas frescas: mangas, mamões e algumas frutas que eu não conhecia.",
+        "Comprei algumas mangas e um pouco de mel para o meu quarto de hotel."
+      ],
+      [
+        "Eu queria provar tudo, mas não tinha muito dinheiro nem muito tempo.",
+        "Então perguntei a uma vendedora: \"Quanto custam estes tacos?\"",
+        "\"Vinte pesos por três\", ela disse.",
+        "Muito barato!"
+      ],
+      [
+        "Quantos tacos eu comi?",
+        "Demais!",
+        "A salsa tinha muita pimenta, então bebi muita água.",
+        "Minha amiga não come muita carne, então ela comeu quesadillas com queijo e cogumelos."
+      ],
+      [
+        "Minha dica: vá cedo.",
+        "À tarde, não há muito espaço para andar, e as melhores barracas não têm muitos tacos sobrando."
+      ]
     ]
   },
   "glossary": {
@@ -22,7 +48,16 @@
     "vendor": { "pt": "vendedor, vendedora (de rua ou de feira)" },
     "chili": { "pt": "pimenta" },
     "quesadillas": { "pt": "quesadillas", "note": "Tortilhas dobradas e recheadas com queijo, típicas do México." },
-    "left": { "pt": "sobrando", "note": "\"There aren't many tacos left\" = \"não sobraram muitos tacos\"." }
+    "left": { "pt": "sobrando", "note": "\"There aren't many tacos left\" = \"não sobraram muitos tacos\"." },
+    "noise": { "pt": "barulho" },
+    "a few": { "pt": "alguns, algumas", "note": "Com o que se conta: a few mangoes." },
+    "a little": { "pt": "um pouco de", "note": "Com o que não se conta: a little honey." },
+    "how much": { "pt": "quanto (preço ou quantidade)" },
+    "too many": { "pt": "demais (com o que se conta)" },
+    "meat": { "pt": "carne" },
+    "mushrooms": { "pt": "cogumelos" },
+    "tip": { "pt": "dica", "note": "Também significa \"gorjeta\"." },
+    "space": { "pt": "espaço" }
   },
   "grammar": {
     "title": "Contáveis e incontáveis: much, many, a lot of",
@@ -55,7 +90,8 @@
       "type": "true-false",
       "statement": "The author had a lot of money at the market.",
       "answer": false,
-      "explanation": "Falso: \"I didn't have much money\"."
+      "explanation": "Falso: \"I didn't have much money\".",
+      "translation": "A autora tinha muito dinheiro no mercado."
     },
     {
       "id": "q3",
@@ -70,7 +106,8 @@
       "type": "true-false",
       "statement": "The author's friend doesn't eat much meat.",
       "answer": true,
-      "explanation": "Verdadeiro: \"My friend doesn't eat much meat, so she had quesadillas\"."
+      "explanation": "Verdadeiro: \"My friend doesn't eat much meat, so she had quesadillas\".",
+      "translation": "A amiga da autora não come muita carne."
     },
     {
       "id": "q5",
@@ -78,7 +115,8 @@
       "prompt": "Complete com much ou many.",
       "sentence": "There are ___ stalls with fresh fruit.",
       "answers": ["many"],
-      "explanation": "Stalls é contável e está no plural, então usamos many."
+      "explanation": "Stalls é contável e está no plural, então usamos many.",
+      "translation": "Há muitas barracas com frutas frescas."
     },
     {
       "id": "q6",
@@ -86,7 +124,8 @@
       "prompt": "Complete com much ou many.",
       "sentence": "I didn't have ___ time.",
       "answers": ["much"],
-      "explanation": "Time é incontável, então usamos much."
+      "explanation": "Time é incontável, então usamos much.",
+      "translation": "Eu não tinha muito tempo."
     },
     {
       "id": "q7",
@@ -94,7 +133,8 @@
       "prompt": "Complete a pergunta.",
       "sentence": "How ___ tacos did you eat?",
       "answers": ["many"],
-      "explanation": "Tacos é contável (one taco, two tacos): How many tacos?"
+      "explanation": "Tacos é contável (one taco, two tacos): How many tacos?",
+      "translation": "Quantos tacos você comeu?"
     },
     {
       "id": "q8",
@@ -102,14 +142,16 @@
       "prompt": "Qual frase está correta?",
       "options": ["Can you give me some information?", "Can you give me some informations?", "Can you give me an information?"],
       "answer": 0,
-      "explanation": "Information é incontável em inglês: não tem plural e não usa an. Use some information."
+      "explanation": "Information é incontável em inglês: não tem plural e não usa an. Use some information.",
+      "translation": "Você pode me dar algumas informações?"
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["I", "bought", "a", "few", "mangoes", "and", "a", "little", "honey."],
-      "explanation": "A few com contáveis (mangoes) e a little com incontáveis (honey)."
+      "explanation": "A few com contáveis (mangoes) e a little com incontáveis (honey).",
+      "translation": "Comprei algumas mangas e um pouco de mel."
     }
   ]
 }

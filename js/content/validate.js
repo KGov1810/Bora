@@ -1,7 +1,7 @@
 // Validators for lesson and path content files (see docs/specs/SPEC-content-format.md).
 // Pure functions: no DOM, no file access. They return readable errors instead of throwing.
 
-import { GLOSSARY_MARK } from './text.js';
+import { GLOSSARY_MARK, splitSentences } from './text.js';
 
 const LEVELS = ['A2', 'B1', 'B2'];
 const SCHEMA_VERSION = 1;
@@ -44,6 +44,24 @@ function collectGlossaryMarks(paragraphs) {
   return { keys, problems };
 }
 
+function checkTranslations(text, report) {
+  if (!('translations' in text)) return;
+  const { paragraphs, translations } = text;
+  if (!Array.isArray(translations) || translations.length !== paragraphs.length) {
+    report('text.translations must have one list per paragraph');
+    return;
+  }
+  translations.forEach((sentences, index) => {
+    const at = `text.translations[${index}]`;
+    if (!isFilledStringList(sentences)) {
+      report(`${at} must be a non-empty list of strings`);
+      return;
+    }
+    const expected = splitSentences(paragraphs[index]).length;
+    if (sentences.length !== expected) report(`${at} must have ${expected} sentence(s), got ${sentences.length}`);
+  });
+}
+
 /** Checks the text and its glossary marks against the glossary entries. */
 function checkTextAndGlossary(lesson, report) {
   const { text, glossary } = lesson;
@@ -56,6 +74,7 @@ function checkTextAndGlossary(lesson, report) {
     report('text.paragraphs must be a non-empty list of strings');
     return;
   }
+  checkTranslations(text, report);
 
   if (!isObject(glossary)) {
     report('glossary must be an object');
@@ -104,6 +123,10 @@ function isStringListOfSize(value, min, max) {
   return Array.isArray(value) && value.length >= min && value.length <= max && value.every(isFilledString);
 }
 
+function hasSameWords(a, b) {
+  return JSON.stringify([...a].sort()) === JSON.stringify([...b].sort());
+}
+
 // Per-type rules. Each checker reports problems with the exercise's path, e.g. "exercises[2]".
 const EXERCISE_CHECKERS = {
   choice(exercise, at, report) {
@@ -129,7 +152,20 @@ const EXERCISE_CHECKERS = {
   },
   reorder(exercise, at, report) {
     if (!isFilledString(exercise.prompt)) report(`${at}.prompt must be a non-empty string`);
-    if (!isStringListOfSize(exercise.words, 2, 12)) report(`${at}.words must have 2 to 12 non-empty strings`);
+    if (!isStringListOfSize(exercise.words, 2, 12)) {
+      report(`${at}.words must have 2 to 12 non-empty strings`);
+      return;
+    }
+    if (!('alternatives' in exercise)) return;
+    if (!Array.isArray(exercise.alternatives)) {
+      report(`${at}.alternatives must be a list`);
+      return;
+    }
+    exercise.alternatives.forEach((words, index) => {
+      if (!isFilledStringList(words) || !hasSameWords(words, exercise.words)) {
+        report(`${at}.alternatives[${index}] must use the same words`);
+      }
+    });
   },
 };
 
@@ -154,6 +190,9 @@ function checkExercises(exercises, report) {
     }
     if (!isFilledString(exercise.explanation)) {
       report(`exercises[${index}].explanation must be a non-empty string`);
+    }
+    if ('translation' in exercise && !isFilledString(exercise.translation)) {
+      report(`exercises[${index}].translation must be a non-empty string when present`);
     }
     const checker = Object.hasOwn(EXERCISE_CHECKERS, exercise.type) ? EXERCISE_CHECKERS[exercise.type] : null;
     if (checker) checker(exercise, `exercises[${index}]`, report);

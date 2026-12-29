@@ -9,11 +9,34 @@
   "text": {
     "title": "Episode Recap: The Missing Painting",
     "paragraphs": [
-      "In last night's episode of Harbor Town, a famous painting disappeared from the city museum. Detective Kim Park started the [[investigation]] right away.",
-      "At nine o'clock, the museum guard was watching the cameras, but he didn't see anything strange. While he was drinking his coffee, the lights suddenly [[went out]].",
-      "Kim talked to everybody. At the time of the [[theft]], the director was having dinner with a friend, and the two cleaners were working on the second floor. Everybody had an [[alibi]].",
-      "Then Kim noticed something. When the lights went out, it was raining hard, but the guard's shoes were completely dry. He wasn't sitting in his office: he was [[hiding]] the painting in his car!",
-      "The episode ended with a [[cliffhanger]]: while Kim was arresting the guard, someone was watching her from a black car."
+      "In last night's episode of Harbor Town, a famous [[painting]] disappeared from the city museum. Detective Kim Park started the [[investigation]] [[right away]].",
+      "At nine o'clock, the museum [[guard]] was watching the cameras, but he didn't see anything [[strange]]. [[While]] he was drinking his coffee, the lights suddenly [[went out]].",
+      "Kim talked to everybody. At the time of the [[theft]], the director was having dinner with a friend, and the two [[cleaners]] were working on the second floor. Everybody had an [[alibi]].",
+      "Then Kim [[noticed]] something. When the lights went out, it was raining hard, but the guard's shoes were completely [[dry]]. He wasn't sitting in his office: he was [[hiding]] the painting in his car!",
+      "The episode ended with a [[cliffhanger]]: while Kim was [[arresting]] the guard, someone was watching her from a black car."
+    ],
+    "translations": [
+      [
+        "No episódio de ontem à noite de Harbor Town, um quadro famoso desapareceu do museu da cidade.",
+        "A detetive Kim Park começou a investigação imediatamente."
+      ],
+      [
+        "Às nove horas, o guarda do museu estava olhando as câmeras, mas não viu nada de estranho.",
+        "Enquanto ele estava tomando café, as luzes de repente se apagaram."
+      ],
+      [
+        "A Kim conversou com todo mundo.",
+        "Na hora do roubo, o diretor estava jantando com um amigo, e os dois faxineiros estavam trabalhando no segundo andar.",
+        "Todo mundo tinha um álibi."
+      ],
+      [
+        "Então a Kim percebeu uma coisa.",
+        "Quando as luzes se apagaram, estava chovendo forte, mas os sapatos do guarda estavam completamente secos.",
+        "Ele não estava sentado na sala dele: estava escondendo o quadro no carro!"
+      ],
+      [
+        "O episódio terminou com um gancho: enquanto a Kim estava prendendo o guarda, alguém a observava de um carro preto."
+      ]
     ]
   },
   "glossary": {
@@ -22,7 +45,16 @@
     "theft": { "pt": "roubo, furto" },
     "alibi": { "pt": "álibi" },
     "hiding": { "pt": "escondendo", "note": "to hide = esconder" },
-    "cliffhanger": { "pt": "final em suspense, gancho", "note": "O final que deixa você querendo ver o próximo episódio." }
+    "cliffhanger": { "pt": "final em suspense, gancho", "note": "O final que deixa você querendo ver o próximo episódio." },
+    "painting": { "pt": "quadro, pintura" },
+    "right away": { "pt": "imediatamente" },
+    "guard": { "pt": "guarda, vigia" },
+    "strange": { "pt": "estranho" },
+    "while": { "pt": "enquanto", "note": "Costuma vir com was/were + -ing." },
+    "cleaners": { "pt": "faxineiros" },
+    "noticed": { "pt": "percebeu, notou" },
+    "dry": { "pt": "secos", "note": "O contrário é wet (molhado)." },
+    "arresting": { "pt": "prendendo", "note": "to arrest = prender" }
   },
   "grammar": {
     "title": "Past continuous: o que estava acontecendo",
@@ -54,7 +86,8 @@
       "type": "true-false",
       "statement": "The director was having dinner at the time of the theft.",
       "answer": true,
-      "explanation": "Verdadeiro: \"the director was having dinner with a friend\"."
+      "explanation": "Verdadeiro: \"the director was having dinner with a friend\".",
+      "translation": "O diretor estava jantando na hora do roubo."
     },
     {
       "id": "q3",
@@ -69,7 +102,8 @@
       "type": "true-false",
       "statement": "It was raining when the lights went out.",
       "answer": true,
-      "explanation": "Verdadeiro: \"When the lights went out, it was raining hard\"."
+      "explanation": "Verdadeiro: \"When the lights went out, it was raining hard\".",
+      "translation": "Estava chovendo quando as luzes se apagaram."
     },
     {
       "id": "q5",
@@ -78,7 +112,8 @@
       "sentence": "At nine o'clock, the guard ___ the cameras.",
       "answers": ["was watching"],
       "hint": "watch",
-      "explanation": "Ação em andamento num momento do passado: was + watching."
+      "explanation": "Ação em andamento num momento do passado: was + watching.",
+      "translation": "Às nove horas, o guarda estava olhando as câmeras."
     },
     {
       "id": "q6",
@@ -86,7 +121,8 @@
       "prompt": "Complete com was ou were.",
       "sentence": "The two cleaners ___ working on the second floor.",
       "answers": ["were"],
-      "explanation": "The two cleaners está no plural (they), então usamos were."
+      "explanation": "The two cleaners está no plural (they), então usamos were.",
+      "translation": "Os dois faxineiros estavam trabalhando no segundo andar."
     },
     {
       "id": "q7",
@@ -95,7 +131,8 @@
       "sentence": "While he was drinking his coffee, the lights suddenly ___ out.",
       "answers": ["went"],
       "hint": "go",
-      "explanation": "A ação curta que interrompe a outra fica no past simple: the lights went out."
+      "explanation": "A ação curta que interrompe a outra fica no past simple: the lights went out.",
+      "translation": "Enquanto ele estava tomando café, as luzes de repente se apagaram."
     },
     {
       "id": "q8",
@@ -107,14 +144,16 @@
         "When the phone ringing, I was take a shower."
       ],
       "answer": 0,
-      "explanation": "Ação curta no past simple (rang) e ação longa no past continuous (was taking)."
+      "explanation": "Ação curta no past simple (rang) e ação longa no past continuous (was taking).",
+      "translation": "Quando o telefone tocou, eu estava tomando banho."
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["Someone", "was", "watching", "her", "from", "a", "black", "car."],
-      "explanation": "Sujeito + was + verbo com -ing + complemento: Someone was watching her from a black car."
+      "explanation": "Sujeito + was + verbo com -ing + complemento: Someone was watching her from a black car.",
+      "translation": "Alguém a observava de um carro preto."
     }
   ]
 }

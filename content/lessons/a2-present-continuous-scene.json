@@ -9,10 +9,38 @@
   "text": {
     "title": "Scene 12: The Surprise Party",
     "paragraphs": [
-      "It is Friday evening in a small apartment in Los Angeles. Five friends are [[getting ready]] for a surprise party. Today is Tom's birthday, but he doesn't know about the party.",
-      "Right now, Jess is putting balloons in the living room. Her brother Leo is standing on a chair, and he is holding a big [[sign]] that says \"Happy Birthday, Tom!\" Priya is in the kitchen. She isn't cooking. She is [[ordering]] pizza on her phone.",
-      "Suddenly, someone is [[knocking]] at the door. Everybody is [[whispering]]: \"Is it Tom? Is he coming in?\" Leo is trying to get down from the chair, but the chair is moving.",
-      "Jess is walking to the door. She is opening it slowly. It isn't Tom. It's the pizza [[delivery guy]]! Now everybody is laughing. Tom usually gets home at eight, so they still have twenty minutes."
+      "It is Friday evening in a small apartment in Los Angeles. Five friends are [[getting ready]] for a surprise party. Today is Tom's [[birthday]], but he doesn't know about the party.",
+      "[[Right now]], Jess is putting balloons in the [[living room]]. Her brother Leo is standing on a chair, and he is [[holding]] a big [[sign]] that says \"Happy Birthday, Tom!\" Priya is in the kitchen. She isn't cooking. She is [[ordering]] pizza on her phone.",
+      "[[Suddenly]], someone is [[knocking]] at the door. Everybody is [[whispering]]: \"Is it Tom? Is he coming in?\" Leo is trying to [[get down]] from the chair, but the chair is moving.",
+      "Jess is walking to the door. She is opening it slowly. It isn't Tom. It's the pizza [[delivery guy]]! Now everybody is [[laughing]]. Tom usually gets home at eight, so they [[still]] have twenty minutes."
+    ],
+    "translations": [
+      [
+        "É sexta-feira à noite em um pequeno apartamento em Los Angeles.",
+        "Cinco amigos estão se preparando para uma festa surpresa.",
+        "Hoje é o aniversário do Tom, mas ele não sabe da festa."
+      ],
+      [
+        "Neste momento, a Jess está colocando balões na sala.",
+        "O irmão dela, o Leo, está em pé em uma cadeira, segurando um cartaz grande que diz \"Feliz aniversário, Tom!\"",
+        "A Priya está na cozinha.",
+        "Ela não está cozinhando.",
+        "Ela está pedindo pizza pelo celular."
+      ],
+      [
+        "De repente, alguém está batendo na porta.",
+        "Todo mundo está cochichando: \"É o Tom?",
+        "Ele está entrando?\"",
+        "O Leo está tentando descer da cadeira, mas a cadeira está se mexendo."
+      ],
+      [
+        "A Jess está indo até a porta.",
+        "Ela está abrindo a porta devagar.",
+        "Não é o Tom.",
+        "É o entregador de pizza!",
+        "Agora todo mundo está rindo.",
+        "O Tom geralmente chega em casa às oito, então eles ainda têm vinte minutos."
+      ]
     ]
   },
   "glossary": {
@@ -21,7 +49,15 @@
     "ordering": { "pt": "pedindo", "note": "to order = pedir (comida, num restaurante ou app)" },
     "knocking": { "pt": "batendo (na porta)", "note": "to knock at the door = bater na porta" },
     "whispering": { "pt": "cochichando, sussurrando" },
-    "delivery guy": { "pt": "entregador", "note": "delivery = entrega; guy = cara (informal)" }
+    "delivery guy": { "pt": "entregador", "note": "delivery = entrega; guy = cara (informal)" },
+    "birthday": { "pt": "aniversário" },
+    "right now": { "pt": "neste momento, agora mesmo" },
+    "living room": { "pt": "sala de estar" },
+    "holding": { "pt": "segurando" },
+    "suddenly": { "pt": "de repente" },
+    "get down": { "pt": "descer" },
+    "laughing": { "pt": "rindo" },
+    "still": { "pt": "ainda" }
   },
   "grammar": {
     "title": "Present continuous: o que está acontecendo agora",
@@ -53,7 +89,8 @@
       "type": "true-false",
       "statement": "Priya is cooking dinner.",
       "answer": false,
-      "explanation": "Falso: \"She isn't cooking. She is ordering pizza on her phone.\""
+      "explanation": "Falso: \"She isn't cooking. She is ordering pizza on her phone.\"",
+      "translation": "A Priya está fazendo o jantar."
     },
     {
       "id": "q3",
@@ -68,7 +105,8 @@
       "type": "true-false",
       "statement": "Tom knows about the party.",
       "answer": false,
-      "explanation": "Falso: é uma festa surpresa, e o texto diz \"he doesn't know about the party\"."
+      "explanation": "Falso: é uma festa surpresa, e o texto diz \"he doesn't know about the party\".",
+      "translation": "O Tom sabe da festa."
     },
     {
       "id": "q5",
@@ -77,7 +115,8 @@
       "sentence": "Right now, Leo ___ on a chair.",
       "answers": ["is standing", "'s standing"],
       "hint": "stand",
-      "explanation": "Ação acontecendo agora (right now): is + standing."
+      "explanation": "Ação acontecendo agora (right now): is + standing.",
+      "translation": "Neste momento, o Leo está em pé em uma cadeira."
     },
     {
       "id": "q6",
@@ -86,7 +125,8 @@
       "sentence": "Look! The cat is ___ on the sofa.",
       "answers": ["sitting"],
       "hint": "sit",
-      "explanation": "Sit termina em consoante + vogal + consoante, então dobramos o t: sitting."
+      "explanation": "Sit termina em consoante + vogal + consoante, então dobramos o t: sitting.",
+      "translation": "Olha! O gato está sentado no sofá."
     },
     {
       "id": "q7",
@@ -95,7 +135,8 @@
       "sentence": "Tom usually ___ home at eight.",
       "answers": ["gets"],
       "hint": "get",
-      "explanation": "Usually indica rotina, então usamos o present simple. Com he (Tom): gets."
+      "explanation": "Usually indica rotina, então usamos o present simple. Com he (Tom): gets.",
+      "translation": "O Tom geralmente chega em casa às oito."
     },
     {
       "id": "q8",
@@ -103,14 +144,16 @@
       "prompt": "Qual frase descreve uma ação que está acontecendo agora?",
       "options": ["She is ordering pizza now.", "She orders pizza now.", "She ordering pizza now."],
       "answer": 0,
-      "explanation": "Para algo acontecendo agora: is + ordering. Sem o is, a frase fica incorreta."
+      "explanation": "Para algo acontecendo agora: is + ordering. Sem o is, a frase fica incorreta.",
+      "translation": "Ela está pedindo pizza agora."
     },
     {
       "id": "q9",
       "type": "reorder",
       "prompt": "Coloque as palavras na ordem certa.",
       "words": ["Is", "he", "coming", "in?"],
-      "explanation": "Na pergunta, is vem antes do sujeito: Is he coming in?"
+      "explanation": "Na pergunta, is vem antes do sujeito: Is he coming in?",
+      "translation": "Ele está entrando?"
     }
   ]
 }

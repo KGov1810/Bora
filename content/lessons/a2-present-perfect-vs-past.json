@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-present-perfect-vs-past",
+  "level": "A2",
+  "title": "Já foi ou foi quando?",
+  "grammarPoint": "Present perfect vs past simple",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Have You Ever Been to New York?",
+    "paragraphs": [
+      "Lucas: Have you ever been to New York? I'm going there in May, and it's my first time. I need some [[tips]]!",
+      "Emma: I've been there four times! I went for the first time [[in 2015]]. I was walking in Central Park [[when]] I saw a famous actor. He was buying a hot dog!",
+      "Dan: I've never been to New York in the [[spring]], but I was there last December. It [[snowed]] every day, and I loved it. Take the [[ferry]] to Staten Island: it's [[free]], and the view is fantastic.",
+      "Emma: Dan is right! Have you bought your Broadway tickets [[yet]]? Last year, I [[paid]] only $40 for a ticket, because I bought it [[on the same day]].",
+      "Lucas: Thanks, everyone! I've [[just]] booked my hotel. I haven't bought any tickets yet, but I've [[already]] started my list!"
+    ],
+    "translations": [
+      [
+        "Lucas: Vocês já foram a Nova York?",
+        "Eu vou para lá em maio, e é a minha primeira vez.",
+        "Preciso de algumas dicas!"
+      ],
+      [
+        "Emma: Eu já fui quatro vezes!",
+        "Fui pela primeira vez em 2015.",
+        "Eu estava caminhando no Central Park quando vi um ator famoso.",
+        "Ele estava comprando um cachorro-quente!"
+      ],
+      [
+        "Dan: Eu nunca fui a Nova York na primavera, mas estive lá em dezembro passado.",
+        "Nevou todos os dias, e eu adorei.",
+        "Pegue a balsa para Staten Island: é de graça, e a vista é fantástica."
+      ],
+      [
+        "Emma: O Dan tem razão!",
+        "Você já comprou os seus ingressos da Broadway?",
+        "No ano passado, paguei só 40 dólares por um ingresso, porque comprei no mesmo dia."
+      ],
+      [
+        "Lucas: Obrigado, pessoal!",
+        "Acabei de reservar meu hotel.",
+        "Ainda não comprei nenhum ingresso, mas já comecei a minha lista!"
+      ]
+    ]
+  },
+  "glossary": {
+    "tips": { "pt": "dicas" },
+    "in 2015": { "pt": "em 2015", "note": "Com uma data, o verbo fica no past simple." },
+    "when": { "pt": "quando", "note": "was walking (ação em andamento) + when + saw (ação curta)" },
+    "spring": { "pt": "primavera" },
+    "snowed": { "pt": "nevou" },
+    "ferry": { "pt": "balsa" },
+    "free": { "pt": "de graça", "note": "free também significa \"livre\"." },
+    "yet": { "pt": "já (em perguntas); ainda (em negativas)" },
+    "paid": { "pt": "paguei", "note": "pay, paid, paid" },
+    "on the same day": { "pt": "no mesmo dia" },
+    "just": { "pt": "acabar de", "note": "I've just booked = acabei de reservar" },
+    "already": { "pt": "já" }
+  },
+  "grammar": {
+    "title": "Present perfect ou past simple?",
+    "explanation": [
+      "A pergunta-chave é: a frase diz quando aconteceu? Se sim, use o past simple: I went in 2015. Se não, e o que importa é a experiência ou o resultado, use o present perfect: I've been there four times.",
+      "Expressões como yesterday, last year, in 2015 e two days ago pedem sempre o past simple. Não dizemos I have paid last year, e sim I paid last year.",
+      "Uma conversa típica começa com o present perfect e continua com o past simple: Have you ever been to New York? Yes, I have. I went in 2015.",
+      "Already (já), just (acabar de) e yet acompanham o present perfect. Yet fica no fim da frase: Have you bought your tickets yet? I haven't bought any tickets yet. Nos EUA, na fala, você também vai ouvir o past simple com eles: I already bought it.",
+      "Para lembrar (lição 7): para contar o que estava acontecendo naquele momento, use was ou were + -ing: I was walking in Central Park when I saw a famous actor. Nunca esqueça o was!"
+    ],
+    "examples": [
+      { "en": "I've been there four times.", "pt": "Eu já fui lá quatro vezes." },
+      { "en": "I went for the first time in 2015.", "pt": "Eu fui pela primeira vez em 2015." },
+      { "en": "I've just booked my hotel.", "pt": "Acabei de reservar meu hotel." },
+      { "en": "I haven't bought any tickets yet.", "pt": "Eu ainda não comprei nenhum ingresso." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Quem já foi a Nova York quatro vezes?",
+      "options": ["A Emma", "O Dan", "O Lucas"],
+      "answer": 0,
+      "explanation": "A Emma diz: \"I've been there four times!\""
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Lucas has been to New York before.",
+      "answer": false,
+      "explanation": "Falso: ele vai em maio e diz \"it's my first time\" (é a minha primeira vez).",
+      "translation": "O Lucas já foi a Nova York antes."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que a Emma estava fazendo quando viu um ator famoso?",
+      "options": ["Caminhando no Central Park", "Comprando um cachorro-quente", "Andando de balsa"],
+      "answer": 0,
+      "explanation": "Ela diz: \"I was walking in Central Park when I saw a famous actor\". Quem estava comprando o cachorro-quente era o ator."
+    },
+    {
+      "id": "q4",
+      "type": "true-false",
+      "statement": "Lucas has already booked his hotel.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"I've just booked my hotel\" (acabei de reservar).",
+      "translation": "O Lucas já reservou o hotel dele."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com o past simple ou o present perfect.",
+      "sentence": "Emma ___ to New York for the first time in 2015.",
+      "answers": ["went"],
+      "hint": "go",
+      "explanation": "A frase diz quando (in 2015), então usamos o past simple: went.",
+      "translation": "A Emma foi a Nova York pela primeira vez em 2015."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com have ou has.",
+      "sentence": "I ___ never been to New York in the spring.",
+      "answers": ["have", "'ve"],
+      "explanation": "Experiência sem data: present perfect, I have never been.",
+      "translation": "Eu nunca fui a Nova York na primavera."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com o past continuous (duas palavras).",
+      "sentence": "Emma ___ in Central Park when she saw a famous actor.",
+      "answers": ["was walking"],
+      "hint": "walk",
+      "explanation": "A ação estava em andamento: was + walking. O was é obrigatório.",
+      "translation": "A Emma estava caminhando no Central Park quando viu um ator famoso."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["I saw that movie last night.", "I have seen that movie last night.", "I have saw that movie last night."],
+      "answer": 0,
+      "explanation": "Last night diz quando aconteceu, então usamos o past simple: saw.",
+      "translation": "Eu vi esse filme ontem à noite."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Have", "you", "bought", "your", "tickets", "yet?"],
+      "explanation": "Na pergunta, have vem antes de you, e yet fica no fim.",
+      "translation": "Você já comprou os seus ingressos?"
+    }
+  ]
+}

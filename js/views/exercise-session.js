@@ -2,6 +2,7 @@ import { h } from '../dom.js';
 import { loadCourse, loadLesson } from '../content/load.js';
 import { createSession } from '../exercises/session.js';
 import { isPassed, nextLessonId } from '../exercises/progression.js';
+import { isLikelyTypo } from '../exercises/typo.js';
 import { shuffle } from '../exercises/shuffle.js';
 import { renderContentError } from './lesson.js';
 import { buildAttempt, makeId } from '../progress/record.js';
@@ -77,6 +78,12 @@ function feedbackPanel(exercise, result, isLast, t, onContinue) {
       format(t('exercises.feedback.expected'), { answer: displayedAnswer(exercise, result.expected, t) }),
     ),
     h('p', { class: 'feedback-explanation' }, exercise.explanation),
+    exercise.translation ? h(
+      'p',
+      { class: 'feedback-translation' },
+      h('span', { class: 'feedback-translation-label' }, t('exercises.feedback.translation')),
+      exercise.translation,
+    ) : null,
     continueButton,
   );
   return { panel, continueButton };
@@ -148,16 +155,26 @@ function fillBlankBody(exercise, submit, t) {
   input.addEventListener('input', () => {
     checkButton.disabled = input.value.trim() === '';
   });
+  const typoNote = h('p', { class: 'typo-note', role: 'status' });
+  let typoForgiven = false;
   const form = h(
     'form',
     { class: 'answer-form' },
     h('label', { for: 'fill-answer', class: 'visually-hidden' }, t('exercises.answer.label')),
     input,
+    typoNote,
     checkButton,
   );
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    if (input.value.trim() !== '') submit(input.value);
+    if (input.value.trim() === '') return;
+    if (!typoForgiven && isLikelyTypo(input.value, exercise)) {
+      typoForgiven = true;
+      typoNote.textContent = t('exercises.typo');
+      input.focus();
+      return;
+    }
+    submit(input.value);
   });
 
   // When the keyboard opens, iOS scrolls the field into view and can push the
@@ -182,6 +199,7 @@ function fillBlankBody(exercise, submit, t) {
     ),
     lock() {
       input.disabled = true;
+      typoNote.textContent = '';
       checkButton.hidden = true;
     },
   };

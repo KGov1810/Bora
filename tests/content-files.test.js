@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { validateLesson, validatePath, findDraftLessons } from '../js/content/validate.js';
+import { isLikelyTypo } from '../js/exercises/typo.js';
 
 const CONTENT = new URL('../content/', import.meta.url).pathname;
 const LESSONS_DIR = join(CONTENT, 'lessons');
@@ -53,4 +54,25 @@ test('lists lessons that are not in the path yet (drafts)', (t) => {
   const drafts = findDraftLessons(path, lessons);
   // Drafts are allowed: report them without failing.
   t.diagnostic(drafts.length === 0 ? 'no draft lessons' : `draft lessons: ${drafts.join(', ')}`);
+});
+
+test('every lesson translates its sentences and its English exercises', () => {
+  const { lessons } = loadLessons();
+  const missing = [];
+  for (const { fileName, lesson } of Object.values(lessons)) {
+    if (!lesson.text.translations) missing.push(`${fileName}: text.translations`);
+    for (const exercise of lesson.exercises) {
+      if (exercise.type !== 'choice' && !exercise.translation) missing.push(`${fileName}: ${exercise.id}.translation`);
+    }
+  }
+  assert.deepEqual(missing, []);
+});
+
+test('no answer in the content is mistaken for a typo of another accepted form', () => {
+  const { lessons } = loadLessons();
+  for (const { lesson } of Object.values(lessons)) {
+    for (const exercise of lesson.exercises.filter((item) => item.type === 'fill-blank' && item.hint)) {
+      assert.equal(isLikelyTypo(exercise.hint, exercise), false, `${lesson.id}#${exercise.id}`);
+    }
+  }
 });
