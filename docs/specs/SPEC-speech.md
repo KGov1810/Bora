@@ -60,6 +60,7 @@ In `dictation`, a single slipped key in a word is accepted, with the rules of `j
 - The app never says that her pronunciation is wrong. It says which words **were not recognized**, because recognition also fails with noise, and sometimes guesses a word from its context.
 - Nothing heard, or an interrupted recognition (`no-speech`, `aborted`), does not use up a try.
 - Microphone refused, or recognition unavailable: the item offers a text field to use with the dictation key of the iPhone keyboard.
+- iOS sometimes stops sending speech to the app, for example after leaving it and coming back (WebKit bug 321436, open, seen on iOS 26.6 to 27.3). After leaving the app or a silent try, the app plays an almost silent word before listening, and it lets the recognition end by itself instead of cutting it. After two failures in a row, it offers the text field and advises to close and reopen the app.
 - No network during recognition: a message says so, and the item can be left out.
 
 ### Leaving items out

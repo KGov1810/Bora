@@ -8,12 +8,22 @@ import { createOralSession } from '../speech/oral-session.js';
 import { audioUrl } from '../speech/player.js';
 import { createReadAloud } from '../speech/read-aloud.js';
 import { createRecognizer } from '../speech/recognizer.js';
+import { wakeMicrophone } from '../speech/wake-microphone.js';
 import { CHECK_ICON, CROSS_ICON, choiceBody, format, icon, sessionHeader } from './exercise-session.js';
 import { renderContentError } from './lesson.js';
 
 const MIC_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a2.8 2.8 0 0 1 2.8 2.8v4.4a2.8 2.8 0 0 1-5.6 0V6.8A2.8 2.8 0 0 1 12 4z" fill="currentColor"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
-const recognizer = createRecognizer({ Recognition: window.SpeechRecognition ?? window.webkitSpeechRecognition });
+const MAX_FAILURES = 2;
+
+const recognizer = createRecognizer({
+  Recognition: window.SpeechRecognition ?? window.webkitSpeechRecognition,
+  prime: wakeMicrophone,
+});
+
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') recognizer.leaveApp();
+});
 
 function wordList(comparison, labels) {
   return h('p', { class: 'word-list', lang: 'en' }, ...comparison.words.flatMap(({ word, matched }) => [
@@ -104,6 +114,7 @@ function repeatControls(t, { stopSound, isComplete, onHeard, onLeaveOut }) {
   const leaveOut = h('button', { type: 'button', class: 'secondary-button' }, t('speaking.leaveOut'));
   let listening = false;
   let tried = false;
+  let failures = 0;
 
   const showButton = () => {
     const key = listening ? 'speaking.stop' : (tried && 'speaking.speakAgain') || 'speaking.speak';
@@ -133,12 +144,20 @@ function repeatControls(t, { stopSound, isComplete, onHeard, onLeaveOut }) {
     );
   };
 
+  const offerKeyboard = () => {
+    status.textContent = t('speaking.status.stuck');
+    if (!area.querySelector('form')) area.append(textForm(t, submit));
+  };
+
   const speak = async () => {
     stopSound();
     listening = true;
     showButton();
-    status.textContent = t('speaking.listening');
+    status.textContent = t('speaking.preparing');
     const { status: outcome, transcript } = await recognizer.listen({
+      onListening: () => {
+        status.textContent = t('speaking.listening');
+      },
       onInterim: (text) => {
         status.textContent = text;
       },
@@ -147,10 +166,12 @@ function repeatControls(t, { stopSound, isComplete, onHeard, onLeaveOut }) {
     listening = false;
     if (!button.isConnected) return;
     showButton();
+    failures = outcome === 'silence' || outcome === 'interrupted' ? failures + 1 : 0;
     if (outcome === 'heard') {
       submit(transcript);
       showButton();
     } else if (outcome === 'denied' || outcome === 'unavailable') useKeyboard();
+    else if (failures >= MAX_FAILURES) offerKeyboard();
     else status.textContent = t(`speaking.status.${outcome}`);
   };
 

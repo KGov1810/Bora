@@ -1,6 +1,7 @@
 const MAX_DURATION = 10000;
 const PAUSE = 1500;
 const END_GRACE = 500;
+const LINGER = 3000;
 
 const STATUS_BY_ERROR = {
   'not-allowed': 'denied',
@@ -12,65 +13,86 @@ const STATUS_BY_ERROR = {
 
 export function createRecognizer({
   Recognition,
+  prime = () => Promise.resolve(),
   setTimer = (run, delay) => setTimeout(run, delay),
   clearTimer = (id) => clearTimeout(id),
 }) {
   let active = null;
+  let needsPriming = false;
 
-  const listen = ({ onInterim = () => {}, isComplete = () => false } = {}) => {
-    if (!Recognition) return Promise.resolve({ status: 'unavailable', transcript: '' });
-    active?.cancel();
+  const startSession = ({ onInterim, onListening, isComplete, resolve }) => {
+    const timers = {};
+    let recognition = null;
+    let transcript = '';
+    let errorStatus = null;
+    let settled = false;
+    let closed = false;
 
-    return new Promise((resolve) => {
-      const recognition = new Recognition();
-      const timers = {};
-      let transcript = '';
-      let errorStatus = null;
-      let settled = false;
+    const clearTimers = () => {
+      Object.values(timers).forEach(clearTimer);
+      Object.keys(timers).forEach((name) => delete timers[name]);
+    };
 
-      const setNamedTimer = (name, run, delay) => {
-        if (timers[name]) clearTimer(timers[name]);
-        timers[name] = setTimer(run, delay);
-      };
+    const setNamedTimer = (name, run, delay) => {
+      if (timers[name]) clearTimer(timers[name]);
+      timers[name] = setTimer(run, delay);
+    };
 
-      const settle = (result) => {
-        if (settled) return;
-        settled = true;
-        Object.values(timers).forEach(clearTimer);
-        if (active === controls) active = null;
-        resolve(result);
-      };
+    const close = () => {
+      closed = true;
+      clearTimers();
+      if (active === controls) active = null;
+    };
 
-      const finish = () => {
-        if (transcript) settle({ status: 'heard', transcript });
-        else settle({ status: errorStatus ?? 'silence', transcript: '' });
-      };
+    const release = () => {
+      if (closed) return;
+      close();
+      try {
+        recognition?.abort();
+      } catch (error) {
+        console.error('Could not release the microphone:', error);
+      }
+    };
 
-      const release = () => {
-        try {
-          recognition.abort();
-        } catch (error) {
-          console.error('Could not release the microphone:', error);
-        }
-      };
+    const settle = (result) => {
+      if (settled) return;
+      settled = true;
+      clearTimers();
+      if (result.status === 'silence') needsPriming = true;
+      resolve(result);
+    };
 
-      const stop = () => {
-        if (settled) return;
-        setNamedTimer('grace', () => {
-          release();
-          finish();
-        }, END_GRACE);
-        recognition.stop();
-      };
+    const finish = () => {
+      if (transcript) settle({ status: 'heard', transcript });
+      else settle({ status: errorStatus ?? 'silence', transcript: '' });
+    };
 
-      const cancel = () => {
-        settle({ status: 'interrupted', transcript: '' });
+    const answerAndLinger = () => {
+      finish();
+      setNamedTimer('linger', release, LINGER);
+    };
+
+    const stop = () => {
+      if (settled || !recognition) return;
+      if (transcript) {
+        answerAndLinger();
+        return;
+      }
+      setNamedTimer('grace', () => {
+        finish();
         release();
-      };
+      }, END_GRACE);
+      recognition.stop();
+    };
 
-      const controls = { stop, cancel };
-      active = controls;
+    const cancel = () => {
+      settle({ status: 'interrupted', transcript: '' });
+      release();
+    };
 
+    const start = () => {
+      if (closed) return;
+      recognition = new Recognition();
       recognition.lang = 'en-US';
       recognition.interimResults = true;
       recognition.continuous = false;
@@ -79,26 +101,37 @@ export function createRecognizer({
         if (settled) return;
         transcript = Array.from(event.results, (result) => result[0].transcript.trim()).join(' ').trim();
         onInterim(transcript);
-        if (isComplete(transcript)) {
-          finish();
-          release();
-          return;
-        }
-        setNamedTimer('pause', stop, PAUSE);
+        if (isComplete(transcript)) answerAndLinger();
+        else setNamedTimer('pause', answerAndLinger, PAUSE);
       };
       recognition.onerror = (event) => {
         errorStatus = STATUS_BY_ERROR[event.error] ?? 'interrupted';
       };
-      recognition.onend = finish;
+      recognition.onend = () => {
+        finish();
+        close();
+      };
 
       try {
         recognition.start();
         setNamedTimer('limit', stop, MAX_DURATION);
+        onListening();
       } catch (error) {
         console.error('Could not start speech recognition:', error);
-        settle({ status: 'interrupted', transcript: '' });
+        cancel();
       }
-    });
+    };
+
+    const controls = { stop, cancel };
+    active = controls;
+    if (needsPriming) prime().then(start);
+    else start();
+  };
+
+  const listen = ({ onInterim = () => {}, onListening = () => {}, isComplete = () => false } = {}) => {
+    if (!Recognition) return Promise.resolve({ status: 'unavailable', transcript: '' });
+    active?.cancel();
+    return new Promise((resolve) => startSession({ onInterim, onListening, isComplete, resolve }));
   };
 
   return {
@@ -106,5 +139,9 @@ export function createRecognizer({
     listen,
     stop: () => active?.stop(),
     cancel: () => active?.cancel(),
+    leaveApp: () => {
+      needsPriming = true;
+      active?.cancel();
+    },
   };
 }
