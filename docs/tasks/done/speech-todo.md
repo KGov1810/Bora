@@ -1,6 +1,6 @@
 # Tasks: speech (Bora!)
 
-Plan: `docs/tasks/plan.md`. Every task ends with `node --test` passing.
+Plan: `docs/tasks/done/speech-plan.md`. Every task ends with `node --test` passing.
 
 - [x] **Task 1: Word comparison**
   - Acceptance: case, punctuation, contractions and numbers are equal as specified; a missing, extra or repeated word does not shift the others; the ratio of recognized words is returned.
@@ -49,9 +49,9 @@ Plan: `docs/tasks/plan.md`. Every task ends with `node --test` passing.
   - Verify: `tests/content-files.test.js`
   - Files: `content/lessons/`
 
-- [ ] **Task 9: Close the module**
+- [x] **Task 9: Close the module**
   - Acceptance: `spikes/` removed; plan and todo archived in `docs/tasks/done/`; capability map updated.
   - Verify: `node --test`, no remaining reference to `spikes/` in the app
   - Files: `spikes/`, `docs/`
 
-- [ ] **Checkpoint 2: learner check on the real iPhone**
+- [x] **Checkpoint 2: learner check on the real iPhone** (see the plan for what was checked)

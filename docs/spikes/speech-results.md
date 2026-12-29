@@ -1,6 +1,6 @@
 # Speech spike results
 
-Test page: `spikes/speech-test.html` (live at `https://kgov1810.github.io/Bora/spikes/speech-test.html`).
+Test page: `spikes/speech-test.html`, removed on 2026-12-29 (still in the git history).
 Device: the learner's iPhone, iOS 26.6.1 (Safari reports a frozen `iPhone OS 18_7` in its user agent).
 Date: 2026-10-26
 

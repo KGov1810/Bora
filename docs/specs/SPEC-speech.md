@@ -1,6 +1,6 @@
 # Spec: speech
 
-Module from `CAPABILITY-MAP.md`. Status: **approved 2026-12-29**.
+Module from `CAPABILITY-MAP.md`. Status: **approved 2026-12-29, built 2026-12-29**.
 
 ## Objective
 
@@ -140,7 +140,7 @@ css/speaking.css
 content/lessons/*.json        → "oral" block
 ```
 
-`spikes/` is removed at the end of the module; `docs/spikes/speech-results.md` stays.
+The test page of `spikes/` was removed at the end of the module; `docs/spikes/speech-results.md` stays.
 
 ## Code Style
 
@@ -168,6 +168,10 @@ export function compareSentences(expected, received) {
 | Recognition changes or breaks with an iOS update | Keyboard dictation fallback |
 | Recognition corrects her silently, or misses a word she said well | "Not recognized" wording, 80% threshold, three tries |
 | Five tabs feel tight on a small screen | Short labels; checked at 320 px |
+
+## Known limitation
+
+On her iPhone (iOS 26.6.1), recognition can stay deaf after she leaves the app and comes back, even with the almost silent word. She closes and reopens the app, or dictates with the keyboard in the text field shown after two failures. Transcribing her voice on the server (Whisper on Cloudflare) was proposed and refused by the owner on 2026-12-29: her voice must not leave the iPhone through Bora!. To check again after an iOS update.
 
 ## Boundaries
 

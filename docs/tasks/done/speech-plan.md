@@ -1,7 +1,7 @@
 # Implementation Plan: speech (Bora!)
 
 Source spec: `docs/specs/SPEC-speech.md` (approved 2026-12-29). Module map: `docs/specs/CAPABILITY-MAP.md`.
-Tasks are tracked in `docs/tasks/todo.md`. Status: **approved 2026-12-29, in progress**.
+Tasks are tracked in `docs/tasks/done/speech-todo.md`. Status: complete (closed by the owner, 2026-12-29).
 
 ## Overview
 
@@ -34,11 +34,12 @@ Add an Oral tab with one round of 8 items per lesson (listen, dictation, repeat 
 ### Phase 3: Content
 - [x] Task 7: `oral` blocks of units 1 to 3 (9 remaining lessons)
 - [x] Task 8: `oral` blocks of units 4 to 7 (10 lessons)
-- [ ] Task 9: Remove `spikes/` and close the module documents
+- [x] Task 9: Remove `spikes/` and close the module documents
 
 ### Checkpoint 2: Complete
-- [ ] Every success criterion of the spec is met on the learner's iPhone
-- [ ] Review with the owner before starting `ai-correction`
+- [x] Checked on the learner's iPhone: natural voice, volume after the microphone, recognition, missed words, **Não posso falar agora**
+- [x] Review with the owner: closed with one known limitation (recognition after leaving the app, see the spec)
+- [ ] Not confirmed on the iPhone: the text field when the microphone is refused, and keyboard dictation in it
 
 ## Risks and Mitigations
 
