@@ -65,6 +65,20 @@
             "a2-verb-ing-to",
             "a2-linking-words"
           ]
+        },
+        {
+          "id": "a2-review",
+          "title": "Revisão A2",
+          "lessons": [
+            "a2-review-word-order",
+            "a2-review-daily-life",
+            "a2-review-past",
+            "a2-review-future",
+            "a2-review-comparing",
+            "a2-review-experiences",
+            "a2-review-rules-advice",
+            "a2-review-final"
+          ]
         }
       ]
     }

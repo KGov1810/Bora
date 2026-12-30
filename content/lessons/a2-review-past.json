@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-past",
+  "level": "A2",
+  "title": "Revisão: falar do passado",
+  "grammarPoint": "Review: past simple and past continuous",
+  "theme": "daily life",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "The Night the Lights Went Out",
+    "paragraphs": [
+      "Last Thursday, there was a big [[storm]] in our city. At eight in the evening, I was cooking dinner, and my husband was [[giving the baby a bath]].",
+      "Suddenly, all the lights [[went out]]. The baby wasn't crying: she was laughing! I [[looked for]] a [[flashlight]], but I couldn't find one, so I used my phone.",
+      "While we were eating sandwiches [[in the dark]], someone [[knocked]] on the door. It was our [[neighbor]] Rita. She was carrying [[candles]] and a chocolate cake.",
+      "We didn't watch TV that night. We [[told]] stories and played cards until eleven. When the lights [[came back]], nobody wanted to go to bed!"
+    ],
+    "translations": [
+      [
+        "Na quinta-feira passada, houve uma grande tempestade na nossa cidade.",
+        "Às oito da noite, eu estava preparando o jantar, e meu marido estava dando banho no bebê."
+      ],
+      [
+        "De repente, todas as luzes se apagaram.",
+        "A bebê não estava chorando: ela estava rindo!",
+        "Eu procurei uma lanterna, mas não consegui achar, então usei o celular."
+      ],
+      [
+        "Enquanto nós comíamos sanduíches no escuro, alguém bateu na porta.",
+        "Era a nossa vizinha Rita.",
+        "Ela estava carregando velas e um bolo de chocolate."
+      ],
+      [
+        "Nós não assistimos à TV naquela noite.",
+        "Contamos histórias e jogamos cartas até as onze.",
+        "Quando as luzes voltaram, ninguém queria ir para a cama!"
+      ]
+    ]
+  },
+  "glossary": {
+    "storm": { "pt": "tempestade" },
+    "giving the baby a bath": { "pt": "dando banho no bebê" },
+    "went out": { "pt": "se apagaram", "note": "go out também significa \"sair\"." },
+    "looked for": { "pt": "procurei", "note": "look for = procurar; look at = olhar para" },
+    "flashlight": { "pt": "lanterna" },
+    "in the dark": { "pt": "no escuro" },
+    "knocked": { "pt": "bateu (na porta)" },
+    "neighbor": { "pt": "vizinho, vizinha" },
+    "candles": { "pt": "velas" },
+    "told": { "pt": "contamos", "note": "passado de tell" },
+    "came back": { "pt": "voltaram", "note": "passado de come back" }
+  },
+  "grammar": {
+    "title": "Revisão: was + -ing ou passado simples?",
+    "explanation": [
+      "Para uma ação terminada, use o past simple: someone knocked, the lights went out. Os verbos irregulares têm forma própria: go → went, tell → told, come → came.",
+      "Para uma ação que estava em andamento, use was ou were + verbo com -ing: I was cooking, we were eating. As duas partes são obrigatórias: I cooking e I was cook estão errados.",
+      "As duas formas aparecem juntas: a ação longa com was/were + -ing, a ação curta com o past simple. While we were eating, someone knocked. / I was cooking when the lights went out.",
+      "Na negativa e na pergunta do past simple, did leva o passado, e o verbo volta à forma básica: we didn't watch, did you watch? Com was e were, não usamos did: she wasn't crying, what were you doing?"
+    ],
+    "examples": [
+      { "en": "I was cooking when the lights went out.", "pt": "Eu estava cozinhando quando as luzes se apagaram." },
+      { "en": "While we were eating, someone knocked on the door.", "pt": "Enquanto nós comíamos, alguém bateu na porta." },
+      { "en": "We didn't watch TV that night.", "pt": "Nós não assistimos à TV naquela noite." },
+      { "en": "What were you doing at eight?", "pt": "O que você estava fazendo às oito?" }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "O que a autora estava fazendo às oito da noite?",
+      "options": ["Preparando o jantar", "Dando banho no bebê", "Assistindo à TV"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I was cooking dinner\". Quem estava dando banho no bebê era o marido."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "The baby was crying when the lights went out.",
+      "answer": false,
+      "explanation": "Falso: \"The baby wasn't crying: she was laughing!\"",
+      "translation": "A bebê estava chorando quando as luzes se apagaram."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que a vizinha trouxe?",
+      "options": ["Velas e um bolo de chocolate", "Sanduíches e uma lanterna", "Cartas e histórias"],
+      "answer": 0,
+      "explanation": "O texto diz: \"She was carrying candles and a chocolate cake\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com o past continuous (duas palavras).",
+      "sentence": "While we ___ sandwiches, someone knocked on the door.",
+      "answers": ["were eating"],
+      "hint": "eat",
+      "explanation": "Com we, usamos were + -ing: were eating.",
+      "translation": "Enquanto nós comíamos sanduíches, alguém bateu na porta."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com o past simple.",
+      "sentence": "I was cooking when the lights ___ out.",
+      "answers": ["went"],
+      "hint": "go",
+      "explanation": "A ação curta fica no past simple. O passado de go é went.",
+      "translation": "Eu estava cozinhando quando as luzes se apagaram."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de was.",
+      "sentence": "The baby ___ crying.",
+      "answers": ["wasn't", "was not"],
+      "explanation": "The baby é singular, então usamos wasn't.",
+      "translation": "A bebê não estava chorando."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["She was carrying a cake when I opened the door.", "She carrying a cake when I opened the door.", "She was carry a cake when I opening the door."],
+      "answer": 0,
+      "explanation": "Ação em andamento: was + carrying. Ação curta: opened.",
+      "translation": "Ela estava carregando um bolo quando eu abri a porta."
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["What", "were", "you", "doing", "at", "eight", "o'clock?"],
+      "explanation": "What + were + sujeito + verbo com -ing.",
+      "translation": "O que você estava fazendo às oito horas?"
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["We", "didn't", "watch", "TV", "that", "night."],
+      "explanation": "Didn't vem antes do verbo na forma básica.",
+      "translation": "Nós não assistimos à TV naquela noite."
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Someone", "knocked", "while", "we", "were", "eating", "dinner."],
+      "explanation": "Primeiro a ação curta (knocked), depois while + a ação em andamento.",
+      "translation": "Alguém bateu na porta enquanto nós jantávamos."
+    }
+  ]
+}

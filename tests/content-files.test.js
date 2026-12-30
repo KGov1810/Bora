@@ -78,9 +78,10 @@ test('no answer in the content is mistaken for a typo of another accepted form',
   }
 });
 
-test('every lesson has an oral block with 3 listen, 2 dictation and 3 repeat items', () => {
+test('every lesson has an oral block, optional for reviews, with 3 listen, 2 dictation and 3 repeat items', () => {
   const { lessons } = loadLessons();
   for (const { fileName, lesson } of Object.values(lessons)) {
+    if (!lesson.oral && lesson.id.startsWith('a2-review-')) continue;
     const types = (lesson.oral ?? []).map((item) => item.type);
     assert.deepEqual(types, ['listen', 'listen', 'listen', 'dictation', 'dictation', 'repeat', 'repeat', 'repeat'], fileName);
   }

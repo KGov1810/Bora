@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-rules-advice",
+  "level": "A2",
+  "title": "Revisão: regras, pedidos e conselhos",
+  "grammarPoint": "Review: can / could, must / have to, should",
+  "theme": "daily life",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Your First Day at the Café",
+    "paragraphs": [
+      "Welcome to Green Fork Café! Today is your first day, so here is some [[advice]] from your team.",
+      "You have to arrive fifteen minutes before your [[shift]], and you must wash your hands often. You must not use your phone in the kitchen. You don't have to buy a uniform: we will give you two.",
+      "You should learn the [[menu]] at home, but you shouldn't [[worry]] about [[mistakes]]. Everybody makes them! If a customer is [[angry]], you should [[stay calm]] and call the [[manager]].",
+      "Can you work on weekends? Could you send us your [[schedule]] before Friday, please? On my first day, I couldn't carry three [[plates]]. Now I can carry five!"
+    ],
+    "translations": [
+      [
+        "Bem-vindo ao Green Fork Café!",
+        "Hoje é o seu primeiro dia, então aqui estão alguns conselhos da sua equipe."
+      ],
+      [
+        "Você tem que chegar quinze minutos antes do seu turno e deve lavar as mãos com frequência.",
+        "É proibido usar o celular na cozinha.",
+        "Você não precisa comprar um uniforme: nós vamos lhe dar dois."
+      ],
+      [
+        "Você deveria aprender o cardápio em casa, mas não deveria se preocupar com os erros.",
+        "Todo mundo erra!",
+        "Se um cliente estiver com raiva, você deveria ficar calmo e chamar o gerente."
+      ],
+      [
+        "Você pode trabalhar nos fins de semana?",
+        "Você poderia nos mandar os seus horários antes de sexta, por favor?",
+        "No meu primeiro dia, eu não conseguia carregar três pratos.",
+        "Agora consigo carregar cinco!"
+      ]
+    ]
+  },
+  "glossary": {
+    "advice": { "pt": "conselhos", "note": "É incontável: some advice, e não advices." },
+    "shift": { "pt": "turno (de trabalho)" },
+    "menu": { "pt": "cardápio" },
+    "worry": { "pt": "se preocupar" },
+    "mistakes": { "pt": "erros", "note": "make a mistake = errar" },
+    "angry": { "pt": "com raiva, bravo" },
+    "stay calm": { "pt": "ficar calmo" },
+    "manager": { "pt": "gerente" },
+    "schedule": { "pt": "horários, agenda" },
+    "plates": { "pt": "pratos" }
+  },
+  "grammar": {
+    "title": "Revisão: posso, devo, preciso?",
+    "explanation": [
+      "Can fala do que conseguimos ou podemos fazer, e could é mais educado para pedir: Could you send us your schedule, please? No passado, couldn't = não conseguia.",
+      "Have to e must falam de obrigação: you have to arrive early. Com he e she, usamos has to. No passado, os dois viram had to.",
+      "As negativas mudam tudo: you must not use your phone = é proibido; you don't have to buy a uniform = não é necessário.",
+      "Should dá um conselho: you should stay calm. Depois de can, could, must e should, o verbo fica na forma básica, sem to. Só have to leva to."
+    ],
+    "examples": [
+      { "en": "You have to arrive before your shift.", "pt": "Você tem que chegar antes do seu turno." },
+      { "en": "You don't have to buy a uniform.", "pt": "Você não precisa comprar um uniforme." },
+      { "en": "You must not use your phone here.", "pt": "É proibido usar o celular aqui." },
+      { "en": "You shouldn't worry about mistakes.", "pt": "Você não deveria se preocupar com os erros." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Quando você tem que chegar?",
+      "options": ["Quinze minutos antes do turno", "Na hora exata do turno", "Cinquenta minutos antes do turno"],
+      "answer": 0,
+      "explanation": "O texto diz: \"You have to arrive fifteen minutes before your shift\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "The café gives uniforms to new employees.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"You don't have to buy a uniform: we will give you two\".",
+      "translation": "O café dá uniformes aos novos funcionários."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que você deveria fazer se um cliente estiver com raiva?",
+      "options": ["Ficar calmo e chamar o gerente", "Dar um desconto", "Voltar para a cozinha"],
+      "answer": 0,
+      "explanation": "O texto diz: \"you should stay calm and call the manager\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete para dizer \"não precisa\".",
+      "sentence": "You don't ___ to buy a uniform.",
+      "answers": ["have"],
+      "explanation": "Don't have to = não precisa.",
+      "translation": "Você não precisa comprar um uniforme."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de must (é proibido).",
+      "sentence": "You ___ use your phone in the kitchen.",
+      "answers": ["must not", "mustn't"],
+      "explanation": "Para proibir, usamos must not + verbo na forma básica.",
+      "translation": "É proibido usar o celular na cozinha."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Depois de should, use o verbo na forma básica.",
+      "sentence": "You should ___ the menu at home.",
+      "answers": ["learn"],
+      "hint": "learning",
+      "explanation": "Depois de should, o verbo fica na forma básica: should learn.",
+      "translation": "Você deveria aprender o cardápio em casa."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "prompt": "Qual frase quer dizer \"não é necessário você vir\"?",
+      "options": ["You don't have to come.", "You must not come.", "You can't come."],
+      "answer": 0,
+      "explanation": "Don't have to = não é necessário. Must not e can't dizem que não pode."
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Could", "you", "send", "me", "your", "schedule,", "please?"],
+      "explanation": "Could + you + verbo + para quem + o quê.",
+      "translation": "Você poderia me mandar os seus horários, por favor?"
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["What", "should", "I", "do", "if", "it", "rains?"],
+      "explanation": "Should vem antes de I, e if começa a segunda parte.",
+      "translation": "O que eu deveria fazer se chover?"
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Do", "I", "have", "to", "work", "on", "weekends?"],
+      "explanation": "Na pergunta com have to, usamos do antes do sujeito.",
+      "translation": "Eu tenho que trabalhar nos fins de semana?"
+    }
+  ]
+}

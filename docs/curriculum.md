@@ -65,7 +65,24 @@ Past tenses come early, because most stories, series summaries and articles are 
 | 19 | `a2-verb-ing-to` | Verb + -ing or to + verb (like, love, want, decide) | A profile on a language exchange app | Perfil de intercâmbio |
 | 20 | `a2-linking-words` | And, but, because, so, although | A short opinion article: why learn a language with TV | Por que aprender com séries? |
 
+## Unit a2-review: Revisão A2
+
+Added on 2026-12-30, after 19 of 20 lessons practiced. Same format as the other lessons, with 10 exercises each, new sentences and no oral block for now.
+
+| # | Lesson id | Grammar point | Text | pt-BR title |
+|---|---|---|---|---|
+| 21 | `a2-review-word-order` | Word order | A message about a movie night | Revisão: a ordem das palavras |
+| 22 | `a2-review-daily-life` | Present simple, present continuous, there is / there are | A rainy day at a food truck | Revisão: o dia a dia |
+| 23 | `a2-review-past` | Past simple and past continuous | The night the lights went out | Revisão: falar do passado |
+| 24 | `a2-review-future` | Going to, will, present continuous for the future | An email about a weekend in the mountains | Revisão: planos e futuro |
+| 25 | `a2-review-comparing` | Comparatives, superlatives, much / many | Bike, bus or subway in Boston | Revisão: comparar e escolher |
+| 26 | `a2-review-experiences` | Present perfect and past simple | Questions for a flight attendant | Revisão: experiências |
+| 27 | `a2-review-rules-advice` | Can / could, must / have to, should | A guide for the first day at a café | Revisão: regras, pedidos e conselhos |
+| 28 | `a2-review-final` | All A2 grammar | A first year in Seattle | Revisão final: tudo junto |
+
 ## Notes
+
+- **Calibration (2026-12-30):** her main weak point is word order (questions, superlatives, *ever*, *probably*). Every review lesson has 3 or 4 reorder exercises. She likes the current exercise types.
 
 - **Calibration (2026-12-29):** lessons 1 to 13 are well dosed; she asked for more help with unknown words and sentences. All lessons now translate every sentence and explain about twice as many words. Lessons 15, 17 and 20 bring back the past continuous, and 14 the word order of superlatives, her weakest points.
 

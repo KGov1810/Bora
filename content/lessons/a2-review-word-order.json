@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-word-order",
+  "level": "A2",
+  "title": "Revisão: a ordem das palavras",
+  "grammarPoint": "Review: word order",
+  "theme": "series",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Movie Night",
+    "paragraphs": [
+      "Hi, Ana! Are you [[free]] on Friday night? I'm going to watch a movie at home with two friends. Would you like to come?",
+      "We don't know [[which]] movie to choose yet. What movie should we watch first? My brother says Silent Lake is the best thriller he has ever seen. My friend Leo usually [[falls asleep]] before the end, so he always [[prefers]] short movies!",
+      "What time does your class [[finish]]? We will probably start at eight. You don't have to bring [[anything]], but you can bring [[popcorn]] if you want.",
+      "How do you usually come to our [[neighborhood]]? The last bus is never [[on time]], so my dad can [[drive you home]]. See you soon!"
+    ],
+    "translations": [
+      [
+        "Oi, Ana!",
+        "Você está livre na sexta à noite?",
+        "Vou assistir a um filme em casa com dois amigos.",
+        "Você gostaria de vir?"
+      ],
+      [
+        "Ainda não sabemos que filme escolher.",
+        "Que filme deveríamos assistir primeiro?",
+        "Meu irmão diz que Silent Lake é o melhor suspense que ele já viu.",
+        "Meu amigo Leo geralmente pega no sono antes do final, então ele sempre prefere filmes curtos!"
+      ],
+      [
+        "A que horas a sua aula termina?",
+        "Nós provavelmente vamos começar às oito.",
+        "Você não precisa trazer nada, mas pode trazer pipoca, se quiser."
+      ],
+      [
+        "Como você geralmente vem para o nosso bairro?",
+        "O último ônibus nunca chega na hora, então meu pai pode levar você para casa de carro.",
+        "Até logo!"
+      ]
+    ]
+  },
+  "glossary": {
+    "free": { "pt": "livre", "note": "free também significa \"de graça\"." },
+    "which": { "pt": "qual, que", "note": "Usamos which quando há poucas opções." },
+    "falls asleep": { "pt": "pega no sono", "note": "fall asleep = adormecer" },
+    "prefers": { "pt": "prefere" },
+    "finish": { "pt": "terminar" },
+    "anything": { "pt": "nada (em frases negativas)" },
+    "popcorn": { "pt": "pipoca" },
+    "neighborhood": { "pt": "bairro" },
+    "on time": { "pt": "na hora, pontual" },
+    "drive you home": { "pt": "levar você para casa de carro" }
+  },
+  "grammar": {
+    "title": "Revisão: cada palavra no seu lugar",
+    "explanation": [
+      "Na frase afirmativa, a ordem é: sujeito + verbo + objeto + lugar + tempo. I'm going to watch a movie at home on Friday. O tempo também pode vir no começo, mas não no meio da frase.",
+      "Na pergunta, o auxiliar vem antes do sujeito: palavra interrogativa + auxiliar + sujeito + verbo. What time does your class finish? What movie should we watch? Dizemos should we, e não we should.",
+      "O adjetivo vem sempre antes do substantivo, também no superlativo: a short movie, the best thriller, the worst series. Em português dizemos \"a pior série\" ou \"um filme curto\"; em inglês, só há uma ordem.",
+      "Usually, always, never, ever e probably ficam no meio: antes do verbo principal (he always prefers), depois do verbo be (the bus is never on time) e depois do auxiliar (I've never seen, we will probably start)."
+    ],
+    "examples": [
+      { "en": "What movie should we watch first?", "pt": "Que filme deveríamos assistir primeiro?" },
+      { "en": "It's the best thriller he has ever seen.", "pt": "É o melhor suspense que ele já viu." },
+      { "en": "He always prefers short movies.", "pt": "Ele sempre prefere filmes curtos." },
+      { "en": "The last bus is never on time.", "pt": "O último ônibus nunca chega na hora." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "O que vai acontecer na sexta à noite?",
+      "options": ["Uma noite de filme em casa", "Uma ida ao cinema", "Uma festa de aniversário"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I'm going to watch a movie at home with two friends\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Leo always prefers long movies.",
+      "answer": false,
+      "explanation": "Falso: \"he always prefers short movies\", porque pega no sono antes do final.",
+      "translation": "O Leo sempre prefere filmes longos."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "Como a Ana pode voltar para casa?",
+      "options": ["De carro, com o pai de quem escreveu", "No último ônibus", "A pé, com o Leo"],
+      "answer": 0,
+      "explanation": "O texto diz: \"my dad can drive you home\", porque o último ônibus nunca chega na hora."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com do ou does.",
+      "sentence": "Where ___ your sister work?",
+      "answers": ["does"],
+      "explanation": "Your sister = she, então usamos does: Where does your sister work?",
+      "translation": "Onde a sua irmã trabalha?"
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "prompt": "Qual pergunta está correta?",
+      "options": ["What should I bring?", "What I should bring?", "What bring I should?"],
+      "answer": 0,
+      "explanation": "Na pergunta, should vem antes do sujeito: What should I bring?",
+      "translation": "O que eu deveria levar?"
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["I always drink coffee in the morning.", "I drink always coffee in the morning.", "I drink coffee always in the morning."],
+      "answer": 0,
+      "explanation": "Always fica antes do verbo principal: I always drink.",
+      "translation": "Eu sempre tomo café de manhã."
+    },
+    {
+      "id": "q7",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["What", "time", "does", "your", "class", "finish?"],
+      "explanation": "What time + does + sujeito + verbo na forma básica.",
+      "translation": "A que horas a sua aula termina?"
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["This", "is", "the", "funniest", "series", "on", "TV."],
+      "explanation": "O superlativo (the funniest) vem antes do substantivo (series).",
+      "translation": "Esta é a série mais engraçada da TV."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["He", "has", "never", "seen", "this", "movie", "before."],
+      "explanation": "Never fica entre has e o particípio: has never seen.",
+      "translation": "Ele nunca viu este filme antes."
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["We", "will", "probably", "arrive", "late", "tonight."],
+      "alternatives": [["We", "probably", "will", "arrive", "late", "tonight."]],
+      "explanation": "O mais comum é pôr probably depois de will: we will probably arrive.",
+      "translation": "Nós provavelmente vamos chegar tarde hoje à noite."
+    }
+  ]
+}

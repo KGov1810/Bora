@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-future",
+  "level": "A2",
+  "title": "Revisão: planos e futuro",
+  "grammarPoint": "Review: going to, will and present continuous for the future",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "A Weekend in the Mountains",
+    "paragraphs": [
+      "Hi, Paula! I have great [[news]]. Next month, we're going to spend a weekend in the [[mountains]]! I've just booked a small [[cabin]] near a lake.",
+      "We're leaving on Friday at five, after work. My cousin Dan is coming with us, and he's going to drive. On Saturday, we're going to [[hike]], and in the evening, we're going to [[make a fire]].",
+      "It will probably be cold at night, so bring a [[warm]] [[jacket]]. I don't think it will [[snow]], but nobody knows! There won't be any internet, so we'll talk, cook and sleep a lot.",
+      "Are you going to [[bring]] your guitar? I'll bring some games. It will be the most relaxing weekend of the year!"
+    ],
+    "translations": [
+      [
+        "Oi, Paula!",
+        "Tenho ótimas notícias.",
+        "No mês que vem, vamos passar um fim de semana nas montanhas!",
+        "Acabei de reservar uma pequena cabana perto de um lago."
+      ],
+      [
+        "Vamos sair na sexta às cinco, depois do trabalho.",
+        "Meu primo Dan vem com a gente, e ele vai dirigir.",
+        "No sábado, vamos fazer uma trilha e, à noite, vamos fazer uma fogueira."
+      ],
+      [
+        "Provavelmente vai fazer frio à noite, então traga um casaco quente.",
+        "Eu não acho que vai nevar, mas ninguém sabe!",
+        "Não vai haver internet, então vamos conversar, cozinhar e dormir muito."
+      ],
+      [
+        "Você vai trazer o seu violão?",
+        "Eu levo alguns jogos.",
+        "Vai ser o fim de semana mais relaxante do ano!"
+      ]
+    ]
+  },
+  "glossary": {
+    "news": { "pt": "notícias", "note": "É singular em inglês: the news is good." },
+    "mountains": { "pt": "montanhas" },
+    "cabin": { "pt": "cabana" },
+    "hike": { "pt": "fazer uma trilha" },
+    "make a fire": { "pt": "fazer uma fogueira" },
+    "warm": { "pt": "quente", "note": "warm = quente e agradável; hot = muito quente" },
+    "jacket": { "pt": "casaco, jaqueta" },
+    "snow": { "pt": "nevar" },
+    "bring": { "pt": "trazer" }
+  },
+  "grammar": {
+    "title": "Revisão: qual futuro usar?",
+    "explanation": [
+      "Para um plano já decidido, use be + going to + verbo: we're going to hike. São três partes: não esqueça o verbo be. We going to hike está errado.",
+      "Para um compromisso com dia e hora marcados, o present continuous é muito comum: We're leaving on Friday at five.",
+      "Para uma previsão ou opinião, use will: it will probably be cold. A negativa é won't: there won't be any internet. Depois de will, o verbo fica sem to.",
+      "Para uma decisão tomada na hora de falar, ou para oferecer algo, use 'll: I'll bring some games. Em português, dizemos \"eu levo\" ou \"deixa que eu levo\"."
+    ],
+    "examples": [
+      { "en": "We're going to spend a weekend in the mountains.", "pt": "Vamos passar um fim de semana nas montanhas." },
+      { "en": "We're leaving on Friday at five.", "pt": "Vamos sair na sexta às cinco." },
+      { "en": "It will probably be cold at night.", "pt": "Provavelmente vai fazer frio à noite." },
+      { "en": "I'll bring some games.", "pt": "Eu levo alguns jogos." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Onde eles vão ficar?",
+      "options": ["Em uma cabana perto de um lago", "Em um hotel nas montanhas", "Na casa do Dan"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I've just booked a small cabin near a lake\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Dan is going to drive.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"My cousin Dan is coming with us, and he's going to drive\".",
+      "translation": "O Dan vai dirigir."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "Por que eles vão conversar, cozinhar e dormir muito?",
+      "options": ["Porque não vai haver internet", "Porque vai nevar", "Porque vão estar cansados"],
+      "answer": 0,
+      "explanation": "O texto diz: \"There won't be any internet, so we'll talk, cook and sleep a lot\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com be + going (duas palavras).",
+      "sentence": "They ___ to hike on Saturday.",
+      "answers": ["are going"],
+      "hint": "go",
+      "explanation": "Um plano: are + going + to + verbo.",
+      "translation": "Eles vão fazer uma trilha no sábado."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de will.",
+      "sentence": "It's too warm, so it ___ snow tonight.",
+      "answers": ["won't", "will not"],
+      "explanation": "A negativa de will é won't, e o verbo fica na forma básica.",
+      "translation": "Está quente demais, então não vai nevar hoje à noite."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com am, is ou are.",
+      "sentence": "What time ___ you leaving on Friday?",
+      "answers": ["are"],
+      "explanation": "Compromisso marcado: are + you + leaving.",
+      "translation": "A que horas você vai sair na sexta?"
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "prompt": "O telefone toca e você decide atender. O que você diz?",
+      "options": ["I'll answer it!", "I will to answer it!", "I going to answer it!"],
+      "answer": 0,
+      "explanation": "Decisão tomada na hora: I'll + verbo na forma básica.",
+      "translation": "Eu atendo!"
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["It", "will", "probably", "be", "cold", "at", "night."],
+      "alternatives": [["It", "probably", "will", "be", "cold", "at", "night."]],
+      "explanation": "O mais comum é will + probably + verbo.",
+      "translation": "Provavelmente vai fazer frio à noite."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Are", "you", "going", "to", "bring", "your", "guitar?"],
+      "explanation": "Na pergunta, are vem antes de you.",
+      "translation": "Você vai trazer o seu violão?"
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["What", "are", "you", "going", "to", "cook", "tonight?"],
+      "explanation": "What + are + you + going to + verbo.",
+      "translation": "O que você vai cozinhar hoje à noite?"
+    }
+  ]
+}

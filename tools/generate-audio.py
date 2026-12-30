@@ -26,7 +26,7 @@ SPOKEN_TEXT = [
     (re.compile(r"\$([\d,]+)"), r"\1 dollars"),
     (re.compile(r"\b20(\d\d)\b"), r"twenty \1"),
 ]
-SPOKEN_SOUNDS = [("lˈɪv dʒˈæz", "lˈaɪv dʒˈæz"), ("ɹᵻkˈæp", "ɹˈiːkæp")]
+SPOKEN_SOUNDS = [("lˈɪv dʒˈæz", "lˈaɪv dʒˈæz"), ("ɹᵻkˈæp", "ɹˈiːkæp"), ("ɹᵻsˈaɪf", "ɹɛsˈiːfi")]
 
 
 def plain(text):

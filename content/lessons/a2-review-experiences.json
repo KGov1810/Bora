@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-experiences",
+  "level": "A2",
+  "title": "Revisão: experiências",
+  "grammarPoint": "Review: present perfect and past simple",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Questions for a Flight Attendant",
+    "paragraphs": [
+      "Carol is a [[flight attendant]]. She has visited more than fifty countries, and she has [[met]] many famous people. We asked her some questions.",
+      "What is the best city you have ever visited? \"That's easy: Lisbon! I went there for the first time in 2018, and I ate the best [[dessert]] I've ever had.\"",
+      "Have you ever had a problem [[during]] a flight? \"Yes, I have. Last winter, a [[passenger]] was sleeping so well that we couldn't [[wake him up]]. He was just very [[tired]]!\"",
+      "What haven't you done [[yet]]? \"I've never been to Japan, but I've [[already]] bought my ticket. I'm going there in March!\""
+    ],
+    "translations": [
+      [
+        "A Carol é comissária de bordo.",
+        "Ela já visitou mais de cinquenta países e já conheceu muita gente famosa.",
+        "Nós fizemos algumas perguntas a ela."
+      ],
+      [
+        "Qual é a melhor cidade que você já visitou?",
+        "\"Essa é fácil: Lisboa!",
+        "Fui lá pela primeira vez em 2018 e comi a melhor sobremesa da minha vida.\""
+      ],
+      [
+        "Você já teve um problema durante um voo?",
+        "\"Já, sim.",
+        "No inverno passado, um passageiro estava dormindo tão bem que não conseguíamos acordá-lo.",
+        "Ele só estava muito cansado!\""
+      ],
+      [
+        "O que você ainda não fez?",
+        "\"Eu nunca fui ao Japão, mas já comprei a minha passagem.",
+        "Vou para lá em março!\""
+      ]
+    ]
+  },
+  "glossary": {
+    "flight attendant": { "pt": "comissário, comissária de bordo" },
+    "met": { "pt": "conhecido", "note": "meet, met, met" },
+    "dessert": { "pt": "sobremesa", "note": "Não confunda com desert (deserto)." },
+    "during": { "pt": "durante" },
+    "passenger": { "pt": "passageiro" },
+    "wake him up": { "pt": "acordá-lo", "note": "wake up = acordar" },
+    "tired": { "pt": "cansado" },
+    "yet": { "pt": "ainda (em frases negativas)" },
+    "already": { "pt": "já" }
+  },
+  "grammar": {
+    "title": "Revisão: já fez ou fez quando?",
+    "explanation": [
+      "Se o que importa é a experiência, sem data, use have ou has + particípio: She has visited fifty countries. Com he e she, não esqueça: é has.",
+      "Se a frase diz quando, use o past simple: I went there in 2018. Yesterday, last winter e two years ago pedem sempre o past simple.",
+      "Ever, never, already e just ficam entre have e o particípio: have you ever had, I've never been, I've already bought. Yet fica no fim: I haven't finished yet.",
+      "Com o superlativo, a ordem é: superlativo + substantivo + sujeito + have + ever + particípio. The best dessert I've ever had. Atenção: I've ever had, e não ever I've had."
+    ],
+    "examples": [
+      { "en": "She has visited more than fifty countries.", "pt": "Ela já visitou mais de cinquenta países." },
+      { "en": "I went there for the first time in 2018.", "pt": "Fui lá pela primeira vez em 2018." },
+      { "en": "It's the best dessert I've ever had.", "pt": "É a melhor sobremesa que eu já comi." },
+      { "en": "I've already bought my ticket.", "pt": "Eu já comprei a minha passagem." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Quantos países a Carol já visitou?",
+      "options": ["Mais de cinquenta", "Mais de quinze", "Quase cinco"],
+      "answer": 0,
+      "explanation": "O texto diz: \"She has visited more than fifty countries\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "Carol has already been to Japan.",
+      "answer": false,
+      "explanation": "Falso: \"I've never been to Japan\". Ela já comprou a passagem e vai em março.",
+      "translation": "A Carol já foi ao Japão."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "Qual foi o problema com o passageiro?",
+      "options": ["Ele estava dormindo muito bem", "Ele estava doente", "Ele perdeu o voo"],
+      "answer": 0,
+      "explanation": "A Carol diz: \"a passenger was sleeping so well that we couldn't wake him up\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com have ou has.",
+      "sentence": "She ___ visited more than fifty countries.",
+      "answers": ["has", "'s"],
+      "explanation": "Com she, usamos has + particípio.",
+      "translation": "Ela já visitou mais de cinquenta países."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com o past simple ou o present perfect.",
+      "sentence": "Carol ___ to Lisbon in 2018.",
+      "answers": ["went"],
+      "hint": "go",
+      "explanation": "In 2018 diz quando aconteceu, então usamos o past simple: went.",
+      "translation": "A Carol foi a Lisboa em 2018."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com o particípio.",
+      "sentence": "Have you ever ___ a famous person?",
+      "answers": ["met"],
+      "hint": "meet",
+      "explanation": "Meet é irregular: meet, met, met.",
+      "translation": "Você já conheceu uma pessoa famosa?"
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "prompt": "Qual frase está correta?",
+      "options": ["I ate there last year.", "I have eaten there last year.", "I have ate there last year."],
+      "answer": 0,
+      "explanation": "Last year diz quando aconteceu, então usamos o past simple: ate.",
+      "translation": "Eu comi lá no ano passado."
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["It's", "the", "best", "dessert", "I've", "ever", "had."],
+      "explanation": "Superlativo + substantivo, depois I've ever + particípio.",
+      "translation": "É a melhor sobremesa que eu já comi."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Have", "you", "finished", "your", "homework", "yet?"],
+      "explanation": "Have vem antes de you, e yet fica no fim.",
+      "translation": "Você já terminou a sua lição de casa?"
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["She", "has", "already", "bought", "her", "ticket."],
+      "alternatives": [["She", "already", "has", "bought", "her", "ticket."]],
+      "explanation": "Already fica entre has e o particípio: has already bought.",
+      "translation": "Ela já comprou a passagem dela."
+    }
+  ]
+}

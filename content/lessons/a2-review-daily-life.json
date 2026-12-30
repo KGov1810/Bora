@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-daily-life",
+  "level": "A2",
+  "title": "Revisão: o dia a dia",
+  "grammarPoint": "Review: present simple, present continuous, there is / there are",
+  "theme": "daily life",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "A Rainy Day at the Food Truck",
+    "paragraphs": [
+      "Sam has a food truck in Austin. He [[sells]] sandwiches near a big [[office building]]. He usually opens at eleven, and there is always a long [[line]] at noon.",
+      "But today is different. It's raining, and there aren't many [[customers]]. Sam is sitting [[inside]] the truck and reading a book. His sister Nina is cleaning the windows.",
+      "Nina doesn't usually work on Wednesdays. She studies at a [[college]] downtown, but today she is helping her brother because his assistant is [[sick]].",
+      "Suddenly, a woman runs to the truck and [[asks for]] hot soup. Sam doesn't usually sell [[soup]], but today Nina is making some for lunch. The woman is [[lucky]]!"
+    ],
+    "translations": [
+      [
+        "O Sam tem um food truck em Austin.",
+        "Ele vende sanduíches perto de um grande prédio de escritórios.",
+        "Ele geralmente abre às onze, e sempre há uma fila longa ao meio-dia."
+      ],
+      [
+        "Mas hoje é diferente.",
+        "Está chovendo, e não há muitos clientes.",
+        "O Sam está sentado dentro do food truck, lendo um livro.",
+        "A irmã dele, a Nina, está limpando as janelas."
+      ],
+      [
+        "A Nina geralmente não trabalha às quartas-feiras.",
+        "Ela estuda em uma faculdade no centro, mas hoje está ajudando o irmão porque o assistente dele está doente."
+      ],
+      [
+        "De repente, uma mulher corre até o food truck e pede uma sopa quente.",
+        "O Sam geralmente não vende sopa, mas hoje a Nina está fazendo um pouco para o almoço.",
+        "A mulher tem sorte!"
+      ]
+    ]
+  },
+  "glossary": {
+    "sells": { "pt": "vende" },
+    "office building": { "pt": "prédio de escritórios" },
+    "line": { "pt": "fila", "note": "line também significa \"linha\" ou \"fala de um ator\"." },
+    "customers": { "pt": "clientes" },
+    "inside": { "pt": "dentro de" },
+    "college": { "pt": "faculdade", "note": "Cuidado: não é \"colégio\", que é high school." },
+    "sick": { "pt": "doente" },
+    "asks for": { "pt": "pede", "note": "ask = perguntar; ask for = pedir" },
+    "soup": { "pt": "sopa" },
+    "lucky": { "pt": "sortudo, sortuda", "note": "be lucky = ter sorte" }
+  },
+  "grammar": {
+    "title": "Revisão: rotina, agora e o que existe",
+    "explanation": [
+      "Para a rotina, use o present simple: He opens at eleven. Com he, she e it, o verbo ganha -s, mas na negativa e na pergunta o -s vai para does: she doesn't work, does she work?",
+      "Para o que acontece agora, use am, is ou are + -ing: Nina is cleaning the windows. Não esqueça o verbo be: Nina cleaning está errado.",
+      "As palavras de tempo ajudam a escolher. Usually, always e on Wednesdays pedem o present simple; right now, today e at the moment muitas vezes pedem o present continuous.",
+      "Para dizer que algo existe, use there is (um) ou there are (vários): there is a long line, there aren't many customers. Nunca use have para isso: \"tem uma fila\" = there is a line."
+    ],
+    "examples": [
+      { "en": "He usually opens at eleven.", "pt": "Ele geralmente abre às onze." },
+      { "en": "Nina is cleaning the windows.", "pt": "A Nina está limpando as janelas." },
+      { "en": "There aren't many customers today.", "pt": "Não há muitos clientes hoje." },
+      { "en": "She doesn't usually work on Wednesdays.", "pt": "Ela geralmente não trabalha às quartas-feiras." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Por que a Nina está trabalhando hoje?",
+      "options": ["Porque o assistente do Sam está doente", "Porque ela sempre trabalha às quartas", "Porque há muitos clientes"],
+      "answer": 0,
+      "explanation": "O texto diz: \"today she is helping her brother because his assistant is sick\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "There aren't many customers today.",
+      "answer": true,
+      "explanation": "Verdadeiro: está chovendo, \"and there aren't many customers\".",
+      "translation": "Não há muitos clientes hoje."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que o Sam está fazendo?",
+      "options": ["Lendo um livro", "Limpando as janelas", "Fazendo sopa"],
+      "answer": 0,
+      "explanation": "O texto diz: \"Sam is sitting inside the truck and reading a book\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com o present continuous (duas palavras).",
+      "sentence": "Nina ___ the windows right now.",
+      "answers": ["is cleaning"],
+      "hint": "clean",
+      "explanation": "Right now pede o present continuous: is + cleaning.",
+      "translation": "A Nina está limpando as janelas agora."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com o present simple.",
+      "sentence": "Sam usually ___ at eleven.",
+      "answers": ["opens"],
+      "hint": "open",
+      "explanation": "Usually fala de rotina, e com he o verbo ganha -s: opens.",
+      "translation": "O Sam geralmente abre às onze."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa de there are.",
+      "sentence": "There ___ many people on rainy days.",
+      "answers": ["aren't", "are not"],
+      "explanation": "People é plural, então usamos there aren't.",
+      "translation": "Não há muita gente nos dias de chuva."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com a negativa.",
+      "sentence": "She ___ work on Wednesdays.",
+      "answers": ["doesn't", "does not"],
+      "explanation": "Com she, a negativa do present simple é doesn't, e o verbo fica sem -s.",
+      "translation": "Ela não trabalha às quartas-feiras."
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["There", "is", "always", "a", "long", "line", "at", "noon."],
+      "alternatives": [["There", "always", "is", "a", "long", "line", "at", "noon."]],
+      "explanation": "Always fica depois do verbo be: there is always. O adjetivo (long) vem antes de line.",
+      "translation": "Sempre há uma fila longa ao meio-dia."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["What", "is", "your", "sister", "doing", "right", "now?"],
+      "explanation": "What + is + sujeito + verbo com -ing.",
+      "translation": "O que a sua irmã está fazendo agora?"
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["He", "doesn't", "usually", "sell", "hot", "soup."],
+      "alternatives": [["He", "usually", "doesn't", "sell", "hot", "soup."]],
+      "explanation": "Usually fica perto do verbo, e o adjetivo (hot) vem antes de soup.",
+      "translation": "Ele geralmente não vende sopa quente."
+    }
+  ]
+}

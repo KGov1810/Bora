@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-final",
+  "level": "A2",
+  "title": "Revisão final: tudo junto",
+  "grammarPoint": "Review: all A2 grammar",
+  "theme": "daily life",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "My First Year in Seattle",
+    "paragraphs": [
+      "One year ago, I [[moved]] from Recife to Seattle. I didn't know [[anybody]], and I couldn't understand my neighbors because they spoke too fast. It was the most difficult month of my life!",
+      "One day, I was [[waiting for]] the bus when a woman asked me a question about my book. We started talking, and now Janet is my best friend. We usually have lunch [[together]] on Thursdays.",
+      "This year, I've learned a lot. I've [[made]] new friends, I've found a better job, and I've [[even]] been to Canada. I [[still]] make mistakes, but I enjoy speaking English now.",
+      "Next summer, my parents are going to visit me. It will be their first [[trip]] to the United States, so I'm planning everything. [[Although]] Seattle is colder than Recife, I think they'll love it!"
+    ],
+    "translations": [
+      [
+        "Um ano atrás, eu me mudei do Recife para Seattle.",
+        "Eu não conhecia ninguém e não conseguia entender meus vizinhos, porque eles falavam rápido demais.",
+        "Foi o mês mais difícil da minha vida!"
+      ],
+      [
+        "Um dia, eu estava esperando o ônibus quando uma mulher me fez uma pergunta sobre o meu livro.",
+        "Nós começamos a conversar, e agora a Janet é a minha melhor amiga.",
+        "Geralmente almoçamos juntas às quintas-feiras."
+      ],
+      [
+        "Este ano, eu aprendi muito.",
+        "Fiz novos amigos, encontrei um emprego melhor e até fui ao Canadá.",
+        "Ainda cometo erros, mas agora gosto de falar inglês."
+      ],
+      [
+        "No próximo verão, meus pais vão me visitar.",
+        "Vai ser a primeira viagem deles aos Estados Unidos, então estou planejando tudo.",
+        "Embora Seattle seja mais fria que o Recife, acho que eles vão adorar!"
+      ]
+    ]
+  },
+  "glossary": {
+    "moved": { "pt": "me mudei" },
+    "anybody": { "pt": "ninguém (em frases negativas)" },
+    "waiting for": { "pt": "esperando", "note": "wait for = esperar por alguém ou algo" },
+    "together": { "pt": "juntos, juntas" },
+    "made": { "pt": "feito", "note": "make friends = fazer amigos" },
+    "even": { "pt": "até, até mesmo" },
+    "still": { "pt": "ainda", "note": "still = continua; yet = ainda não" },
+    "trip": { "pt": "viagem" },
+    "although": { "pt": "embora" }
+  },
+  "grammar": {
+    "title": "Revisão final: escolher o tempo certo",
+    "explanation": [
+      "Rotina ou agora? I have lunch on Thursdays (rotina), I'm planning everything (agora).",
+      "Passado terminado, em andamento ou experiência? I moved one year ago (terminado, com data), I was waiting (em andamento), I've found a better job (resultado, sem data).",
+      "Plano ou previsão? My parents are going to visit me (plano), they'll love it (previsão).",
+      "Antes de responder, faça três perguntas: quando acontece? falta algum auxiliar (be, have, do)? a ordem está certa? Se você acertar pelo menos 8 aqui, está pronta para o nível B1!"
+    ],
+    "examples": [
+      { "en": "I was waiting for the bus when she asked me a question.", "pt": "Eu estava esperando o ônibus quando ela me fez uma pergunta." },
+      { "en": "I've found a better job.", "pt": "Eu encontrei um emprego melhor." },
+      { "en": "My parents are going to visit me next summer.", "pt": "Meus pais vão me visitar no próximo verão." },
+      { "en": "I enjoy speaking English now.", "pt": "Agora eu gosto de falar inglês." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Como a autora conheceu a Janet?",
+      "options": ["Esperando o ônibus", "No trabalho", "Em uma viagem ao Canadá"],
+      "answer": 0,
+      "explanation": "O texto diz: \"I was waiting for the bus when a woman asked me a question\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "The author has been to Canada.",
+      "answer": true,
+      "explanation": "Verdadeiro: \"I've even been to Canada\" (até fui ao Canadá).",
+      "translation": "A autora já foi ao Canadá."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que vai acontecer no próximo verão?",
+      "options": ["Os pais dela vão visitá-la", "Ela vai voltar para o Recife", "Ela vai mudar de emprego"],
+      "answer": 0,
+      "explanation": "O texto diz: \"Next summer, my parents are going to visit me\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com o past continuous (duas palavras).",
+      "sentence": "I ___ for the bus when she asked me a question.",
+      "answers": ["was waiting"],
+      "hint": "wait",
+      "explanation": "A ação estava em andamento: was + waiting.",
+      "translation": "Eu estava esperando o ônibus quando ela me fez uma pergunta."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete com to + verbo ou verbo + -ing.",
+      "sentence": "I enjoy ___ English with my friends.",
+      "answers": ["speaking"],
+      "hint": "speak",
+      "explanation": "Enjoy pede verbo + -ing: enjoy speaking.",
+      "translation": "Eu gosto de falar inglês com os meus amigos."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com o comparativo.",
+      "sentence": "Seattle is ___ than Recife.",
+      "answers": ["colder"],
+      "hint": "cold",
+      "explanation": "Cold é curto: colder than.",
+      "translation": "Seattle é mais fria que o Recife."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com because, so ou although.",
+      "sentence": "___ it was raining, we went to the park.",
+      "answers": ["Although"],
+      "explanation": "Há um contraste (chuva, mas fomos), então usamos although.",
+      "translation": "Embora estivesse chovendo, nós fomos ao parque."
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["It", "was", "the", "most", "difficult", "month", "of", "my", "life."],
+      "explanation": "O superlativo (the most difficult) vem antes do substantivo (month).",
+      "translation": "Foi o mês mais difícil da minha vida."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["Where", "are", "you", "going", "to", "travel", "next", "summer?"],
+      "explanation": "Where + are + you + going to + verbo + tempo.",
+      "translation": "Para onde você vai viajar no próximo verão?"
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["I", "couldn't", "understand", "them", "because", "they", "spoke", "fast."],
+      "explanation": "Primeiro o resultado, depois because + a causa.",
+      "translation": "Eu não conseguia entendê-los porque eles falavam rápido."
+    }
+  ]
+}

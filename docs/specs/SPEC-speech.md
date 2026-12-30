@@ -90,7 +90,7 @@ A new optional block in each lesson file:
 - `repeat` and `dictation` avoid names of people and brands, which recognition spells unpredictably.
 - `listen` options differ by one detail (tense, negation, number, person), so that she has to listen closely.
 - Priority to her weak points: past continuous (hearing *was* and *were*), negatives, word order.
-- The block is optional for the validator, so lessons cached on the iPhone still open. A test requires it in every lesson of the path, with exactly 3 `listen`, 2 `dictation` and 3 `repeat`.
+- The block is optional for the validator, so lessons cached on the iPhone still open. A test requires it in every lesson of the path, with exactly 3 `listen`, 2 `dictation` and 3 `repeat`, except in the review lessons (`a2-review-…`), where it is optional.
 
 All 20 lessons get their block in this module: 160 items.
 

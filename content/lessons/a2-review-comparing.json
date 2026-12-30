@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-review-comparing",
+  "level": "A2",
+  "title": "Revisão: comparar e escolher",
+  "grammarPoint": "Review: comparatives, superlatives, much / many",
+  "theme": "travel",
+  "estimatedMinutes": 12,
+  "text": {
+    "title": "Bike, Bus or Subway?",
+    "paragraphs": [
+      "I've just [[moved]] to Boston, and I work downtown. How should I go to work? Last week, I tried three different [[ways]].",
+      "The subway is the fastest: only fifteen minutes. But it's also the most [[crowded]], and there isn't much space in the morning.",
+      "The bus is [[slower]] than the subway, but it's more comfortable. There aren't many people on it, so I can read. It isn't as expensive as the subway, [[either]].",
+      "The bike is the cheapest way, and it's better for my [[health]]. The worst [[part]] is the rain! So which one is the best? When it's [[sunny]], I take my bike. When it rains, I take the bus, because I don't like [[crowds]]."
+    ],
+    "translations": [
+      [
+        "Acabei de me mudar para Boston e trabalho no centro.",
+        "Como eu deveria ir para o trabalho?",
+        "Na semana passada, experimentei três jeitos diferentes."
+      ],
+      [
+        "O metrô é o mais rápido: só quinze minutos.",
+        "Mas também é o mais lotado, e não há muito espaço de manhã."
+      ],
+      [
+        "O ônibus é mais lento que o metrô, mas é mais confortável.",
+        "Não há muita gente nele, então eu posso ler.",
+        "Ele também não é tão caro quanto o metrô."
+      ],
+      [
+        "A bicicleta é o jeito mais barato e é melhor para a minha saúde.",
+        "A pior parte é a chuva!",
+        "Então, qual é o melhor?",
+        "Quando faz sol, eu vou de bicicleta.",
+        "Quando chove, pego o ônibus, porque não gosto de multidões."
+      ]
+    ]
+  },
+  "glossary": {
+    "moved": { "pt": "me mudei", "note": "move = mudar(-se) ou mexer(-se)" },
+    "ways": { "pt": "jeitos, maneiras" },
+    "crowded": { "pt": "lotado" },
+    "slower": { "pt": "mais lento", "note": "slow = lento; slower = mais lento" },
+    "either": { "pt": "também não" },
+    "health": { "pt": "saúde" },
+    "part": { "pt": "parte" },
+    "sunny": { "pt": "ensolarado", "note": "it's sunny = faz sol" },
+    "crowds": { "pt": "multidões" }
+  },
+  "grammar": {
+    "title": "Revisão: comparar sem erro",
+    "explanation": [
+      "Adjetivos curtos ganham -er e -est: slow → slower → the slowest. Adjetivos longos usam more e the most: more comfortable, the most crowded. Nunca use os dois juntos: more cheaper está errado.",
+      "Três são irregulares e muito usados: good → better → the best; bad → worse → the worst; far → farther → the farthest.",
+      "Use than para comparar dois elementos (slower than the subway), the para o superlativo (the fastest) e not as... as para \"não tão... quanto\" (not as expensive as).",
+      "Much vai com o que não se conta (much space, much time); many, com o que se conta (many people, many buses). A lot of funciona com os dois."
+    ],
+    "examples": [
+      { "en": "The bus is slower than the subway.", "pt": "O ônibus é mais lento que o metrô." },
+      { "en": "The subway is the most crowded.", "pt": "O metrô é o mais lotado." },
+      { "en": "It isn't as expensive as the subway.", "pt": "Não é tão caro quanto o metrô." },
+      { "en": "There isn't much space in the morning.", "pt": "Não há muito espaço de manhã." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "prompt": "Qual é o jeito mais rápido?",
+      "options": ["O metrô", "O ônibus", "A bicicleta"],
+      "answer": 0,
+      "explanation": "O texto diz: \"The subway is the fastest: only fifteen minutes\"."
+    },
+    {
+      "id": "q2",
+      "type": "true-false",
+      "statement": "The bus is more expensive than the subway.",
+      "answer": false,
+      "explanation": "Falso: \"It isn't as expensive as the subway\". O ônibus é mais barato.",
+      "translation": "O ônibus é mais caro que o metrô."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "prompt": "O que o autor faz quando chove?",
+      "options": ["Pega o ônibus", "Pega o metrô", "Vai de bicicleta"],
+      "answer": 0,
+      "explanation": "O texto diz: \"When it rains, I take the bus\"."
+    },
+    {
+      "id": "q4",
+      "type": "fill-blank",
+      "prompt": "Complete com o superlativo.",
+      "sentence": "The bike is the ___ way to go to work.",
+      "answers": ["cheapest"],
+      "hint": "cheap",
+      "explanation": "Cheap é curto: the cheapest.",
+      "translation": "A bicicleta é o jeito mais barato de ir para o trabalho."
+    },
+    {
+      "id": "q5",
+      "type": "fill-blank",
+      "prompt": "Complete a comparação com uma palavra.",
+      "sentence": "This chair is ___ comfortable than that one.",
+      "answers": ["more", "less"],
+      "explanation": "Comfortable é longo, então usamos more (ou less, para \"menos\").",
+      "translation": "Esta cadeira é mais confortável que aquela."
+    },
+    {
+      "id": "q6",
+      "type": "fill-blank",
+      "prompt": "Complete com much ou many.",
+      "sentence": "There isn't ___ space on the subway.",
+      "answers": ["much"],
+      "explanation": "Space não se conta, então usamos much.",
+      "translation": "Não há muito espaço no metrô."
+    },
+    {
+      "id": "q7",
+      "type": "fill-blank",
+      "prompt": "Complete com o superlativo irregular.",
+      "sentence": "Rain is the ___ part of the trip.",
+      "answers": ["worst"],
+      "hint": "bad",
+      "explanation": "Bad é irregular: bad, worse, the worst.",
+      "translation": "A chuva é a pior parte do trajeto."
+    },
+    {
+      "id": "q8",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["This", "room", "is", "bigger", "than", "the", "other", "one."],
+      "explanation": "Sujeito + is + comparativo + than + o outro elemento.",
+      "translation": "Este quarto é maior que o outro."
+    },
+    {
+      "id": "q9",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["She", "is", "the", "nicest", "person", "in", "the", "office."],
+      "explanation": "O superlativo (the nicest) vem antes do substantivo (person).",
+      "translation": "Ela é a pessoa mais simpática do escritório."
+    },
+    {
+      "id": "q10",
+      "type": "reorder",
+      "prompt": "Coloque as palavras na ordem certa.",
+      "words": ["How", "many", "people", "are", "there", "on", "the", "bus?"],
+      "explanation": "How many + substantivo + are there + lugar.",
+      "translation": "Quantas pessoas há no ônibus?"
+    }
+  ]
+}
