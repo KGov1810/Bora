@@ -5,7 +5,7 @@ import { refreshSummary } from '../progress/refresh.js';
 import { summaryCache } from '../progress/summary-cache.js';
 import { renderContentError } from './lesson.js';
 
-const NO_PROGRESS = { rounds: [], exercises: [] };
+export const NO_PROGRESS = { rounds: [], exercises: [] };
 const openedUnits = new Map();
 
 function lessonLink({ lesson, position, done }, { route, details, t }) {
@@ -50,7 +50,7 @@ function unitSection(unit, options) {
   return section;
 }
 
-function nextCard({ lesson }, { route, t }) {
+export function nextCard({ lesson }, { route, t }) {
   return h(
     'a',
     { class: 'next-lesson', href: `#/${route}/${encodeURIComponent(lesson.id)}` },

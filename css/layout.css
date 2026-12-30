@@ -166,9 +166,8 @@
   min-height: 1.4em;
 }
 
-.soon {
-  font-size: 15px;
-  color: var(--color-muted);
+.home .next-lesson {
+  margin-top: 0;
 }
 
 /* Section screens */
