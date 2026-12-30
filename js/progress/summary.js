@@ -79,6 +79,10 @@ export function computeProgress(summary, course) {
   };
 }
 
+export function practicedIds(summary, course) {
+  return new Set(computeProgress(summary, course).lessons.filter((lesson) => lesson.practiced).map((lesson) => lesson.id));
+}
+
 export function oralLessonId(lessonId) {
   return `${lessonId}-oral`;
 }

@@ -60,6 +60,8 @@ Same as `app-shell`: HTML, CSS and vanilla JavaScript modules, no build step, no
 | `#/lessons` | List of units and lessons |
 | `#/lessons/<lesson-id>` | One lesson |
 
+The Lições, Exercícios and Oral lists share one layout (`js/views/lesson-list.js`): a **Continuar** card for the first lesson not done yet, then one folding section per unit with its count of lessons done. Only the unit of that next lesson is open at first; units she opens or closes stay so until the app is closed. Without saved progress, the first unit is open.
+
 The Lições tab stays highlighted on both. An unknown lesson id shows an error state with a link back to the list.
 
 ## Behaviour details
